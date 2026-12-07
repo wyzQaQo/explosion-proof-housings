@@ -4,9 +4,9 @@ export const siteConfig = {
   description:
     "Specialized manufacturer of explosion-proof and marine-grade PTZ camera housings. ATEX, IECEx, UL certified. Custom CNC stainless steel enclosures for extreme industrial environments.",
   url: "https://100excam.com",
-  ogImage: "https://100excam.com/og.jpg",
+  ogImage: "https://100excam.com/og-image.jpg",
   links: {
-    email: "engineering@exproof-housings.com",
+    email: "sales@100excam.com",
     phone: "+86-755-8888-6688",
     wechat: "ExProof-Engineering",
   },
@@ -24,7 +24,7 @@ export const companyInfo = {
   address: "Building 8, Fuyong Industrial Park, Baoan District, Shenzhen, Guangdong 518103, China",
   founded: 2012,
   employees: "200+",
-  email: "engineering@exproof-housings.com",
+  email: "sales@100excam.com",
   phone: "+86-755-8888-6688",
   certifications: ["ATEX 2014/34/EU", "IECEx", "UL 1203", "ISO 9001:2015", "ISO 14001:2015"],
 };

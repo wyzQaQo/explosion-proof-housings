@@ -266,7 +266,7 @@ export function CADUploadDrawer({
                           value={email}
                           onChange={(e) => setEmail(e.target.value)}
                           required
-                          placeholder="engineering@company.com"
+                          placeholder="you@example.com"
                           className="w-full rounded border border-white/[0.08] bg-white/[0.02] px-3 py-2 font-mono text-xs text-zinc-200 placeholder:text-zinc-600 focus:border-amber-500/40 focus:outline-none focus:ring-1 focus:ring-amber-500/20"
                         />
                       </div>
