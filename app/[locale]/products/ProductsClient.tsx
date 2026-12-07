@@ -150,7 +150,7 @@ function ProductsCatalog() {
 
                         {/* Product photo: clean white-background WebP, sourced from a verified 1688 supplier listing */}
                         {product.image ? (
-                          <div className="mb-4 flex h-48 items-center justify-center overflow-hidden rounded-lg border border-white/[0.04] bg-white">
+                          <div className="mb-4 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-lg border border-white/[0.04] bg-white">
                             {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img
                               src={product.image}
