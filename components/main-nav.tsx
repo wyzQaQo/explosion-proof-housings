@@ -1,17 +1,21 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { Link, usePathname } from "@/i18n/navigation";
+import { useTranslations } from "next-intl";
 import { motion, AnimatePresence } from "motion/react";
 import { Menu, X, Shield, HardDrive } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { navItems, siteConfig } from "@/config/site";
 
 export function MainNav() {
+  const t = useTranslations('nav');
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileOpen, setIsMobileOpen] = useState(false);
   const pathname = usePathname();
+  const navLabel = (href: string) =>
+    href === "/products" ? t("products") : href === "/solutions" ? t("solutions") : href === "/certifications" ? t("certifications") : t("contact");
+
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 20);
@@ -34,7 +38,8 @@ export function MainNav() {
     >
       <nav className="container flex h-16 items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2.5 group">
+        <Link href="/" className="flex items-center gap-2.5 group"><img src="/logo.svg" alt="Site logo" width={28} height={28} style={{width:28,height:28,marginRight:8,borderRadius:6}} data-site-logo />
+            
           <div className="relative flex h-9 w-9 items-center justify-center rounded border border-amber-500/30 bg-amber-500/10">
             <Shield className="h-5 w-5 text-amber-500 transition-transform duration-300 group-hover:scale-110" />
             <div className="absolute inset-0 rounded bg-amber-500/20 opacity-0 transition-opacity duration-500 group-hover:opacity-100 blur-sm" />
@@ -64,7 +69,7 @@ export function MainNav() {
                     : "text-zinc-400 hover:text-zinc-200"
                 )}
               >
-                {item.label}
+                {navLabel(item.href)}
                 {isActive && (
                   <motion.div
                     layoutId="nav-indicator"
@@ -82,7 +87,7 @@ export function MainNav() {
           >
             <span className="relative z-10 flex items-center gap-2">
               <HardDrive className="h-3.5 w-3.5" />
-              CAD UPLOAD
+              {t('getQuote')}
             </span>
             <div className="absolute inset-0 bg-amber-500/10 opacity-0 transition-opacity group-hover:opacity-100" />
           </Link>
@@ -118,7 +123,7 @@ export function MainNav() {
                       : "text-zinc-400 hover:bg-white/[0.02] hover:text-zinc-200"
                   )}
                 >
-                  {item.label}
+                  {navLabel(item.href)}
                 </Link>
               ))}
               <Link
@@ -126,7 +131,7 @@ export function MainNav() {
                 className="mt-2 flex items-center justify-center gap-2 rounded border border-amber-500/30 bg-amber-500/10 px-4 py-3 font-mono text-xs font-semibold tracking-wider text-amber-500"
               >
                 <HardDrive className="h-4 w-4" />
-                CAD UPLOAD
+                {t('getQuote')}
               </Link>
             </div>
           </motion.div>

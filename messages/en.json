@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "solutions": "Solutions",
+    "certifications": "Certifications",
+    "contact": "Contact",
+    "getQuote": "Request Quote"
+  },
+  "cta": {
+    "title": "Need an Explosion-Proof Housing for Your Hazardous Area?",
+    "subtitle": "Send your camera model, mount and classification — our engineers will review the requirements for a custom Ex d housing proposal.",
+    "button": "Request a Quote"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "products": {
+    "title": "Explosion-Proof Camera Housings & Hazardous-Area Equipment",
+    "subtitle": "ATEX, IECEx and UL certified housings for oil & gas, petrochemical and offshore.",
+    "viewDetails": "View Details",
+    "related": "Related Products"
+  },
+  "common": {
+    "requestQuote": "Request a Quote",
+    "b2b": "Industrial B2B"
+  }
+}

@@ -1,0 +1,32 @@
+# 100EXCAM — Explosion-Proof Camera Housings and Hazardous-Area Equipment
+
+> 100EXCAM manufactures explosion-proof camera housings, marine-grade camera housings, hazardous-area LED luminaires, junction boxes, and cable glands in 316L stainless steel and SS304, certified to ATEX, IECEx, and Ex d IIC standards for oil and gas, petrochemical, and marine installations.
+
+100EXCAM supplies hazardous-area video surveillance hardware as a matched system — housing, junction box, cable gland, and illumination — so the Ex rating is maintained across the whole assembly rather than only at the camera. Every product is documented with its certification, IP rating, and dimensional drawing so engineers can specify it directly. Manufacturing is based in China with export to worldwide projects.
+
+## Core pages
+
+- [100EXCAM — Explosion-Proof Camera Housings](https://100excam.com): Company overview and product range.
+- [Products](https://100excam.com/products): All explosion-proof, marine, lighting, junction box, and cable gland products.
+- [Solutions](https://100excam.com/solutions): Hazardous-area surveillance solutions by industry.
+- [Certifications](https://100excam.com/certifications): ATEX, IECEx, and Ex d IIC certification scope.
+- [Contact](https://100excam.com/contact): Technical enquiry and quotation requests.
+
+## Products
+
+- [EXPTZ-316L Pro](https://100excam.com/products/exptz-316l-pro): 316L stainless steel explosion-proof PTZ camera housing for Zone 1 and Zone 2.
+- [MarinePro SS304](https://100excam.com/products/marinepro-ss304): SS304 marine-grade camera housing for salt-spray and offshore deck installations.
+- [EXPTZ Compact](https://100excam.com/products/exptz-compact): Compact explosion-proof housing for confined hazardous-area mounting.
+- [MarineCorr Ti Grade 2](https://100excam.com/products/marinecorr-titanium): Titanium Grade 2 housing for severe chloride and chemical exposure.
+- [EXPTZ Pan-Tilt HD](https://100excam.com/products/exptz-pan-tilt-hd): Explosion-proof pan-tilt housing with HD camera for wide-area coverage.
+- [EXPTZ-Economy SS304](https://100excam.com/products/exptz-economy-ss304): SS304 explosion-proof housing for cost-sensitive Zone 2 projects.
+- [EXLight LED-100W](https://100excam.com/products/explight-led-100w): 100 W explosion-proof LED luminaire for hazardous-area illumination.
+- [EXLight LED-50W](https://100excam.com/products/explight-led-50w): 50 W explosion-proof LED luminaire for smaller hazardous-area zones.
+- [EXJB-316L 6-Way](https://100excam.com/products/exjb-316l-6way): 316L stainless steel 6-way explosion-proof junction box.
+- [EXJB-SS304 4-Way](https://100excam.com/products/exjb-ss304-4way): SS304 4-way explosion-proof junction box.
+- [EXCG-316L M25](https://100excam.com/products/excg-ss316l-m25): 316L stainless steel M25 explosion-proof cable gland.
+- [EXCG-SS304 M20](https://100excam.com/products/excg-ss304-m20): SS304 M20 explosion-proof cable gland.
+
+## Contact
+
+- Website: https://100excam.com

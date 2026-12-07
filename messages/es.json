@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "solutions": "Soluciones",
+    "certifications": "Certificaciones",
+    "contact": "Contacto",
+    "getQuote": "Solicitar presupuesto"
+  },
+  "cta": {
+    "title": "¿Necesita una carcasa a prueba de explosión para su área peligrosa?",
+    "subtitle": "Envíe el modelo de cámara, montaje y clasificación: nuestros ingenieros revisarán los requisitos para una propuesta de carcasa Ex d personalizada.",
+    "button": "Solicitar presupuesto"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados."
+  },
+  "products": {
+    "title": "Cámaras a prueba de explosión y equipos para áreas peligrosas",
+    "subtitle": "Carcasas certificadas ATEX, IECEx y UL para petróleo y gas, petroquímica y offshore.",
+    "viewDetails": "Ver detalles",
+    "related": "Productos relacionados"
+  },
+  "common": {
+    "requestQuote": "Solicitar presupuesto",
+    "b2b": "Industrial B2B"
+  }
+}
