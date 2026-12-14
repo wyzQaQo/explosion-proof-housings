@@ -150,7 +150,7 @@ function ProductsCatalog() {
 
                         {/* Product photo: clean white-background WebP, sourced from a verified 1688 supplier listing */}
                         {product.image ? (
-                          <div className="mb-4 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-lg border border-white/[0.04] bg-white">
+                          <div className="mb-4 flex aspect-square w-full items-center justify-center overflow-hidden rounded-lg border border-white/[0.04] bg-white">
                             {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img
                               src={product.image}
@@ -164,7 +164,7 @@ function ProductsCatalog() {
                             />
                           </div>
                         ) : (
-                          <div className="mb-4 flex h-48 items-center justify-center rounded-lg border border-white/[0.04] bg-zinc-900/50">
+                          <div className="mb-4 flex aspect-square w-full items-center justify-center rounded-lg border border-white/[0.04] bg-zinc-900/50">
                             <div className="text-center">
                               <Shield className="mx-auto h-12 w-12 text-zinc-700 transition-transform duration-500 group-hover:scale-110 group-hover:text-zinc-600" />
                               <p className="mt-2 font-mono text-[9px] text-zinc-600">
