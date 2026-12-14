@@ -5,51 +5,46 @@ import solutions from "@/data/solutions.json";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.url;
+  const locales = ["en", "ar", "ru", "es"] as const;
+  const lastModified = new Date();
 
-  return [
-    {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/products`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/solutions`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/certifications`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    // Product detail pages (pillar: /products)
-    ...products.map((p) => ({
-      url: `${baseUrl}/products/${p.slug}`,
-      lastModified: new Date(),
+  const staticPaths = [
+    { path: "", changeFrequency: "weekly" as const, priority: 1.0 },
+    { path: "/products", changeFrequency: "weekly" as const, priority: 0.95 },
+    { path: "/solutions", changeFrequency: "weekly" as const, priority: 0.9 },
+    { path: "/certifications", changeFrequency: "monthly" as const, priority: 0.85 },
+    { path: "/contact", changeFrequency: "monthly" as const, priority: 0.8 },
+    { path: "/guides/atex-zone-1-vs-zone-2", changeFrequency: "monthly" as const, priority: 0.8 },
+  ];
+
+  const staticPages = locales.flatMap((locale) =>
+    staticPaths.map(({ path, changeFrequency, priority }) => ({
+      url: `${baseUrl}/${locale}${path === "" ? "" : path}`,
+      lastModified,
+      changeFrequency,
+      priority,
+    }))
+  );
+
+  // Product detail pages (pillar: /products) — one URL per locale.
+  const productPages = locales.flatMap((locale) =>
+    products.map((p) => ({
+      url: `${baseUrl}/${locale}/products/${p.slug}`,
+      lastModified,
       changeFrequency: "monthly" as const,
       priority: p.featured ? 0.9 : 0.75,
-    })),
-    // Solution detail pages (pillar: /solutions)
-    ...solutions.map((s) => ({
-      url: `${baseUrl}/solutions/${s.slug}`,
-      lastModified: new Date(),
+    }))
+  );
+
+  // Solution detail pages (pillar: /solutions) — one URL per locale.
+  const solutionPages = locales.flatMap((locale) =>
+    solutions.map((s) => ({
+      url: `${baseUrl}/${locale}/solutions/${s.slug}`,
+      lastModified,
       changeFrequency: "monthly" as const,
       priority: 0.85,
-    })),
-  ];
+    }))
+  );
+
+  return [...staticPages, ...productPages, ...solutionPages];
 }

@@ -1,0 +1,8 @@
+{
+  "excam-ptz-16": {"name": "EXPTZ-16 Carcasa PTZ inoxidable", "category_keyword": "Carcasa PTZ antideflagrante", "applications": ["Vigilancia PTZ en áreas peligrosas — confirmar la idoneidad del sitio con el proveedor"]},
+  "excam-ptz-17": {"name": "EXPTZ-17 Carcasa PTZ infrarroja", "category_keyword": "Carcasa PTZ infrarroja antideflagrante", "applications": ["Vigilancia PTZ en áreas peligrosas — confirmar la idoneidad del sitio con el proveedor"]},
+  "excam-ptz-18": {"name": "EXPTZ-18 Carcasa PTZ de doble cabezal", "category_keyword": "Carcasa PTZ multimódulo antideflagrante", "applications": ["Vigilancia PTZ en áreas peligrosas — confirmar la idoneidad del sitio con el proveedor"]},
+  "excam-ptz-19": {"name": "EXDome-19 Carcasa domo PTZ", "category_keyword": "Carcasa domo PTZ antideflagrante", "applications": ["Vigilancia con domo en áreas peligrosas — confirmar la idoneidad del sitio con el proveedor"]},
+  "excam-ptz-20": {"name": "EXPTZ Mount-20 Soporte para carcasa PTZ", "category_keyword": "Soporte de montaje para carcasa de cámara PTZ antideflagrante", "applications": ["Montaje de carcasa PTZ — confirmar carga, fijaciones y clasificación del sitio con el proveedor"]},
+  "excam-ptz-21": {"name": "EXPTZ Mount-21 Soporte PTZ inoxidable", "category_keyword": "Soporte de montaje inoxidable para carcasa de cámara PTZ", "applications": ["Montaje de carcasa PTZ — confirmar carga, fijaciones y clasificación del sitio con el proveedor"]}
+}

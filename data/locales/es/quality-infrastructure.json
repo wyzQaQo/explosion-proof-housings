@@ -1,0 +1,10 @@
+{
+  "pmiTesting": "Ensayo PMI",
+  "pmiTestingDesc": "Identificación positiva de materiales en el 100 % de la materia prima entrante mediante analizador XRF portátil. Cada colada de 316L se verifica en contenido de Mo (>2,5 %).",
+  "hydrostaticTesting": "Ensayo hidrostático",
+  "hydrostaticTestingDesc": "Cada carcasa se somete a ensayo de presión hidrostática a 1,5× la presión de diseño con 30 minutos de mantenimiento. Se emiten certificados de ensayo por unidad.",
+  "cmmDimensional": "Medición dimensional CMM",
+  "cmmDimensionalDesc": "Inspección con máquina de medición por coordenadas de los diámetros de taladro críticos, las holguras de la trajectory de llama y las dimensiones de las ranuras de junta tórica según ASME Y14.5.",
+  "batchTraceability": "Trazabilidad por lote",
+  "batchTraceabilityDesc": "Trazabilidad completa del lote desde el número de colada de la materia prima hasta el mecanizado CNC, el montaje, el ensayo y el envío. Certificados EN 10204 3.1 incluidos."
+}

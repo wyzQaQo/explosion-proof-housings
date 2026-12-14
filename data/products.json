@@ -15,7 +15,11 @@
     "tempRange": "-40°C to +60°C",
     "weight": "28 kg net (45 kg with mounting bracket)",
     "finish": "Electropolished + Passivated",
-    "certifications": ["ATEX 2014/34/EU", "IECEx", "ISO 9001:2015"],
+    "certifications": [
+      "ATEX 2014/34/EU",
+      "IECEx",
+      "ISO 9001:2015"
+    ],
     "internalDimensions": {
       "usableLength": "380 mm",
       "usableDiameter": "165 mm",
@@ -53,7 +57,73 @@
       "Petrochemical Tank Farms"
     ],
     "imagePlaceholder": "exptz-316l-pro",
-    "featured": true
+    "featured": true,
+    "answer_lead": "The EXPTZ-316L Pro is a 316L stainless steel explosion-proof PTZ camera housing certified to ATEX 2014/34/EU and IECEx as Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, sealed to IP68/IP69K and rated -40°C to +60°C. It is specified for Zone 1 and Zone 2 oil refinery, LNG and chemical plant surveillance that needs a flameproof, corrosion-resistant enclosure.",
+    "use_cases": [
+      {
+        "scenario": "Oil & Gas Refineries (Zone 1 / Zone 2)",
+        "detail": "The Ex d IIC T6 Gb flameproof enclosure lets the camera sit inside the classified process unit itself rather than on the fence line, with a surface temperature that stays below the ignition point of refinery gases."
+      },
+      {
+        "scenario": "Chemical Processing Plants",
+        "detail": "Electropolished and passivated 316L resists acid, solvent and chloride attack that pits painted or 304 enclosures within a few years."
+      },
+      {
+        "scenario": "LNG Storage Facilities",
+        "detail": "The -40°C low-temperature rating and integrated PTC heating keep the PTZ drive and camera running through cryogenic boil-off conditions at the tank bund."
+      },
+      {
+        "scenario": "Offshore Drilling Platforms",
+        "detail": "IP69K sealing, marine-grade 316L and a 28 kg cast body hold up to salt spray, high-pressure deck washdown and continuous structural vibration."
+      },
+      {
+        "scenario": "Petrochemical Tank Farms",
+        "detail": "The built-in wiper and defogger keep the 12 mm borosilicate window clear through hydrocarbon haze, so the camera reads tank gauges and flame presence without manual cleaning."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXPTZ-316L Pro",
+      "alternative_label": "Stainless housing without Ex certification",
+      "rows": [
+        {
+          "dimension": "Hazardous area approval",
+          "ours": "ATEX 2014/34/EU + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+          "alternative": "None — ingress rating only"
+        },
+        {
+          "dimension": "Zone suitability",
+          "ours": "Zone 1 and Zone 2, gas groups up to IIC (hydrogen, acetylene)",
+          "alternative": "Unclassified safe areas only"
+        },
+        {
+          "dimension": "Ingress protection",
+          "ours": "IP68 / IP69K",
+          "alternative": "Typically IP66"
+        },
+        {
+          "dimension": "Surface temperature class",
+          "ours": "T6, ≤85°C at +60°C ambient",
+          "alternative": "Not declared"
+        },
+        {
+          "dimension": "Camera payload envelope",
+          "ours": "350 × 150 × 145 mm inside a 165 mm clear bore",
+          "alternative": "Undeclared internal volume"
+        },
+        {
+          "dimension": "Corrosion build",
+          "ours": "Cast 316L, electropolished + passivated",
+          "alternative": "304 or powder-coated steel"
+        }
+      ]
+    },
+    "category_keyword": "Explosion-Proof PTZ Camera Housing",
+    "image": "/images/products/stainless-ex-dual-flange-camera-housing.webp",
+    "imageAlt": "Stainless steel explosion-proof camera housing with dual flange cable entries",
+    "imageTitle": "Stainless steel explosion-proof camera housing with dual flange cable entries, stainless ex dual flange camera housing",
+    "images": [
+      "/images/products/stainless-ex-dual-flange-camera-housing.webp"
+    ]
   },
   {
     "id": "marinepro-ss304",
@@ -71,7 +141,11 @@
     "tempRange": "-30°C to +55°C",
     "weight": "22 kg net (36 kg with mounting bracket)",
     "finish": "Electropolished + Nano-ceramic coating",
-    "certifications": ["ISO 9227 (C5-M)", "ISO 12944 (C5-M)", "ISO 9001:2015"],
+    "certifications": [
+      "ISO 9227 (C5-M)",
+      "ISO 12944 (C5-M)",
+      "ISO 9001:2015"
+    ],
     "internalDimensions": {
       "usableLength": "370 mm",
       "usableDiameter": "158 mm",
@@ -109,7 +183,73 @@
       "Ship-to-Shore Crane Monitoring"
     ],
     "imagePlaceholder": "marinepro-ss304",
-    "featured": true
+    "featured": true,
+    "answer_lead": "The MarinePro SS304 is a C5-M marine-rated PTZ camera enclosure in electropolished 304 stainless steel with more than 5,000 hours of salt-spray resistance, IP68/IP69K sealing and a -30°C to +55°C operating range. It is specified for port terminals, offshore platforms and coastal surveillance where an IP66 housing corrodes within a few seasons.",
+    "use_cases": [
+      {
+        "scenario": "Port & Harbor Terminals",
+        "detail": "C5-M corrosion classification and a nano-ceramic top coat survive constant salt-laden wind and container-crane washdown without the annual repaint an IP66 steel housing needs."
+      },
+      {
+        "scenario": "Offshore Oil & Gas Platforms",
+        "detail": "The 22 kg 304 body and 10 mm borosilicate window resist deck vibration and salt spray while remaining lighter than an equivalent 316L assembly."
+      },
+      {
+        "scenario": "Coastal Border Surveillance",
+        "detail": "IP68/IP69K sealing keeps the camera dry through driving coastal rain, and the sunshield limits solar gain on long summer watch periods."
+      },
+      {
+        "scenario": "Marina & Yacht Facilities",
+        "detail": "Electropolished surfaces resist chloride pitting from splash and exhaust, and the housing accepts thermal payloads for night-time berth monitoring."
+      },
+      {
+        "scenario": "Ship-to-Shore Crane Monitoring",
+        "detail": "The 370 mm internal length accepts long-body zoom cameras while the sealed gland entries tolerate the continuous flex of crane-mounted cable runs."
+      }
+    ],
+    "comparison": {
+      "ours_label": "MarinePro SS304",
+      "alternative_label": "Standard IP66 camera housing",
+      "rows": [
+        {
+          "dimension": "Corrosion rating",
+          "ours": "ISO 9227 / ISO 12944 C5-M, 5,000+ h salt spray",
+          "alternative": "Unclassified; typically C3 at best"
+        },
+        {
+          "dimension": "Ingress protection",
+          "ours": "IP68 / IP69K",
+          "alternative": "IP66"
+        },
+        {
+          "dimension": "Body material",
+          "ours": "Electropolished 304 stainless steel + nano-ceramic coating",
+          "alternative": "Powder-coated aluminium or steel"
+        },
+        {
+          "dimension": "Service life in coastal air",
+          "ours": "10+ years with no repaint",
+          "alternative": "3-5 years before coating breakdown"
+        },
+        {
+          "dimension": "Window",
+          "ours": "10 mm tempered borosilicate",
+          "alternative": "3-4 mm float glass or acrylic"
+        },
+        {
+          "dimension": "Hazardous area use",
+          "ours": "Non-hazardous marine areas only (ATEX variant on request)",
+          "alternative": "Non-hazardous only"
+        }
+      ]
+    },
+    "category_keyword": "Marine-Grade PTZ Camera Enclosure",
+    "image": "/images/products/stainless-ex-cylindrical-camera-housing.webp",
+    "imageAlt": "Stainless steel cylindrical explosion-proof camera housing with Ex d cable gland",
+    "imageTitle": "Stainless steel cylindrical explosion-proof camera housing with Ex d cable gland, stainless ex cylindrical camera housing",
+    "images": [
+      "/images/products/stainless-ex-cylindrical-camera-housing.webp"
+    ]
   },
   {
     "id": "exptz-compact",
@@ -127,7 +267,11 @@
     "tempRange": "-30°C to +55°C",
     "weight": "8.5 kg net",
     "finish": "Electropolished",
-    "certifications": ["ATEX 2014/34/EU", "IECEx", "ISO 9001:2015"],
+    "certifications": [
+      "ATEX 2014/34/EU",
+      "IECEx",
+      "ISO 9001:2015"
+    ],
     "internalDimensions": {
       "usableLength": "220 mm",
       "usableDiameter": "110 mm",
@@ -164,7 +308,73 @@
       "Flare Stack Observation"
     ],
     "imagePlaceholder": "exptz-compact",
-    "featured": false
+    "featured": false,
+    "answer_lead": "The EXPTZ Compact is a 304 stainless steel explosion-proof fixed camera housing certified Ex d IIC T6 Gb to ATEX 2014/34/EU and IECEx, rated IP68 and -30°C to +55°C. Its 220 mm internal length and 110 mm bore fit confined Zone 1 locations such as pipeline stations and flare stack bases where a full-size PTZ enclosure will not fit.",
+    "use_cases": [
+      {
+        "scenario": "Pipeline Monitoring Stations",
+        "detail": "The 8.5 kg body mounts on a short stub mast at block-valve stations where a 28 kg PTZ housing would overload the structure."
+      },
+      {
+        "scenario": "Tank Gauging Systems",
+        "detail": "A 110 mm clear bore takes fixed cameras close to gauge heads and hatches without obstructing operator access on the tank roof."
+      },
+      {
+        "scenario": "Confined Space Surveillance",
+        "detail": "The 340 mm overall length fits pump skids, analyser houses and cable cellars where a full-length enclosure cannot be swung into position."
+      },
+      {
+        "scenario": "Compressor Station Monitoring",
+        "detail": "Ex d IIC T6 Gb certification permits direct mounting inside the compressor building rather than viewing through a window from a safe area."
+      },
+      {
+        "scenario": "Flare Stack Observation",
+        "detail": "The sealed 304 body and sunshield tolerate radiant heat and weather at the flare base while keeping the fixed camera on the flame front."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXPTZ Compact",
+      "alternative_label": "Full-size explosion-proof PTZ housing",
+      "rows": [
+        {
+          "dimension": "Overall length",
+          "ours": "340 mm",
+          "alternative": "540-680 mm"
+        },
+        {
+          "dimension": "Net weight",
+          "ours": "8.5 kg",
+          "alternative": "18-42 kg"
+        },
+        {
+          "dimension": "Mounting structure",
+          "ours": "Short stub mast or wall bracket",
+          "alternative": "Reinforced mast and guy support"
+        },
+        {
+          "dimension": "Hazardous area approval",
+          "ours": "ATEX + IECEx, Ex d IIC T6 Gb",
+          "alternative": "ATEX + IECEx, Ex d IIC T6 Gb"
+        },
+        {
+          "dimension": "Camera type",
+          "ours": "Fixed / bullet camera up to 200 × 100 × 100 mm",
+          "alternative": "PTZ camera with pan-tilt mechanism"
+        },
+        {
+          "dimension": "Ingress protection",
+          "ours": "IP68",
+          "alternative": "IP66-IP68 depending on model"
+        }
+      ]
+    },
+    "category_keyword": "Explosion-Proof Fixed Camera Housing",
+    "image": "/images/products/water-cooled-ex-camera-housing.webp",
+    "imageAlt": "Water-cooled explosion-proof camera housing for high temperature environments",
+    "imageTitle": "Water-cooled explosion-proof camera housing for high temperature environments, water cooled ex camera housing",
+    "images": [
+      "/images/products/water-cooled-ex-camera-housing.webp"
+    ]
   },
   {
     "id": "marinecorr-titanium",
@@ -182,7 +392,10 @@
     "tempRange": "-50°C to +70°C",
     "weight": "18 kg net (titanium lightweight)",
     "finish": "Mill finish + passivated",
-    "certifications": ["DNV GL Type Approval (pending)", "ISO 9001:2015"],
+    "certifications": [
+      "DNV GL Type Approval (pending)",
+      "ISO 9001:2015"
+    ],
     "internalDimensions": {
       "usableLength": "360 mm",
       "usableDiameter": "155 mm",
@@ -218,7 +431,73 @@
       "Tropical Deepwater Installations"
     ],
     "imagePlaceholder": "marinecorr-titanium",
-    "featured": true
+    "featured": true,
+    "answer_lead": "The MarineCorr Ti Grade 2 is a commercially pure titanium PTZ camera housing with IP68/IP69K sealing, a -50°C to +70°C range and a 25+ year design life in seawater immersion. It is specified for splash zones, subsea deployments and tropical deepwater platforms where 316L stainless steel eventually fails to chloride stress corrosion cracking.",
+    "use_cases": [
+      {
+        "scenario": "Offshore Platform Splash Zones",
+        "detail": "Grade 2 titanium does not pit or crack in the permanently wet, aerated splash zone where 316L develops chloride stress corrosion cracking."
+      },
+      {
+        "scenario": "Subsea Camera Deployments",
+        "detail": "The subsea-rated IP68/IP69K seal and 14 mm sapphire window option allow deployment at depth without a separate pressure vessel."
+      },
+      {
+        "scenario": "Marine Biology Research Stations",
+        "detail": "Titanium releases no copper or nickel ions, so the housing can be mounted in sensitive reef and aquaculture monitoring areas."
+      },
+      {
+        "scenario": "Desalination Plant Monitoring",
+        "detail": "High-chloride brine and continuous humidity attack 316L fasteners first; the all-titanium body and passivated finish remove that failure point."
+      },
+      {
+        "scenario": "Tropical Deepwater Installations",
+        "detail": "The -50°C to +70°C range and 18 kg lightweight body suit remote tropical platforms where maintenance visits are expensive and infrequent."
+      }
+    ],
+    "comparison": {
+      "ours_label": "MarineCorr Ti Grade 2",
+      "alternative_label": "316L stainless steel housing",
+      "rows": [
+        {
+          "dimension": "Material",
+          "ours": "ASTM B348 Grade 2 commercially pure titanium",
+          "alternative": "316L / EN 1.4404 stainless steel"
+        },
+        {
+          "dimension": "Chloride stress corrosion",
+          "ours": "Immune in seawater service",
+          "alternative": "Cracks in warm chloride environments above ~60°C"
+        },
+        {
+          "dimension": "Design life in immersion",
+          "ours": "25+ years",
+          "alternative": "8-12 years before pitting"
+        },
+        {
+          "dimension": "Weight",
+          "ours": "18 kg",
+          "alternative": "28 kg for a comparable envelope"
+        },
+        {
+          "dimension": "Operating temperature",
+          "ours": "-50°C to +70°C",
+          "alternative": "-40°C to +60°C"
+        },
+        {
+          "dimension": "Hazardous area approval",
+          "ours": "Non-hazardous marine service; ATEX variant on request",
+          "alternative": "ATEX variant available"
+        }
+      ]
+    },
+    "category_keyword": "Titanium Marine PTZ Camera Housing",
+    "image": "/images/products/ir-explosion-proof-bullet-camera-housing.webp",
+    "imageAlt": "IR explosion-proof bullet camera housing with stainless steel bracket",
+    "imageTitle": "IR explosion-proof bullet camera housing with stainless steel bracket, ir explosion proof bullet camera housing",
+    "images": [
+      "/images/products/ir-explosion-proof-bullet-camera-housing.webp"
+    ]
   },
   {
     "id": "exptz-pan-tilt-hd",
@@ -236,7 +515,12 @@
     "tempRange": "-40°C to +65°C",
     "weight": "42 kg net (65 kg with mounting)",
     "finish": "Electropolished + Powder Coat RAL 9005",
-    "certifications": ["ATEX 2014/34/EU", "IECEx", "SIL 2 rated controls", "ISO 9001:2015"],
+    "certifications": [
+      "ATEX 2014/34/EU",
+      "IECEx",
+      "SIL 2 rated controls",
+      "ISO 9001:2015"
+    ],
     "internalDimensions": {
       "usableLength": "420 mm",
       "usableDiameter": "175 mm",
@@ -273,7 +557,73 @@
       "Nuclear Facility Security"
     ],
     "imagePlaceholder": "exptz-pan-tilt-hd",
-    "featured": true
+    "featured": true,
+    "answer_lead": "The EXPTZ Pan-Tilt HD is a 316L stainless steel explosion-proof pan-tilt camera housing certified to ATEX 2014/34/EU and IECEx as Ex d IIC T6 Gb / Ex tb IIIC T85°C Db, with 360° continuous pan, -90° to +90° tilt and IP68 sealing. It carries large dual thermal/visible payloads for Zone 1 perimeter security and flare stack monitoring.",
+    "use_cases": [
+      {
+        "scenario": "Perimeter Security (Critical Infrastructure)",
+        "detail": "360° continuous pan and -90° to +90° tilt give uninterrupted coverage of fence lines without the slip-ring dead zone of a fixed housing on a separate head."
+      },
+      {
+        "scenario": "Flare Stack Thermal Monitoring",
+        "detail": "The 12 mm germanium thermal window and 12 mm borosilicate visible window carry a dual-sensor payload that confirms both flame presence and pilot flame colour."
+      },
+      {
+        "scenario": "Border Surveillance Towers",
+        "detail": "The 42 kg cast 316L body and SIL 2 rated controls hold position in gusting wind while the sealed pan-tilt drive keeps running through dust and rain."
+      },
+      {
+        "scenario": "Military Base Protection",
+        "detail": "Ex d IIC T6 Gb certification and the sealed enclosure allow mounting inside fuel and munitions storage areas that prohibit unclassified equipment."
+      },
+      {
+        "scenario": "Nuclear Facility Security",
+        "detail": "Electropolished 316L surfaces are easy to decontaminate, and the sealed drive has no exposed lubricated joint for particulate to collect in."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXPTZ Pan-Tilt HD",
+      "alternative_label": "Fixed explosion-proof housing with external pan-tilt head",
+      "rows": [
+        {
+          "dimension": "Hazardous area approval",
+          "ours": "ATEX + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T85°C Db for the whole assembly",
+          "alternative": "Housing certified; head sits outside the certification"
+        },
+        {
+          "dimension": "Payload envelope",
+          "ours": "390 × 165 × 155 mm inside a 175 mm bore",
+          "alternative": "Limited by housing bore only"
+        },
+        {
+          "dimension": "Pan range",
+          "ours": "360° continuous with integrated slip ring",
+          "alternative": "Typically ±180° with end stops"
+        },
+        {
+          "dimension": "Cable management",
+          "ours": "Sealed internal routing, no external loop",
+          "alternative": "External cable loop that flexes and fatigues"
+        },
+        {
+          "dimension": "Wind and vibration",
+          "ours": "42 kg cast body, SIL 2 rated controls",
+          "alternative": "Head backlash after sustained wind load"
+        },
+        {
+          "dimension": "Dual-sensor support",
+          "ours": "Germanium thermal + borosilicate visible windows",
+          "alternative": "Single window, one sensor"
+        }
+      ]
+    },
+    "category_keyword": "Explosion-Proof Pan-Tilt Camera Housing",
+    "image": "/images/products/ex-d-stainless-camera-housing.webp",
+    "imageAlt": "Ex d flameproof stainless steel camera housing with certified cable gland",
+    "imageTitle": "Ex d flameproof stainless steel camera housing with certified cable gland, ex d stainless camera housing",
+    "images": [
+      "/images/products/ex-d-stainless-camera-housing.webp"
+    ]
   },
   {
     "id": "exptz-ss304-economy",
@@ -291,7 +641,10 @@
     "tempRange": "-20°C to +50°C",
     "weight": "18 kg net",
     "finish": "Shot blasted + powder coat RAL 7035",
-    "certifications": ["ATEX 2014/34/EU", "ISO 9001:2015"],
+    "certifications": [
+      "ATEX 2014/34/EU",
+      "ISO 9001:2015"
+    ],
     "internalDimensions": {
       "usableLength": "340 mm",
       "usableDiameter": "150 mm",
@@ -327,334 +680,1652 @@
       "General Zone 2 Monitoring"
     ],
     "imagePlaceholder": "exptz-economy-ss304",
-    "featured": false
+    "featured": false,
+    "answer_lead": "The EXPTZ-Economy SS304 is a 304 stainless steel explosion-proof PTZ camera housing certified Ex d IIC T6 Gb to ATEX 2014/34/EU, rated IP67 and -20°C to +50°C. It is built for bulk Zone 1 and Zone 2 deployments across petrochemical tank farms, oil depots and gas stations where certified safety must be met at the lowest unit cost.",
+    "use_cases": [
+      {
+        "scenario": "Petrochemical Tank Farms",
+        "detail": "ATEX certification at a $1,200 unit price makes it practical to cover every tank bund and manifold instead of only the perimeter."
+      },
+      {
+        "scenario": "Oil Depots & Terminals",
+        "detail": "Ex d IIC T6 Gb permits direct mounting inside the loading gantry area where an uncertified housing would breach the site's hazardous area classification."
+      },
+      {
+        "scenario": "Gas Station Surveillance",
+        "detail": "The 18 kg body and IP67 seal handle forecourt washdown and fuel vapour exposure at a cost that suits multi-site retail rollouts."
+      },
+      {
+        "scenario": "LPG Storage Facilities",
+        "detail": "T6 surface temperature classification covers LPG and propane ignition limits, and the shot-blasted powder coat resists the localised corrosion of gas leaks."
+      },
+      {
+        "scenario": "General Zone 2 Monitoring",
+        "detail": "Where the environment is dry and sheltered, IP67 and the -20°C to +50°C range are sufficient and avoid paying for a 316L IP69K specification."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXPTZ-Economy SS304",
+      "alternative_label": "Certified 316L explosion-proof housing",
+      "rows": [
+        {
+          "dimension": "Unit price",
+          "ours": "$1,200",
+          "alternative": "$2,850"
+        },
+        {
+          "dimension": "Hazardous area approval",
+          "ours": "ATEX 2014/34/EU, Ex d IIC T6 Gb",
+          "alternative": "ATEX + IECEx, Ex d IIC T6 Gb"
+        },
+        {
+          "dimension": "Body material",
+          "ours": "SS304 investment cast, shot blasted + RAL 7035 powder coat",
+          "alternative": "316L, electropolished + passivated"
+        },
+        {
+          "dimension": "Ingress protection",
+          "ours": "IP67",
+          "alternative": "IP68 / IP69K"
+        },
+        {
+          "dimension": "Operating temperature",
+          "ours": "-20°C to +50°C",
+          "alternative": "-40°C to +60°C"
+        },
+        {
+          "dimension": "Best fit",
+          "ours": "High-count rollouts in dry, sheltered Zone 1/2 areas",
+          "alternative": "Coastal, offshore or washdown-exposed sites"
+        }
+      ]
+    },
+    "category_keyword": "Explosion-Proof PTZ Camera Housing",
+    "image": "/images/products/stainless-ex-cylindrical-housing.webp",
+    "imageAlt": "Stainless steel cylindrical explosion-proof enclosure for industrial cameras",
+    "imageTitle": "Stainless steel cylindrical explosion-proof enclosure for industrial cameras, stainless ex cylindrical housing",
+    "images": [
+      "/images/products/stainless-ex-cylindrical-housing.webp"
+    ]
   },
   {
     "id": "explight-led-100w",
-    "name": "EXLight LED-100W",
+    "name": "EXDome-IR100",
     "slug": "explight-led-100w",
-    "category": "explosion-proof-light",
-    "categoryName": "Explosion-Proof Light",
-    "description": "High-output ATEX/IECEx-certified LED floodlight engineered for Zone 1 & Zone 2 hazardous area illumination. 100W LED array delivering 13,000 lumens with CRI >80 for accurate color rendition in process monitoring. Marine-grade 316L stainless steel body with tempered glass lens. 50,000-hour L70 rated LED lifespan eliminates routine bulb replacement in remote installations.",
-    "shortDescription": "100W ATEX LED floodlight, 13,000lm, 316L stainless steel for Zone 1/2 hazardous areas.",
-    "price": 850,
-    "material": "Marine-Grade SS316L Body + Tempered Glass Lens",
-    "materialGrade": "316L Stainless Steel + Borosilicate Glass",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "ATEX and IECEx certified infrared dome explosion-proof camera housing engineered for Zone 1 and Zone 2 hazardous areas. The 316L stainless steel dome enclosure accepts a sealed borosilicate viewing window for an IR day/night camera, with Ex d cable entries and internal anti-fog heater. Designed for round-the-clock surveillance inside refineries, LNG plants and offshore process areas.",
+    "shortDescription": "ATEX/IECEx certified IR dome explosion-proof camera housing for Zone 1/2 with sealed viewing window.",
+    "price": 980,
+    "material": "Marine-Grade SS316L (EN 1.4404)",
+    "materialGrade": "316L Stainless Steel",
     "exProofRating": "Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
     "ipRating": "IP68 / IP69K",
-    "tempRange": "-40°C to +55°C",
-    "weight": "12.5 kg net",
-    "finish": "Electropolished 316L SS + RAL 7035 Powder Coat",
-    "certifications": ["ATEX 2014/34/EU", "IECEx", "ISO 9001:2015"],
+    "tempRange": "-40°C to +60°C",
+    "weight": "16 kg net (26 kg with bracket)",
+    "finish": "Electropolished + Passivated",
+    "certifications": [
+      "ATEX 2014/34/EU",
+      "IECEx",
+      "ISO 9001:2015"
+    ],
     "internalDimensions": {
-      "usableLength": "380 mm",
-      "usableDiameter": "160 mm",
-      "maxCameraSize": "N/A — Light fixture only",
-      "windowThickness": "8 mm tempered borosilicate glass"
+      "usableLength": "300 mm",
+      "usableDiameter": "210 mm",
+      "maxCameraSize": "220 × 160 × 150 mm",
+      "windowThickness": "10 mm tempered borosilicate"
+    },
+    "externalDimensions": {
+      "totalLength": "430 mm",
+      "bodyDiameter": "260 mm",
+      "sunshieldWidth": "N/A"
+    },
+    "compatibility": [
+      "Axis Q60 Series",
+      "Bosch MIC IP",
+      "Hanwha PNM-9085",
+      "Hikvision DS-2DF",
+      "Dahua SD6C",
+      "Custom bracket available"
+    ],
+    "features": [
+      "316L stainless steel dome body with CNC-finished flame paths",
+      "Sealed borosilicate window for IR day/night cameras",
+      "Ex d IIC T6 Gb / Ex tb IIIC T80°C Db certification",
+      "IP68/IP69K silicone O-ring sealing",
+      "Internal PTC anti-fog heater",
+      "2 × M25 Ex d cable gland entries",
+      "Internal and external earth bonding studs",
+      "White-label hardware, no external branding"
+    ],
+    "applications": [
+      "Oil & Gas Refineries (Zone 1 / Zone 2)",
+      "LNG Storage Facilities",
+      "Offshore Drilling Platforms",
+      "Chemical Processing Plants",
+      "Petrochemical Tank Farms"
+    ],
+    "imagePlaceholder": "explight-led-100w",
+    "featured": true,
+    "answer_lead": "The EXDome-IR100 is an ATEX and IECEx certified IR dome explosion-proof camera housing with Ex d IIC T6 Gb / Ex tb IIIC T80°C Db protection, IP68/IP69K sealing and a -40°C to +60°C rating for Zone 1 and Zone 2 infrared surveillance.",
+    "use_cases": [
+      {
+        "scenario": "Oil & Gas Refineries (Zone 1 / Zone 2)",
+        "detail": "The EXDome-IR100 is an ATEX and IECEx certified IR dome explosion-proof camera housing with Ex d IIC T6 Gb / Ex tb IIIC T80°C Db protection, IP68/IP69K sealing and a -40°C to +60°C rating for Zone 1 and Zone 2 infrared surveillance."
+      },
+      {
+        "scenario": "LNG Storage Facilities",
+        "detail": "ATEX/IECEx certified IR dome explosion-proof camera housing for Zone 1/2 with sealed viewing window."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXDome-IR100",
+      "alternative_label": "Stainless housing without Ex certification",
+      "rows": [
+        {
+          "dimension": "Hazardous area approval",
+          "ours": "ATEX + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+          "alternative": "None"
+        },
+        {
+          "dimension": "Ingress protection",
+          "ours": "IP68 / IP69K",
+          "alternative": "IP65-IP66"
+        },
+        {
+          "dimension": "Body material",
+          "ours": "Marine-Grade SS316L (EN 1.4404)",
+          "alternative": "Powder-coated mild steel"
+        }
+      ]
+    },
+    "category_keyword": "Explosion-Proof PTZ Camera Housing",
+    "image": "/images/products/ir-dome-explosion-proof-camera-housing.webp",
+    "imageAlt": "IR dome explosion-proof camera housing for hazardous areas",
+    "imageTitle": "EXDome-IR100 IR dome explosion-proof camera housing",
+    "images": [
+      "/images/products/ir-dome-explosion-proof-camera-housing.webp"
+    ]
+  },
+  {
+    "id": "explight-led-50w",
+    "name": "EXShield-SS304",
+    "slug": "explight-led-50w",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "ATEX certified explosion-proof camera housing with an integrated stainless steel sunshield, made from investment-cast SS304 for outdoor hazardous-area surveillance. The sunshield lowers solar heat gain on the sealed camera body while the flameproof enclosure and Ex d cable entries keep ignition sources contained in Zone 1 and Zone 2 installations.",
+    "shortDescription": "SS304 explosion-proof camera housing with integrated sunshield for Zone 1/2 outdoor surveillance.",
+    "price": 740,
+    "material": "SS304 Investment Cast (EN 1.4301)",
+    "materialGrade": "304 Stainless Steel",
+    "exProofRating": "Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+    "ipRating": "IP68 / IP69K",
+    "tempRange": "-40°C to +60°C",
+    "weight": "14 kg net (22 kg with bracket)",
+    "finish": "Electropolished + Passivated",
+    "certifications": [
+      "ATEX 2014/34/EU",
+      "IECEx",
+      "ISO 9001:2015"
+    ],
+    "internalDimensions": {
+      "usableLength": "320 mm",
+      "usableDiameter": "150 mm",
+      "maxCameraSize": "300 × 130 × 120 mm",
+      "windowThickness": "10 mm tempered borosilicate"
     },
     "externalDimensions": {
       "totalLength": "480 mm",
+      "bodyDiameter": "175 mm",
+      "sunshieldWidth": "210 mm"
+    },
+    "compatibility": [
+      "Axis Q60 Series",
+      "Bosch MIC IP",
+      "Hanwha PNM-9085",
+      "Hikvision DS-2DF",
+      "Dahua SD6C",
+      "Custom bracket available"
+    ],
+    "features": [
+      "SS304 investment-cast body with CNC-finished flame path",
+      "Integrated stainless sunshield reduces solar heat gain",
+      "Ex d IIC T6 Gb / Ex tb IIIC T80°C Db certification",
+      "IP68/IP69K sealing with silicone O-ring",
+      "Borosilicate camera viewing window",
+      "2 × M20 Ex d cable gland entries",
+      "Optional PTC heater and wiper",
+      "Internal and external earth bonding points"
+    ],
+    "applications": [
+      "Desert Oil Field Perimeter Surveillance",
+      "Chemical Plant Outdoor Areas",
+      "Tank Farm Camera Positions",
+      "Coastal Pipeline Monitoring",
+      "LPG Storage Facility Surveillance"
+    ],
+    "imagePlaceholder": "explight-led-50w",
+    "featured": false,
+    "answer_lead": "The EXShield-SS304 is an SS304 explosion-proof camera housing with an integrated sunshield, certified Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, sealed to IP68/IP69K and rated -40°C to +60°C for outdoor Zone 1 and Zone 2 camera deployments.",
+    "use_cases": [
+      {
+        "scenario": "Desert Oil Field Perimeter Surveillance",
+        "detail": "The EXShield-SS304 is an SS304 explosion-proof camera housing with an integrated sunshield, certified Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, sealed to IP68/IP69K and rated -40°C to +60°C for outdoor Zone 1 and Zone 2 camera deployments."
+      },
+      {
+        "scenario": "Chemical Plant Outdoor Areas",
+        "detail": "SS304 explosion-proof camera housing with integrated sunshield for Zone 1/2 outdoor surveillance."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXShield-SS304",
+      "alternative_label": "Stainless housing without Ex certification",
+      "rows": [
+        {
+          "dimension": "Hazardous area approval",
+          "ours": "ATEX + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+          "alternative": "None"
+        },
+        {
+          "dimension": "Ingress protection",
+          "ours": "IP68 / IP69K",
+          "alternative": "IP65-IP66"
+        },
+        {
+          "dimension": "Body material",
+          "ours": "SS304 Investment Cast (EN 1.4301)",
+          "alternative": "Powder-coated mild steel"
+        }
+      ]
+    },
+    "category_keyword": "Explosion-Proof PTZ Camera Housing",
+    "image": "/images/products/stainless-ex-housing-with-sunshield.webp",
+    "imageAlt": "Stainless steel explosion-proof camera housing with sunshield",
+    "imageTitle": "EXShield-SS304 stainless steel explosion-proof camera housing with sunshield",
+    "images": [
+      "/images/products/stainless-ex-housing-with-sunshield.webp"
+    ]
+  },
+  {
+    "id": "exjb-316l-6way",
+    "name": "EXFixed-316L-GW",
+    "slug": "exjb-316l-6way",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Explosion-proof fixed camera housing machined from solid 316L stainless steel with a large borosilicate glass viewing window and six M25 Ex d cable entries. Certified to ATEX and IECEx as Ex d IIC T6 Gb / Ex tb IIIC T80°C Db and sealed to IP68/IP69K, it houses a fixed industrial camera in Zone 1 and Zone 2 process areas, offshore platforms and LNG terminals.",
+    "shortDescription": "316L explosion-proof fixed camera housing with borosilicate glass window and 6 M25 Ex d entries.",
+    "price": 1180,
+    "material": "Marine-Grade SS316L (EN 1.4404)",
+    "materialGrade": "316L Stainless Steel",
+    "exProofRating": "Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+    "ipRating": "IP68 / IP69K",
+    "tempRange": "-40°C to +60°C",
+    "weight": "18 kg net (27 kg with bracket)",
+    "finish": "Electropolished + Passivated",
+    "certifications": [
+      "ATEX 2014/34/EU",
+      "IECEx",
+      "ISO 9001:2015"
+    ],
+    "internalDimensions": {
+      "usableLength": "360 mm",
+      "usableDiameter": "160 mm",
+      "maxCameraSize": "330 × 140 × 130 mm",
+      "windowThickness": "12 mm tempered borosilicate"
+    },
+    "externalDimensions": {
+      "totalLength": "510 mm",
+      "bodyDiameter": "185 mm",
+      "sunshieldWidth": "N/A"
+    },
+    "compatibility": [
+      "Axis Q60 Series",
+      "Bosch MIC IP",
+      "Hanwha PNM-9085",
+      "Hikvision DS-2DF",
+      "Dahua SD6C",
+      "Custom bracket available"
+    ],
+    "features": [
+      "Solid 316L body, investment cast and CNC finished",
+      "12 mm borosilicate glass camera window",
+      "6 × M25 Ex d certified cable gland entries",
+      "Ex d IIC T6 Gb / Ex tb IIIC T80°C Db certification",
+      "IP68/IP69K O-ring sealing",
+      "Internal anti-fog heater and optional wiper",
+      "Captive stainless lid bolts",
+      "Internal and external earth bonding studs"
+    ],
+    "applications": [
+      "Oil & Gas Refineries (Zone 1 / Zone 2)",
+      "LNG Liquefaction Terminals",
+      "Chemical Processing Plants",
+      "Offshore Platforms",
+      "Tank Farms"
+    ],
+    "imagePlaceholder": "exjb-316l-6way",
+    "featured": true,
+    "answer_lead": "The EXFixed-316L-GW is a 316L stainless steel explosion-proof fixed camera housing with a borosilicate glass window, six M25 Ex d cable entries, ATEX/IECEx Ex d IIC T6 Gb certification, IP68/IP69K sealing and a -40°C to +60°C operating range.",
+    "use_cases": [
+      {
+        "scenario": "Oil & Gas Refineries (Zone 1 / Zone 2)",
+        "detail": "The EXFixed-316L-GW is a 316L stainless steel explosion-proof fixed camera housing with a borosilicate glass window, six M25 Ex d cable entries, ATEX/IECEx Ex d IIC T6 Gb certification, IP68/IP69K sealing and a -40°C to +60°C operating range."
+      },
+      {
+        "scenario": "LNG Liquefaction Terminals",
+        "detail": "316L explosion-proof fixed camera housing with borosilicate glass window and 6 M25 Ex d entries."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXFixed-316L-GW",
+      "alternative_label": "Stainless housing without Ex certification",
+      "rows": [
+        {
+          "dimension": "Hazardous area approval",
+          "ours": "ATEX + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+          "alternative": "None"
+        },
+        {
+          "dimension": "Ingress protection",
+          "ours": "IP68 / IP69K",
+          "alternative": "IP65-IP66"
+        },
+        {
+          "dimension": "Body material",
+          "ours": "Marine-Grade SS316L (EN 1.4404)",
+          "alternative": "Powder-coated mild steel"
+        }
+      ]
+    },
+    "category_keyword": "Explosion-Proof Fixed Camera Housing",
+    "image": "/images/products/stainless-ex-camera-housing-glass-window.webp",
+    "imageAlt": "316L stainless steel explosion-proof fixed camera housing with borosilicate glass window",
+    "imageTitle": "EXFixed-316L-GW 316L explosion-proof camera housing with glass window",
+    "images": [
+      "/images/products/stainless-ex-camera-housing-glass-window.webp"
+    ]
+  },
+  {
+    "id": "exjb-ss304-4way",
+    "name": "EXFixed-SS304-W",
+    "slug": "exjb-ss304-4way",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Cost-optimized explosion-proof fixed camera housing built from SS304 investment casting with a sealed viewing window and four M20 Ex d cable entries. ATEX and IECEx certified to Ex d IIC T6 Gb and sealed to IP67, it is suited to Zone 2 camera deployments in desert oil fields, gas metering stations and LPG facilities where 304 stainless steel is sufficient.",
+    "shortDescription": "Cost-optimized SS304 explosion-proof fixed camera housing with sealed viewing window and 4 M20 entries.",
+    "price": 690,
+    "material": "SS304 Investment Cast (EN 1.4301)",
+    "materialGrade": "304 Stainless Steel",
+    "exProofRating": "Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+    "ipRating": "IP67",
+    "tempRange": "-20°C to +60°C",
+    "weight": "9.5 kg net (15 kg with bracket)",
+    "finish": "Electropolished + Passivated",
+    "certifications": [
+      "ATEX 2014/34/EU",
+      "IECEx",
+      "ISO 9001:2015"
+    ],
+    "internalDimensions": {
+      "usableLength": "270 mm",
+      "usableDiameter": "125 mm",
+      "maxCameraSize": "250 × 110 × 105 mm",
+      "windowThickness": "8 mm tempered borosilicate"
+    },
+    "externalDimensions": {
+      "totalLength": "390 mm",
+      "bodyDiameter": "145 mm",
+      "sunshieldWidth": "N/A"
+    },
+    "compatibility": [
+      "Axis Q60 Series",
+      "Bosch MIC IP",
+      "Hanwha PNM-9085",
+      "Hikvision DS-2DF",
+      "Dahua SD6C",
+      "Custom bracket available"
+    ],
+    "features": [
+      "SS304 investment-cast flameproof body",
+      "Sealed borosilicate camera viewing window",
+      "4 × M20 Ex d cable gland entries",
+      "Ex d IIC T6 Gb certification",
+      "IP67 silicone O-ring sealing",
+      "Optional sunshield and heater",
+      "RAL 7035 powder coat finish",
+      "Captive lid screws"
+    ],
+    "applications": [
+      "Gas Detection Area Camera Surveillance",
+      "Zone 2 Desert Oil Fields",
+      "LPG Storage Facilities",
+      "Compressor Stations",
+      "Pipeline Right-of-Way Monitoring"
+    ],
+    "imagePlaceholder": "exjb-ss304-4way",
+    "featured": false,
+    "answer_lead": "The EXFixed-SS304-W is an SS304 explosion-proof fixed camera housing with a sealed viewing window and four M20 Ex d cable entries, certified ATEX 2014/34/EU and IECEx to Ex d IIC T6 Gb, IP67 sealed and rated -20°C to +60°C for Zone 2 camera installations.",
+    "use_cases": [
+      {
+        "scenario": "Gas Detection Area Camera Surveillance",
+        "detail": "The EXFixed-SS304-W is an SS304 explosion-proof fixed camera housing with a sealed viewing window and four M20 Ex d cable entries, certified ATEX 2014/34/EU and IECEx to Ex d IIC T6 Gb, IP67 sealed and rated -20°C to +60°C for Zone 2 camera installations."
+      },
+      {
+        "scenario": "Zone 2 Desert Oil Fields",
+        "detail": "Cost-optimized SS304 explosion-proof fixed camera housing with sealed viewing window and 4 M20 entries."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXFixed-SS304-W",
+      "alternative_label": "Stainless housing without Ex certification",
+      "rows": [
+        {
+          "dimension": "Hazardous area approval",
+          "ours": "ATEX + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+          "alternative": "None"
+        },
+        {
+          "dimension": "Ingress protection",
+          "ours": "IP67",
+          "alternative": "IP65-IP66"
+        },
+        {
+          "dimension": "Body material",
+          "ours": "SS304 Investment Cast (EN 1.4301)",
+          "alternative": "Powder-coated mild steel"
+        }
+      ]
+    },
+    "category_keyword": "Explosion-Proof Fixed Camera Housing",
+    "image": "/images/products/stainless-ex-camera-housing-window.webp",
+    "imageAlt": "SS304 explosion-proof fixed camera housing with sealed viewing window",
+    "imageTitle": "EXFixed-SS304-W SS304 explosion-proof camera housing with viewing window",
+    "images": [
+      "/images/products/stainless-ex-camera-housing-window.webp"
+    ]
+  },
+  {
+    "id": "excg-ss316l-m25",
+    "name": "EXEnclosure-316L-M25",
+    "slug": "excg-ss316l-m25",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Heavy-duty Ex d flameproof camera enclosure machined from 316L stainless steel with side M25 cable entries and a sealed optical window. Certified to ATEX and IECEx as Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, it contains an internal explosion and cools escaping gas through precision flame paths, protecting a camera in Zone 1 and Zone 2 LNG, offshore and chemical installations.",
+    "shortDescription": "Heavy-duty 316L Ex d flameproof camera enclosure with M25 side cable entries and sealed window.",
+    "price": 1560,
+    "material": "Marine-Grade SS316L (EN 1.4404)",
+    "materialGrade": "316L Stainless Steel",
+    "exProofRating": "Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+    "ipRating": "IP68 / IP69K",
+    "tempRange": "-40°C to +60°C",
+    "weight": "22 kg net (34 kg with bracket)",
+    "finish": "Electropolished + Passivated",
+    "certifications": [
+      "ATEX 2014/34/EU",
+      "IECEx",
+      "ISO 9001:2015"
+    ],
+    "internalDimensions": {
+      "usableLength": "340 mm",
+      "usableDiameter": "165 mm",
+      "maxCameraSize": "320 × 150 × 145 mm",
+      "windowThickness": "12 mm tempered borosilicate"
+    },
+    "externalDimensions": {
+      "totalLength": "500 mm",
       "bodyDiameter": "200 mm",
       "sunshieldWidth": "N/A"
     },
     "compatibility": [
-      "Standard M25 cable gland entry",
-      "Pole mount bracket included",
-      "Wall mount adapter optional",
-      "Emergency battery backup option (+$350)"
+      "Axis Q60 Series",
+      "Bosch MIC IP",
+      "Hanwha PNM-9085",
+      "Hikvision DS-2DF",
+      "Dahua SD6C",
+      "Custom bracket available"
     ],
     "features": [
-      "100W LED array — 13,000 lm output, CRI >80",
-      "50,000-hour L70 rated lifespan (no bulb changes)",
-      "Instant-on operation, no warm-up required",
-      "Wide beam angle: 120° flood, 60° spot option",
-      "Thermal management: passive heatsink + PTC cold-start heater",
-      "Stainless steel cable gland — M25 × 1.5 entry",
-      "Surge protection: 10kV (IEC 61643-11 Class II)",
-      "Optional emergency battery backup — 90 min runtime"
+      "316L stainless steel Ex d enclosure with precision flame paths",
+      "Sealed 12 mm borosilicate optical window",
+      "M25 side cable gland entries with certified barriers",
+      "Ex d IIC T6 Gb / Ex tb IIIC T80°C Db certification",
+      "IP68/IP69K O-ring sealing",
+      "Internal PTC heater and demister",
+      "Internal and external earth bonding studs",
+      "Material traceability and hydrostatic test report"
     ],
     "applications": [
-      "Oil Refinery Process Areas (Zone 1)",
-      "LNG Liquefaction Trains",
-      "Chemical Reactor Platforms",
-      "Tank Farm Perimeter Lighting",
-      "Offshore Drill Deck Floodlighting"
-    ],
-    "imagePlaceholder": "explight-led-100w",
-    "featured": true
-  },
-  {
-    "id": "explight-led-50w",
-    "name": "EXLight LED-50W",
-    "slug": "explight-led-50w",
-    "category": "explosion-proof-light",
-    "categoryName": "Explosion-Proof Light",
-    "description": "Compact ATEX-certified LED luminaire for confined hazardous area lighting. 50W LED delivering 6,500 lumens in a lightweight SS304 body. Optimized for pipeline corridors, compressor stations, and gas metering kiosks where mounting space is limited but safety certification is mandatory. Integrated driver with 100-277V AC universal input.",
-    "shortDescription": "Compact 50W ATEX LED light, 6,500lm for confined Zone 1/2 installations with limited mounting space.",
-    "price": 450,
-    "material": "SS304 Investment Cast Body + Borosilicate Glass",
-    "materialGrade": "304 Stainless Steel",
-    "exProofRating": "Ex d IIC T6 Gb",
-    "ipRating": "IP67",
-    "tempRange": "-30°C to +50°C",
-    "weight": "6.8 kg net",
-    "finish": "RAL 7035 Powder Coat over SS304",
-    "certifications": ["ATEX 2014/34/EU", "IECEx", "ISO 9001:2015"],
-    "internalDimensions": {
-      "usableLength": "250 mm",
-      "usableDiameter": "120 mm",
-      "maxCameraSize": "N/A",
-      "windowThickness": "6 mm tempered borosilicate glass"
-    },
-    "externalDimensions": {
-      "totalLength": "340 mm",
-      "bodyDiameter": "155 mm",
-      "sunshieldWidth": "N/A"
-    },
-    "compatibility": [
-      "Standard M20 cable gland entry",
-      "Wall/Ceiling bracket included",
-      "Conduit entry M20 × 1.5",
-      "Emergency ballast option (+$250)"
-    ],
-    "features": [
-      "50W LED array — 6,500 lm, CRI >75",
-      "Compact form factor for confined spaces",
-      "Universal input 100-277V AC, 50/60Hz",
-      "Integrated driver — no external ballast needed",
-      "SS304 investment cast body, Ex d protection",
-      "M20 cable gland entry (×1)",
-      "Operating temperature -30°C to +50°C",
-      "Ideal for gas metering, pipeline, compressor stations"
-    ],
-    "applications": [
-      "Pipeline Corridor Lighting",
-      "Gas Metering Kiosks",
-      "Compressor Station Lighting",
-      "Valve Manifold Platforms",
-      "Confined Space Entry Lighting"
-    ],
-    "imagePlaceholder": "explight-led-50w",
-    "featured": false
-  },
-  {
-    "id": "exjb-316l-6way",
-    "name": "EXJB-316L 6-Way",
-    "slug": "exjb-316l-6way",
-    "category": "junction-box",
-    "categoryName": "Junction Box",
-    "description": "Heavy-duty explosion-proof junction box with 6 cable entries, engineered for Zone 1 & Zone 2 hazardous area power distribution and signal marshalling. Investment-cast 316L stainless steel body with Ex e increased safety terminals rated up to 400V/63A. Pre-certified ATEX & IECEx for rapid deployment in oil field, LNG, and chemical plant electrical infrastructure.",
-    "shortDescription": "6-entry ATEX/IECEx 316L stainless steel junction box, 400V/63A, Ex e increased safety terminals.",
-    "price": 580,
-    "material": "Investment Cast 316L Stainless Steel",
-    "materialGrade": "316L Stainless Steel",
-    "exProofRating": "Ex e IIC T6 Gb / Ex tb IIIC T80°C Db",
-    "ipRating": "IP68",
-    "tempRange": "-40°C to +55°C",
-    "weight": "8.2 kg net",
-    "finish": "Electropolished 316L",
-    "certifications": ["ATEX 2014/34/EU", "IECEx", "ISO 9001:2015"],
-    "internalDimensions": {
-      "usableLength": "280 mm",
-      "usableDiameter": "140 mm",
-      "maxCameraSize": "N/A — Electrical enclosure",
-      "windowThickness": "N/A"
-    },
-    "externalDimensions": {
-      "totalLength": "360 mm",
-      "bodyDiameter": "175 mm",
-      "sunshieldWidth": "N/A"
-    },
-    "compatibility": [
-      "6 × M25 cable gland entries",
-      "2 × M20 auxiliary entries",
-      "Internal DIN rail (×2) — 280mm length",
-      "Terminals: 4mm² to 35mm² capacity",
-      "Custom entry configuration available"
-    ],
-    "features": [
-      "6 primary entries (M25) + 2 aux (M20) — braided flame path",
-      "Ex e increased safety terminals, cage-clamp type",
-      "Rated: 400V AC / 63A per terminal",
-      "Internal DIN rail ×2 for terminal/relay mounting",
-      "316L investment-cast body — no weld seams",
-      "Captive stainless steel lid bolts",
-      "Internal & external earth bonding studs",
-      "Laser-engraved terminal ID labels included"
-    ],
-    "applications": [
-      "Oil Field Power Distribution",
-      "LNG Plant Instrumentation Marshalling",
-      "Chemical Plant Fieldbus Junction",
-      "Tank Farm Level Sensor Wiring",
-      "Offshore Platform Cable Termination"
-    ],
-    "imagePlaceholder": "exjb-316l-6way",
-    "featured": true
-  },
-  {
-    "id": "exjb-ss304-4way",
-    "name": "EXJB-SS304 4-Way",
-    "slug": "exjb-ss304-4way",
-    "category": "junction-box",
-    "categoryName": "Junction Box",
-    "description": "Compact 4-entry explosion-proof junction box for Zone 2 hazardous area signal and power distribution. SS304 investment cast body with Ex e certified terminals. Ideal for gas detection loops, emergency shutdown (ESD) valve junction, and field instrument wiring — especially in desert environments where 304 grade provides sufficient corrosion protection at a competitive price point for the Middle East market.",
-    "shortDescription": "4-entry Zone 2 junction box, SS304 body, Ex e terminals. Optimized for Middle East desert conditions.",
-    "price": 320,
-    "material": "SS304 Investment Cast (EN 1.4301)",
-    "materialGrade": "304 Stainless Steel",
-    "exProofRating": "Ex e IIC T6 Gb",
-    "ipRating": "IP67",
-    "tempRange": "-20°C to +60°C",
-    "weight": "4.5 kg net",
-    "finish": "RAL 7035 Powder Coat",
-    "certifications": ["ATEX 2014/34/EU", "IECEx", "ISO 9001:2015"],
-    "internalDimensions": {
-      "usableLength": "200 mm",
-      "usableDiameter": "110 mm",
-      "maxCameraSize": "N/A",
-      "windowThickness": "N/A"
-    },
-    "externalDimensions": {
-      "totalLength": "260 mm",
-      "bodyDiameter": "140 mm",
-      "sunshieldWidth": "N/A"
-    },
-    "compatibility": [
-      "4 × M20 cable gland entries",
-      "1 × M16 aux entry",
-      "Internal DIN rail ×1 — 180mm",
-      "Terminals: 2.5mm² to 16mm²",
-      "Pre-wired terminal strip option (+$75)"
-    ],
-    "features": [
-      "4 primary entries (M20) + 1 aux (M16)",
-      "Ex e increased safety terminals",
-      "Rated: 230V AC / 32A per terminal",
-      "SS304 body optimized for desert conditions",
-      "Silicone rubber O-ring lid seal",
-      "Captive lid screws — no dropped bolts on site",
-      "Cost-competitive for bulk Zone 2 deployments",
-      "8 weeks lead time for 100+ unit orders"
-    ],
-    "applications": [
-      "Gas Detection Loop Junction",
-      "ESD Valve Limit Switch Wiring",
-      "Field Instrument Cable Termination",
-      "Desert Oil Field Power Distribution",
-      "LPG Storage Facility Wiring"
-    ],
-    "imagePlaceholder": "exjb-ss304-4way",
-    "featured": false
-  },
-  {
-    "id": "excg-ss316l-m25",
-    "name": "EXCG-316L M25",
-    "slug": "excg-ss316l-m25",
-    "category": "cable-gland",
-    "categoryName": "Cable Gland",
-    "description": "ATEX/IECEx certified M25 barrier cable gland machined from solid 316L stainless steel bar stock. Ex d / Ex e dual-certified for both flameproof and increased safety applications. Precision-machined flame path ensures gas cooling below ignition temperature in the event of an internal explosion. Supplied with matched silicone O-ring and serrated lock washer. Full batch traceability from mill heat number through final micrometer inspection.",
-    "shortDescription": "M25 ATEX/IECEx dual-certified 316L SS barrier cable gland, Ex d/Ex e, machined from solid bar.",
-    "price": 85,
-    "material": "CNC Machined 316L Solid Bar Stock",
-    "materialGrade": "316L Stainless Steel",
-    "exProofRating": "Ex d IIC Gb / Ex e IIC Gb (dual certified)",
-    "ipRating": "IP68",
-    "tempRange": "-60°C to +130°C",
-    "weight": "0.35 kg net",
-    "finish": "Electropolished 316L",
-    "certifications": ["ATEX 2014/34/EU", "IECEx", "ISO 9001:2015"],
-    "internalDimensions": {
-      "usableLength": "85 mm overall length",
-      "usableDiameter": "M25 × 1.5 mm thread",
-      "maxCameraSize": "Cable OD range: 9.5–16.0 mm",
-      "windowThickness": "N/A"
-    },
-    "externalDimensions": {
-      "totalLength": "85 mm",
-      "bodyDiameter": "38 mm across flats (hex)",
-      "sunshieldWidth": "N/A"
-    },
-    "compatibility": [
-      "Compatible with all EXPTZ/EXJB enclosure entries",
-      "M25 × 1.5 mm pitch thread — ISO metric standard",
-      "Cable OD: 9.5mm to 16.0mm (standard insert)",
-      "Alternative inserts: 7.0–11.5mm, 12.5–20.5mm",
-      "Delrin compression cone — no cable jacket damage"
-    ],
-    "features": [
-      "316L solid bar stock — no porosity from casting",
-      "CNC-machined flame path: tolerance < 0.03mm",
-      "Dual Ex d/Ex e certification for flexible deployment",
-      "Silicone O-ring rated -60°C to +200°C",
-      "Delrin compression cone — grips without cutting jacket",
-      "Serrated stainless lock washer — anti-vibration",
-      "Full PMI traceability — material cert included",
-      "Available: M16, M20, M25, M32, M40 sizes"
-    ],
-    "applications": [
-      "Explosion-Proof Enclosure Cable Entry",
-      "Junction Box Armoured Cable Termination",
-      "LNG Cryogenic Cable Sealing",
-      "Offshore Platform Cable Transits",
-      "Chemical Plant Instrument Cable Glanding"
+      "LNG Cryogenic Terminals",
+      "Offshore Drilling Platforms",
+      "Chemical Processing Plants",
+      "Oil & Gas Refineries",
+      "Hazardous Area Perimeter Surveillance"
     ],
     "imagePlaceholder": "excg-ss316l-m25",
-    "featured": true
+    "featured": true,
+    "answer_lead": "The EXEnclosure-316L-M25 is a 316L Ex d flameproof camera enclosure with side M25 Ex d cable entries and a sealed viewing window, ATEX/IECEx certified to Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, IP68/IP69K and rated -40°C to +60°C for Zone 1 and Zone 2 camera protection.",
+    "use_cases": [
+      {
+        "scenario": "LNG Cryogenic Terminals",
+        "detail": "The EXEnclosure-316L-M25 is a 316L Ex d flameproof camera enclosure with side M25 Ex d cable entries and a sealed viewing window, ATEX/IECEx certified to Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, IP68/IP69K and rated -40°C to +60°C for Zone 1 and Zone 2 camera protection."
+      },
+      {
+        "scenario": "Offshore Drilling Platforms",
+        "detail": "Heavy-duty 316L Ex d flameproof camera enclosure with M25 side cable entries and sealed window."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXEnclosure-316L-M25",
+      "alternative_label": "Stainless housing without Ex certification",
+      "rows": [
+        {
+          "dimension": "Hazardous area approval",
+          "ours": "ATEX + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+          "alternative": "None"
+        },
+        {
+          "dimension": "Ingress protection",
+          "ours": "IP68 / IP69K",
+          "alternative": "IP65-IP66"
+        },
+        {
+          "dimension": "Body material",
+          "ours": "Marine-Grade SS316L (EN 1.4404)",
+          "alternative": "Powder-coated mild steel"
+        }
+      ]
+    },
+    "category_keyword": "Explosion-Proof Fixed Camera Housing",
+    "image": "/images/products/ex-d-flameproof-camera-enclosure.webp",
+    "imageAlt": "Ex d flameproof stainless steel camera enclosure with M25 side cable entries",
+    "imageTitle": "EXEnclosure-316L-M25 Ex d flameproof camera enclosure",
+    "images": [
+      "/images/products/ex-d-flameproof-camera-enclosure.webp"
+    ]
   },
   {
     "id": "excg-ss304-m20",
-    "name": "EXCG-SS304 M20",
+    "name": "EXBullet-SS304-M20",
     "slug": "excg-ss304-m20",
-    "category": "cable-gland",
-    "categoryName": "Cable Gland",
-    "description": "Cost-optimized M20 ATEX-certified cable gland for bulk Zone 2 deployments. SS304 machined bar stock with Ex e increased safety certification. Designed for field instrument and lighting circuit cable entry where M20 thread is standard. Supplied with matched brass locknut and earth tag. Full certification pack included — ready for Middle East and Africa EPC project material submittal.",
-    "shortDescription": "M20 cost-optimized ATEX cable gland, SS304, Ex e certified for bulk Zone 2 field instrument wiring.",
-    "price": 45,
-    "material": "CNC Machined SS304 Bar Stock + Brass Locknut",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "SS304 explosion-proof bullet camera housing with a single M20 Ex d cable entry and sealed front viewing window. ATEX and IECEx certified to Ex d IIC T6 Gb and sealed to IP66/IP68, it is a compact, cost-optimized enclosure for Zone 2 field cameras on pipelines, tank farms and utility perimeters.",
+    "shortDescription": "SS304 explosion-proof bullet camera housing with M20 Ex d entry for Zone 2 surveillance.",
+    "price": 520,
+    "material": "SS304 Investment Cast (EN 1.4301)",
     "materialGrade": "304 Stainless Steel",
-    "exProofRating": "Ex e IIC Gb",
-    "ipRating": "IP66 / IP68 (with matched seal)",
-    "tempRange": "-40°C to +110°C",
-    "weight": "0.22 kg net",
-    "finish": "Natural SS304 machined finish",
-    "certifications": ["ATEX 2014/34/EU", "IECEx", "ISO 9001:2015"],
+    "exProofRating": "Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+    "ipRating": "IP66 / IP68",
+    "tempRange": "-40°C to +60°C",
+    "weight": "6.2 kg net (9 kg with bracket)",
+    "finish": "Electropolished + Passivated",
+    "certifications": [
+      "ATEX 2014/34/EU",
+      "IECEx",
+      "ISO 9001:2015"
+    ],
     "internalDimensions": {
-      "usableLength": "65 mm overall length",
-      "usableDiameter": "M20 × 1.5 mm thread",
-      "maxCameraSize": "Cable OD: 7.0–12.0 mm",
-      "windowThickness": "N/A"
+      "usableLength": "250 mm",
+      "usableDiameter": "115 mm",
+      "maxCameraSize": "230 × 100 × 95 mm",
+      "windowThickness": "8 mm tempered borosilicate"
     },
     "externalDimensions": {
-      "totalLength": "65 mm",
-      "bodyDiameter": "31 mm across flats (hex)",
+      "totalLength": "370 mm",
+      "bodyDiameter": "135 mm",
       "sunshieldWidth": "N/A"
     },
     "compatibility": [
-      "Compatible with EXJB-SS304 4-Way entries",
-      "M20 × 1.5 mm pitch — fits all standard hazardous area enclosures",
-      "Cable OD: 7.0mm to 12.0mm",
-      "Brass locknut + stainless earth tag included",
-      "Optional armour clamping ring (+$18)"
+      "Axis Q60 Series",
+      "Bosch MIC IP",
+      "Hanwha PNM-9085",
+      "Hikvision DS-2DF",
+      "Dahua SD6C",
+      "Custom bracket available"
     ],
     "features": [
-      "SS304 bar stock — seamless machined body",
-      "Ex e certification for increased safety zones",
-      "Neoprene sealing ring — oil & UV resistant",
-      "Serrated brass locknut — positive earth connection",
-      "Complete certification pack for EPC submittal",
-      "Competitive pricing for 100+ unit orders",
-      "Standard 2-week delivery (stock held in Dubai & Lagos)",
-      "Available: M16, M20, M25, M32"
+      "SS304 investment-cast bullet camera body",
+      "Front borosilicate viewing window",
+      "1 × M20 Ex d cable gland entry",
+      "Ex d IIC T6 Gb certification",
+      "IP66/IP68 sealing",
+      "Compact form factor for narrow mounting spaces",
+      "Optional wall and pole brackets",
+      "White-label hardware, no external branding"
     ],
     "applications": [
-      "Field Instrument Transmitter Cable Entry",
-      "Zone 2 Lighting Circuit Cable Glanding",
-      "Junction Box Signal Cable Termination",
-      "Gas Detector Sensor Cable Sealing",
-      "Bulk EPC Project Material Packages"
+      "Pipeline Corridor Surveillance",
+      "Tank Farm Perimeter Cameras",
+      "Utility Substation Perimeters",
+      "Zone 2 Desert Installations",
+      "Bulk EPC Camera Packages"
     ],
     "imagePlaceholder": "excg-ss304-m20",
-    "featured": false
+    "featured": false,
+    "answer_lead": "The EXBullet-SS304-M20 is an SS304 explosion-proof bullet camera housing with an M20 Ex d cable entry, ATEX 2014/34/EU and IECEx certified to Ex d IIC T6 Gb, sealed to IP66/IP68 and rated -40°C to +60°C for Zone 2 bullet camera installations.",
+    "use_cases": [
+      {
+        "scenario": "Pipeline Corridor Surveillance",
+        "detail": "The EXBullet-SS304-M20 is an SS304 explosion-proof bullet camera housing with an M20 Ex d cable entry, ATEX 2014/34/EU and IECEx certified to Ex d IIC T6 Gb, sealed to IP66/IP68 and rated -40°C to +60°C for Zone 2 bullet camera installations."
+      },
+      {
+        "scenario": "Tank Farm Perimeter Cameras",
+        "detail": "SS304 explosion-proof bullet camera housing with M20 Ex d entry for Zone 2 surveillance."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXBullet-SS304-M20",
+      "alternative_label": "Stainless housing without Ex certification",
+      "rows": [
+        {
+          "dimension": "Hazardous area approval",
+          "ours": "ATEX + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+          "alternative": "None"
+        },
+        {
+          "dimension": "Ingress protection",
+          "ours": "IP66 / IP68",
+          "alternative": "IP65-IP66"
+        },
+        {
+          "dimension": "Body material",
+          "ours": "SS304 Investment Cast (EN 1.4301)",
+          "alternative": "Powder-coated mild steel"
+        }
+      ]
+    },
+    "category_keyword": "Explosion-Proof Fixed Camera Housing",
+    "image": "/images/products/stainless-ex-bullet-camera-housing.webp",
+    "imageAlt": "SS304 explosion-proof bullet camera housing with M20 cable entry",
+    "imageTitle": "EXBullet-SS304-M20 stainless steel explosion-proof bullet camera housing",
+    "images": [
+      "/images/products/stainless-ex-bullet-camera-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-housing-01",
+    "name": "EXCyl-01 Stainless Camera Housing",
+    "slug": "excyl-01-stainless-camera-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Cylindrical explosion-proof camera housing shown in a stainless-steel enclosure form. Supplier material, certification, ingress rating and operating range are pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Cylindrical explosion-proof camera housing; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Cylindrical camera housing form",
+      "Viewing window",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "Hazardous-area camera protection — confirm site suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-housing-01",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Request the exact product drawing, Ex certificate scope, IP test evidence, material grade and operating-temperature range before procurement. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Cylindrical Explosion-Proof Camera Housing",
+    "image": "/images/products/excam-housing-01-stainless-cylindrical-ex-housing.webp",
+    "imageAlt": "Cylindrical explosion-proof camera housing, supplier specifications pending confirmation",
+    "imageTitle": "Cylindrical explosion-proof camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-housing-01-stainless-cylindrical-ex-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-housing-03",
+    "name": "EXBullet-03 Stainless IR Housing",
+    "slug": "exbullet-03-stainless-ir-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Compact infrared bullet-style camera housing shown in a stainless enclosure form. Supplier material, certification, ingress rating and operating range are pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Compact stainless infrared explosion-proof camera housing; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Compact bullet-style housing form",
+      "Infrared camera window",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "Hazardous-area camera protection — confirm site suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-housing-03",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Request the exact product drawing, Ex certificate scope, IP test evidence, material grade and operating-temperature range before procurement. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Stainless Infrared Explosion-Proof Camera Housing",
+    "image": "/images/products/excam-housing-03-stainless-ir-bullet-ex-housing.webp",
+    "imageAlt": "Compact stainless infrared explosion-proof camera housing, supplier specifications pending confirmation",
+    "imageTitle": "Stainless infrared explosion-proof camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-housing-03-stainless-ir-bullet-ex-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-housing-04",
+    "name": "EXCyl-04 Stainless Camera Housing",
+    "slug": "excyl-04-stainless-camera-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Cylindrical camera protection housing shown with a stainless enclosure and front viewing window. Supplier material, certification, ingress rating and operating range are pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Stainless cylindrical camera housing; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Cylindrical housing form",
+      "Front viewing window",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "Hazardous-area camera protection — confirm site suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-housing-04",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Request the exact product drawing, Ex certificate scope, IP test evidence, material grade and operating-temperature range before procurement. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Stainless Cylindrical Explosion-Proof Camera Housing",
+    "image": "/images/products/excam-housing-04-stainless-ex-camera-housing.webp",
+    "imageAlt": "Stainless cylindrical explosion-proof camera housing, supplier specifications pending confirmation",
+    "imageTitle": "Stainless cylindrical explosion-proof camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-housing-04-stainless-ex-camera-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-housing-05",
+    "name": "EXCool-05 Water-Cooled Camera Housing",
+    "slug": "excool-05-water-cooled-camera-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Camera housing shown with external cooling connections for high-temperature service. Supplier material, cooling method, certification, ingress rating and operating range are pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Water-cooled camera housing candidate for high-temperature service; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "External cooling connection shown",
+      "Cylindrical housing form",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "High-temperature camera protection — confirm cooling and hazardous-area suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-housing-05",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Confirm whether the pictured connections are water cooling, air cooling or another thermal-management option before procurement. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Water-Cooled Explosion-Proof Camera Housing",
+    "image": "/images/products/excam-housing-05-water-cooled-ex-camera-housing.webp",
+    "imageAlt": "Water-cooled camera housing candidate, supplier specifications pending confirmation",
+    "imageTitle": "Water-cooled explosion-proof camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-housing-05-water-cooled-ex-camera-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-housing-07",
+    "name": "EXDome-07 Stainless Dome Housing",
+    "slug": "exdome-07-stainless-dome-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Half-dome camera housing shown in a stainless enclosure form. Supplier material, certification, ingress rating and operating range are pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Stainless dome-style explosion-proof camera housing candidate; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Dome-style housing form",
+      "Viewing dome",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "Hazardous-area camera protection — confirm site suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-housing-07",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Request the exact product drawing, Ex certificate scope, IP test evidence, material grade and operating-temperature range before procurement. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Stainless Dome Explosion-Proof Camera Housing",
+    "image": "/images/products/excam-housing-07-stainless-ex-dome-housing.webp",
+    "imageAlt": "Stainless dome-style explosion-proof camera housing candidate, supplier specifications pending confirmation",
+    "imageTitle": "Stainless dome explosion-proof camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-housing-07-stainless-ex-dome-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-housing-08",
+    "name": "EXCyl-08 Stainless IR Housing",
+    "slug": "excyl-08-stainless-ir-camera-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Cylindrical infrared camera housing shown in a stainless enclosure form. Supplier material, certification, ingress rating and operating range are pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Stainless infrared cylindrical camera housing candidate; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Cylindrical infrared housing form",
+      "Front viewing window",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "Hazardous-area camera protection — confirm site suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-housing-08",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Request the exact product drawing, Ex certificate scope, IP test evidence, material grade and operating-temperature range before procurement. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Stainless Infrared Explosion-Proof Camera Housing",
+    "image": "/images/products/excam-housing-08-stainless-ir-ex-camera-housing.webp",
+    "imageAlt": "Stainless infrared cylindrical explosion-proof camera housing candidate, supplier specifications pending confirmation",
+    "imageTitle": "Stainless infrared explosion-proof camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-housing-08-stainless-ir-ex-camera-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-housing-09",
+    "name": "EXCyl-09 Stainless Short Housing",
+    "slug": "excyl-09-stainless-short-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Short cylindrical stainless camera housing candidate from a supplier listing. Material, certification, ingress rating and operating range remain pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Short stainless cylindrical camera housing candidate; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Short cylindrical housing form",
+      "Front viewing window",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "Hazardous-area camera protection — confirm site suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-housing-09",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Request the exact drawing, certification scope, IP evidence, material grade and operating-temperature range before procurement. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Short Stainless Explosion-Proof Camera Housing",
+    "image": "/images/products/excam-housing-09-stainless-short-ex-housing.webp",
+    "imageAlt": "Short stainless cylindrical explosion-proof camera housing candidate",
+    "imageTitle": "Short stainless cylindrical camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-housing-09-stainless-short-ex-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-housing-10",
+    "name": "EXCool-10 304 Cooling Housing",
+    "slug": "excool-10-304-cooling-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Cylindrical camera housing candidate shown with external cooling hardware. Supplier material, cooling method, certification, ingress rating and operating range remain pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "304 cooling camera housing candidate; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "External cooling hardware shown",
+      "Cylindrical housing form",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "High-temperature camera protection — confirm cooling and hazardous-area suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-housing-10",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Confirm whether the pictured cooling hardware is air, water or another thermal-management method before procurement. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Cooling Explosion-Proof Camera Housing",
+    "image": "/images/products/excam-housing-10-water-cooled-304-ex-housing.webp",
+    "imageAlt": "Cooling camera housing candidate, supplier specifications pending confirmation",
+    "imageTitle": "Cooling explosion-proof camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-housing-10-water-cooled-304-ex-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-housing-11",
+    "name": "EXFixed-11 Stainless PoE Housing",
+    "slug": "exfixed-11-stainless-poe-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Stainless cylindrical fixed camera housing candidate from a supplier listing. PoE capability, material, certification, ingress rating and operating range remain pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Stainless fixed camera housing candidate; supplier PoE and certification details pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Cylindrical fixed housing form",
+      "Front camera window",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "Hazardous-area camera protection — confirm site suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-housing-11",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Do not assume the listing's PoE, IP or certification wording applies to the complete assembly. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Stainless PoE Explosion-Proof Camera Housing",
+    "image": "/images/products/excam-housing-11-stainless-poe-ex-housing.webp",
+    "imageAlt": "Stainless cylindrical camera housing candidate, supplier specifications pending confirmation",
+    "imageTitle": "Stainless PoE camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-housing-11-stainless-poe-ex-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-housing-12",
+    "name": "EXFixed-12 Chemical-Area Housing",
+    "slug": "exfixed-12-chemical-area-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Stainless cylindrical camera housing candidate shown for chemical and hazardous-area monitoring. Supplier material, certification, ingress rating and operating range remain pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Stainless camera housing candidate for chemical-area monitoring; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Stainless cylindrical housing form",
+      "Front infrared camera window",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "Chemical-area monitoring — confirm hazardous-area suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-housing-12",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Request the exact drawing, certification scope, IP evidence, material grade and operating-temperature range before procurement. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Stainless Chemical-Area Camera Housing",
+    "image": "/images/products/excam-housing-12-stainless-chemical-zone-ex-housing.webp",
+    "imageAlt": "Stainless cylindrical camera housing candidate for chemical-area monitoring",
+    "imageTitle": "Stainless chemical-area camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-housing-12-stainless-chemical-zone-ex-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-housing-13",
+    "name": "EXHighTemp-13 Stainless Housing",
+    "slug": "exhightemp-13-stainless-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Stainless cylindrical housing candidate shown in a high-temperature camera-protection listing. Supplier material, cooling method, certification, ingress rating and operating range remain pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Stainless high-temperature camera housing candidate; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Cylindrical high-temperature housing form",
+      "Front viewing window",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "High-temperature camera protection — confirm cooling and hazardous-area suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-housing-13",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Request temperature test evidence, cooling requirements, certification scope and the exact camera compatibility drawing. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "High-Temperature Stainless Camera Housing",
+    "image": "/images/products/excam-housing-13-stainless-high-temp-ex-housing.webp",
+    "imageAlt": "Stainless high-temperature camera housing candidate, supplier specifications pending confirmation",
+    "imageTitle": "High-temperature stainless camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-housing-13-stainless-high-temp-ex-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-housing-14",
+    "name": "EXFixed-14 Stainless Vision Housing",
+    "slug": "exfixed-14-stainless-vision-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Stainless cylindrical fixed camera housing candidate with a sealed front window. Supplier material, certification, ingress rating and operating range remain pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Stainless fixed camera housing candidate with sealed front window; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Stainless cylindrical fixed housing form",
+      "Sealed front viewing window",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "Hazardous-area camera protection — confirm site suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-housing-14",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Request the exact drawing, certification scope, IP evidence, material grade and operating-temperature range before procurement. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Stainless Fixed Explosion-Proof Camera Housing",
+    "image": "/images/products/excam-housing-14-stainless-vision-ex-housing.webp",
+    "imageAlt": "Stainless fixed camera housing candidate with sealed front window",
+    "imageTitle": "Stainless fixed camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-housing-14-stainless-vision-ex-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-housing-15",
+    "name": "EXIR-15 Stainless IR Housing",
+    "slug": "exir-15-stainless-ir-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Stainless infrared cylindrical camera housing candidate from a supplier listing. Supplier material, certification, ingress rating and operating range remain pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Stainless infrared cylindrical camera housing candidate; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Infrared cylindrical housing form",
+      "Front camera window",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "Hazardous-area camera protection — confirm site suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-housing-15",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Request the exact drawing, certification scope, IP evidence, material grade and operating-temperature range before procurement. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Stainless Infrared Explosion-Proof Camera Housing",
+    "image": "/images/products/excam-housing-15-stainless-ir-ex-housing.webp",
+    "imageAlt": "Stainless infrared cylindrical camera housing candidate",
+    "imageTitle": "Stainless infrared camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-housing-15-stainless-ir-ex-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-ptz-16",
+    "name": "EXPTZ-16 Stainless PTZ Housing",
+    "slug": "exptz-16-stainless-ptz-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Integrated PTZ camera housing candidate shown in a stainless cylindrical enclosure form. PTZ range, zoom, material, certification, ingress rating and operating range are pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Integrated stainless PTZ camera housing candidate; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Integrated PTZ housing form",
+      "Infrared camera modules shown",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "Hazardous-area PTZ surveillance — confirm site suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-ptz-16",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Request the complete PTZ drawing, pan/tilt and zoom specification, certificate scope, IP evidence, material grade and operating-temperature range. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Explosion-Proof PTZ Camera Housing",
+    "image": "/images/products/excam-ptz-16-stainless-ptz-housing.webp",
+    "imageAlt": "Stainless integrated PTZ explosion-proof camera housing candidate",
+    "imageTitle": "Stainless PTZ explosion-proof camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-ptz-16-stainless-ptz-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-ptz-18",
+    "name": "EXPTZ-18 Stainless Dual-Head Housing",
+    "slug": "exptz-18-stainless-dual-head-housing",
+    "category": "explosion-proof",
+    "categoryName": "Explosion-Proof",
+    "description": "Multi-module PTZ camera housing candidate shown in a stainless enclosure form. Camera configuration, PTZ range, material, certification, ingress rating and operating range are pending confirmation. This is an explosion proof camera housing candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Stainless multi-module PTZ housing candidate; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Supplier data pending confirmation",
+    "ipRating": "Supplier data pending confirmation",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Supplier data pending confirmation",
+      "usableDiameter": "Supplier data pending confirmation",
+      "maxCameraSize": "Supplier data pending confirmation",
+      "windowThickness": "Supplier data pending confirmation"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Supplier data pending confirmation",
+      "sunshieldWidth": "Supplier data pending confirmation"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Multi-module PTZ housing form",
+      "Integrated viewing modules shown",
+      "Supplier specifications pending confirmation"
+    ],
+    "applications": [
+      "Hazardous-area PTZ surveillance — confirm site suitability with supplier"
+    ],
+    "imagePlaceholder": "excam-ptz-18",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing candidate, supplier data pending confirmation. Request the complete assembly drawing, camera payload details, certificate scope, IP evidence and operating-temperature range. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Stainless Explosion-Proof PTZ Camera Housing",
+    "image": "/images/products/excam-ptz-18-stainless-ptz-housing.webp",
+    "imageAlt": "Stainless multi-module PTZ explosion-proof camera housing candidate",
+    "imageTitle": "Stainless PTZ camera housing supplier candidate",
+    "images": [
+      "/images/products/excam-ptz-18-stainless-ptz-housing.webp"
+    ]
+  },
+  {
+    "id": "excam-ptz-20",
+    "name": "EXPTZ Mount-20 Housing Bracket",
+    "slug": "exptz-mount-20-housing-bracket",
+    "category": "accessories",
+    "categoryName": "Camera Accessories",
+    "description": "Adjustable mounting bracket candidate for PTZ camera housings. Bracket material, load rating, finish, compatibility and certification status are pending confirmation. This is an explosion proof camera housing mounting bracket candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Adjustable PTZ housing mounting bracket candidate; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Not applicable to bracket alone — supplier confirmation pending",
+    "ipRating": "Not applicable to bracket alone",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Not applicable",
+      "usableDiameter": "Not applicable",
+      "maxCameraSize": "Supplier load rating pending confirmation",
+      "windowThickness": "Not applicable"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Not applicable",
+      "sunshieldWidth": "Not applicable"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Adjustable mounting plate",
+      "PTZ housing support form",
+      "Supplier load rating pending confirmation"
+    ],
+    "applications": [
+      "PTZ housing mounting — confirm load, fasteners and site classification with supplier"
+    ],
+    "imagePlaceholder": "excam-ptz-20",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing mounting bracket candidate, this is a bracket candidate, not a certified enclosure. Confirm load rating, material, dimensions, fasteners and compatibility with the selected PTZ housing. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Explosion-Proof PTZ Camera Housing Mounting Bracket",
+    "image": "/images/products/excam-ptz-20-ptz-housing-mounting-bracket.webp",
+    "imageAlt": "Adjustable PTZ camera housing mounting bracket candidate",
+    "imageTitle": "PTZ housing mounting bracket supplier candidate",
+    "images": [
+      "/images/products/excam-ptz-20-ptz-housing-mounting-bracket.webp"
+    ]
+  },
+  {
+    "id": "excam-ptz-21",
+    "name": "EXPTZ Mount-21 Stainless Bracket",
+    "slug": "exptz-mount-21-stainless-bracket",
+    "category": "accessories",
+    "categoryName": "Camera Accessories",
+    "description": "Adjustable stainless PTZ camera housing bracket candidate. Material grade, thickness, load rating, compatibility and certification status are pending confirmation. This is an explosion proof camera housing mounting bracket candidate; ATEX and IECEx status remains supplier data pending confirmation.",
+    "shortDescription": "Stainless PTZ housing bracket candidate; supplier specifications pending confirmation.",
+    "price": 0,
+    "material": "Supplier data pending confirmation",
+    "materialGrade": "Supplier data pending confirmation",
+    "exProofRating": "Not applicable to bracket alone — supplier confirmation pending",
+    "ipRating": "Not applicable to bracket alone",
+    "tempRange": "Supplier data pending confirmation",
+    "weight": "Supplier data pending confirmation",
+    "finish": "Supplier data pending confirmation",
+    "certifications": [
+      "Supplier data pending confirmation"
+    ],
+    "internalDimensions": {
+      "usableLength": "Not applicable",
+      "usableDiameter": "Not applicable",
+      "maxCameraSize": "Supplier load rating pending confirmation",
+      "windowThickness": "Not applicable"
+    },
+    "externalDimensions": {
+      "totalLength": "Supplier data pending confirmation",
+      "bodyDiameter": "Not applicable",
+      "sunshieldWidth": "Not applicable"
+    },
+    "compatibility": [
+      "Supplier data pending confirmation"
+    ],
+    "features": [
+      "Adjustable mounting plate",
+      "Stainless bracket form shown",
+      "Supplier load rating pending confirmation"
+    ],
+    "applications": [
+      "PTZ housing mounting — confirm load, fasteners and site classification with supplier"
+    ],
+    "imagePlaceholder": "excam-ptz-21",
+    "featured": false,
+    "answer_lead": "For this explosion proof camera housing mounting bracket candidate, this is a bracket candidate, not a certified enclosure. Confirm load rating, material grade, dimensions, fasteners and compatibility with the selected PTZ housing. ATEX and IECEx status must be confirmed from the supplier documentation before procurement.",
+    "use_cases": [],
+    "comparison": {
+      "ours_label": "Supplier candidate",
+      "alternative_label": "Unverified listing",
+      "rows": []
+    },
+    "category_keyword": "Stainless PTZ Camera Housing Mounting Bracket",
+    "image": "/images/products/excam-ptz-21-stainless-ptz-mounting-bracket.webp",
+    "imageAlt": "Adjustable stainless PTZ camera housing mounting bracket candidate",
+    "imageTitle": "Stainless PTZ housing bracket supplier candidate",
+    "images": [
+      "/images/products/excam-ptz-21-stainless-ptz-mounting-bracket.webp"
+    ]
   }
 ]
