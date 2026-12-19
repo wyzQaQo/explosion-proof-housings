@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/certifications", changeFrequency: "monthly" as const, priority: 0.85 },
     { path: "/contact", changeFrequency: "monthly" as const, priority: 0.8 },
     { path: "/guides/atex-zone-1-vs-zone-2", changeFrequency: "monthly" as const, priority: 0.8 },
+    { path: "/articles", changeFrequency: "weekly" as const, priority: 0.8 },
   ];
 
   const staticPages = locales.flatMap((locale) =>
