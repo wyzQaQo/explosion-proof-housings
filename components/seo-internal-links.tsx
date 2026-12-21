@@ -34,6 +34,7 @@ function localizedLinkText(text: string, href: string, locale?: string) {
       "Submit Project Specifications — Request a Custom Quotation": "إرسال مواصفات المشروع — طلب عرض سعر مخصص",
       "ATEX/IECEx/UL Certification — Equipment Marking & Standards Explained": "اعتماد ATEX/IECEx/UL — شرح وسم المعدات والمعايير",
       "ATEX Zone 1 vs Zone 2 — Camera Housing Selection Guide": "ATEX: المنطقة 1 مقابل المنطقة 2 — دليل اختيار غلاف الكاميرا",
+      "Explosion-Proof Camera Housing for Axis PTZ — 316L Compatibility Guide": "غلاف كاميرا مقاوم للانفجار لكاميرا Axis PTZ — دليل التوافق 316L",
     },
     es: {
       "Full Product Catalog — Explosion-Proof Camera Housing, Lights, Junction Boxes & Cable Glands": "Catálogo completo — carcasas de cámara antideflagrantes, luces, cajas de conexiones y prensaestopas",
@@ -50,6 +51,7 @@ function localizedLinkText(text: string, href: string, locale?: string) {
       "Submit Project Specifications — Request a Custom Quotation": "Enviar especificaciones — solicitar cotización personalizada",
       "ATEX/IECEx/UL Certification — Equipment Marking & Standards Explained": "Certificación ATEX/IECEx/UL — marcado del equipo y normas explicados",
       "ATEX Zone 1 vs Zone 2 — Camera Housing Selection Guide": "ATEX Zone 1 frente a Zone 2 — guía de selección de carcasas",
+      "Explosion-Proof Camera Housing for Axis PTZ — 316L Compatibility Guide": "Carcasa de cámara a prueba de explosión para Axis PTZ — guía de compatibilidad 316L",
     },
     ru: {
       "Full Product Catalog — Explosion-Proof Camera Housing, Lights, Junction Boxes & Cable Glands": "Полный каталог — взрывозащищённые корпуса камер, светильники, коробки и кабельные вводы",
@@ -66,6 +68,7 @@ function localizedLinkText(text: string, href: string, locale?: string) {
       "Submit Project Specifications — Request a Custom Quotation": "Передать спецификации проекта — запросить индивидуальный расчёт",
       "ATEX/IECEx/UL Certification — Equipment Marking & Standards Explained": "Сертификация ATEX/IECEx/UL — маркировка оборудования и стандарты",
       "ATEX Zone 1 vs Zone 2 — Camera Housing Selection Guide": "ATEX: зона 1 и зона 2 — руководство по выбору корпуса камеры",
+      "Explosion-Proof Camera Housing for Axis PTZ — 316L Compatibility Guide": "Взрывозащищённый корпус камеры для Axis PTZ — руководство по совместимости 316L",
     },
   };
   const extra: Record<string, [string, string, string]> = {

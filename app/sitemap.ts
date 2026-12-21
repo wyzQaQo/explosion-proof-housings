@@ -14,7 +14,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/solutions", changeFrequency: "weekly" as const, priority: 0.9 },
     { path: "/certifications", changeFrequency: "monthly" as const, priority: 0.85 },
     { path: "/contact", changeFrequency: "monthly" as const, priority: 0.8 },
+    { path: "/guides", changeFrequency: "monthly" as const, priority: 0.8 },
     { path: "/guides/atex-zone-1-vs-zone-2", changeFrequency: "monthly" as const, priority: 0.8 },
+    { path: "/guides/how-explosion-proof-cameras-work", changeFrequency: "monthly" as const, priority: 0.8 },
+    { path: "/guides/explosion-proof-housing-for-axis-ptz", changeFrequency: "monthly" as const, priority: 0.8 },
     { path: "/articles", changeFrequency: "weekly" as const, priority: 0.8 },
   ];
 
