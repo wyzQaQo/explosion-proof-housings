@@ -280,6 +280,7 @@ function ProductsCatalog() {
                   { href: "/solutions/marine-offshore", text: "Marine & Offshore — C5-M Corrosion Rated Camera Enclosures" },
                    { href: "/contact", text: locale === "ar" ? "طلب عرض حوامل CNC مخصصة — أرسلوا متطلبات المشروع" : locale === "es" ? "Solicitar cotización de soportes CNC — Comparta los requisitos del proyecto" : locale === "ru" ? "Запросить расчёт CNC-кронштейна — Передайте требования проекта" : "Request Custom CNC Bracket Quotation — Share Your Project Requirements" },
                   { href: "/guides/atex-zone-1-vs-zone-2", text: "ATEX Zone 1 vs Zone 2 Camera Housing Guide" },
+                  { href: "/guides/explosion-proof-housing-for-axis-ptz", text: "Explosion-Proof Camera Housing for Axis PTZ — 316L Compatibility Guide" },
                 ]}
               />
             </div>
