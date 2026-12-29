@@ -1,4 +1,10 @@
 node_modules/
 .next/
+.open-next/
 out/
 *.log
+.env
+.env.*
+*.bak
+*.bak.*
+*_contact_sheet.jpg

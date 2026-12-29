@@ -1,5 +1,37 @@
 [
   {
+    "id": "hydrogen-electrolyzer",
+    "name": "Hydrogen Electrolyzer & Offshore Thermal",
+    "slug": "hydrogen-electrolyzer",
+    "icon": "flame",
+    "heroImage": "/images/products/ex-h2-dual-thermal-ptz.webp",
+    "headline": "Ex d IIC T6 Dual-Spectrum Thermal Surveillance for Green Hydrogen & Offshore Platforms",
+    "subheadline": "ATEX & IECEx flameproof 316L stainless steel housings with DLC-coated germanium LWIR and borosilicate windows engineered for PEM/alkaline electrolyzer stacks, H2 compression bays, and C5-M offshore energy decks.",
+    "challenges": [
+      {
+        "title": "Gas Group IIC Hydrogen Ignition Risk",
+        "description": "Hydrogen has an ultra-low minimum ignition energy (~0.017 mJ) and narrow flame-quenching gap (MESG < 0.5 mm). Standard Ex d IIB housings designed for hydrocarbon vapors cannot safely contain an internal hydrogen ignition inside PEM or alkaline electrolyzer halls.",
+        "ourSolution": "EXH2 and EXOffshore enclosures are machined to strict Gas Group IIC flamepath tolerances per EN/IEC 60079-1 with T6 surface temperature limits (≤85°C), keeping cameras legally deployable inside Zone 1 hydrogen process rooms."
+      },
+      {
+        "title": "Invisible Hydrogen Flames & Stack Hotspots",
+        "description": "Pure hydrogen burns with a nearly invisible flame in daylight, while cell-stack membrane degradation and DC rectifier busbar faults build heat well before an audible leak alarm trips. Standard visible-only glass housings block long-wave infrared radiation.",
+        "ourSolution": "Our dual-bay front flanges isolate an 8–12 mm DLC/AR-coated germanium LWIR thermal window (7.5–14 μm) beside a heated borosilicate visible window, giving operators real-time radiometric thermal alerting and optical visual confirmation from one Ex d IIC housing."
+      },
+      {
+        "title": "Offshore Salt-Fog & Unmanned Maintenance Intervals",
+        "description": "Offshore wind-to-hydrogen converter platforms and FPSO process decks expose germanium and steel housings to chloride salt fog, 240 km/h storm gusts, and costly helicopter maintenance windows.",
+        "ourSolution": "Electropolished and passivated 316L (EN 1.4404) with 100% XRF PMI verification, external Diamond-Like Carbon (DLC) germanium hardening, FKM/FFKM seals, and integrated remote wiper/washer assemblies deliver C5-M offshore longevity."
+      }
+    ],
+    "recommendedProducts": [
+      "exh2-dual-thermal-ptz",
+      "exh2-fixed-thermal-316l",
+      "exoffshore-thermal-c5m"
+    ],
+    "whiteLabelMessage": "Delivered white-label for green hydrogen EPC contractors, electrolyzer OEMs, and offshore operators. Every enclosure ships with EN 10204 3.1 mill certificates, XRF PMI logs, 1.5× hydrostatic test records, and model-specific ATEX/IECEx documentation packages."
+  },
+  {
     "id": "oil-gas",
     "name": "Oil & Gas Refinery",
     "slug": "oil-gas",
@@ -24,7 +56,11 @@
         "ourSolution": "Our enclosures accommodate dual-sensor payloads (visible + thermal) with dedicated germanium and borosilicate windows. Integrated fiber optic rotary joints enable uninterrupted fiber connectivity even during continuous 360° pan rotation."
       }
     ],
-    "recommendedProducts": ["exptz-316l-pro", "exptz-pan-tilt-hd", "exptz-economy-ss304"],
+    "recommendedProducts": [
+      "exptz-316l-pro",
+      "exptz-pan-tilt-hd",
+      "exptz-economy-ss304"
+    ],
     "whiteLabelMessage": "We provide fully white-label hardware support, enabling seamless integration into your existing NDAA-compliant security project. Our housings ship without any external branding and include full material certs, pressure test reports, and dimensional inspection data ready for your customer's compliance package."
   },
   {
@@ -52,7 +88,11 @@
         "ourSolution": "Our quick-release wiper blade system enables single-person blade replacement in under 90 seconds without opening the sealed enclosure. The nano-ceramic overcoat on MarinePro housings repels salt deposits, reducing cleaning frequency by 70% compared to standard powder-coated housings."
       }
     ],
-    "recommendedProducts": ["marinepro-ss304", "marinecorr-titanium", "exptz-316l-pro"],
+    "recommendedProducts": [
+      "marinepro-ss304",
+      "marinecorr-titanium",
+      "exptz-316l-pro"
+    ],
     "whiteLabelMessage": "We support full OEM integration with your existing marine security systems. All housings include DNV GL material traceability, NORSOK M-650 qualified material certifications, and complete Factory Acceptance Test documentation suitable for major EPC project submission."
   },
   {
@@ -80,7 +120,11 @@
         "ourSolution": "12 mm borosilicate sight glass (with 14 mm sapphire option on MarineCorr Ti) provides IK10+ impact resistance — exceeding EN 62262 requirements. The 316L cast body wall thickness (minimum 8 mm) resists small arms fire from intermediate distances. Tamper-proof security fasteners with proprietary drive patterns prevent unauthorized access."
       }
     ],
-    "recommendedProducts": ["exptz-pan-tilt-hd", "exptz-316l-pro", "marinecorr-titanium"],
+    "recommendedProducts": [
+      "exptz-pan-tilt-hd",
+      "exptz-316l-pro",
+      "marinecorr-titanium"
+    ],
     "whiteLabelMessage": "All border security housings are delivered with zero external branding, NDAA compliance letter, material origin certificates (mill test reports per heat number), and full dimensional inspection data. We are prepared to sign mutual NDA and government end-user certificates before quotation."
   },
   {
@@ -103,7 +147,11 @@
         "ourSolution": "IP69K rating means our housings survive 80°C water at 80-100 bar from four angles — meeting the most demanding washdown requirements. The fully electropolished internal surface eliminates crevices where bacteria could harbor, enabling pharmaceutical-grade cleanliness validation."
       }
     ],
-    "recommendedProducts": ["exptz-316l-pro", "marinecorr-titanium", "exptz-compact"],
+    "recommendedProducts": [
+      "exptz-316l-pro",
+      "marinecorr-titanium",
+      "exptz-compact"
+    ],
     "whiteLabelMessage": "Chemical industry housings include full FDA 21 CFR compliant material declarations for food-contact applications, USP Class VI certification for pharmaceutical use, and complete elastomer compatibility data for your specific process chemistry."
   }
 ]

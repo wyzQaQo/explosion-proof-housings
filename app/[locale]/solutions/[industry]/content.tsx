@@ -49,13 +49,16 @@ export function SolutionDetailContent({ industry, locale = "en" }: { industry: s
   const recommendedProducts = localizedData.products.filter((p) =>
     solution.recommendedProducts.includes(p.id)
   );
-  const solutionLabel = locale === "ar"
-    ? { "border-security": "كاميرات أمن الحدود", chemical: "كاميرا مقاومة للانفجار للمصانع الكيميائية", "marine-offshore": "غلاف كاميرا بحري للمنصات البحرية", "oil-gas": "كاميرا مقاومة للانفجار للنفط والغاز" }[solution.id]
-    : locale === "es"
-      ? { "border-security": "cámara para seguridad fronteriza", chemical: "cámara antideflagrante para planta química", "marine-offshore": "carcasa de cámara marina offshore", "oil-gas": "cámara antideflagrante para petróleo y gas" }[solution.id]
-      : locale === "ru"
-        ? { "border-security": "корпус камеры для охраны границ", chemical: "взрывозащищённая камера для химического производства", "marine-offshore": "морской корпус камеры для платформ", "oil-gas": "взрывозащищённая камера для нефтегаза" }[solution.id]
-        : { "border-security": "Border Security Camera Housing", chemical: "Chemical Plant Explosion-Proof Camera", "marine-offshore": "Offshore Marine Camera Housing", "oil-gas": "Oil and Gas Explosion-Proof Camera Housing" }[solution.id];
+  const solutionLabel =
+    locale === "de"
+      ? { "hydrogen-electrolyzer": "Dual-Spektrum Wärmebild-Ex-Gehäuse", "border-security": "Kameragehäuse für kritische Infrastruktur", chemical: "Ex-Kameragehäuse für Chemieanlagen", "marine-offshore": "Offshore-Marine-Kameragehäuse", "oil-gas": "Ex-Kameragehäuse für Öl & Gas" }[solution.id]
+      : locale === "ar"
+        ? { "hydrogen-electrolyzer": "أغلفة حرارية مزدوجة الطيف Ex d IIC", "border-security": "كاميرات أمن الحدود", chemical: "كاميرا مقاومة للانفجار للمصانع الكيميائية", "marine-offshore": "غلاف كاميرا بحري للمنصات البحرية", "oil-gas": "كاميرا مقاومة للانفجار للنفط والغاز" }[solution.id]
+        : locale === "es"
+          ? { "hydrogen-electrolyzer": "carcasa térmica doble espectro Ex d IIC", "border-security": "cámara para seguridad fronteriza", chemical: "cámara antideflagrante para planta química", "marine-offshore": "carcasa de cámara marina offshore", "oil-gas": "cámara antideflagrante para petróleo y gas" }[solution.id]
+          : locale === "ru"
+            ? { "hydrogen-electrolyzer": "двухспектральный тепловизионный корпус Ex d IIC", "border-security": "корпус камеры для охраны границ", chemical: "взрывозащищённая камера для химического производства", "marine-offshore": "морской корпус камеры для платформ", "oil-gas": "взрывозащищённая камера для нефтегаза" }[solution.id]
+            : { "hydrogen-electrolyzer": "Dual-Spectrum Thermal Ex d IIC Housing", "border-security": "Border Security Camera Housing", chemical: "Chemical Plant Explosion-Proof Camera", "marine-offshore": "Offshore Marine Camera Housing", "oil-gas": "Oil and Gas Explosion-Proof Camera Housing" }[solution.id];
 
   return (
     <div className="min-h-screen">
@@ -102,7 +105,7 @@ export function SolutionDetailContent({ industry, locale = "en" }: { industry: s
               <ScrollReveal key={challenge.title} delay={i * 0.1}>
                 <SpotlightCard className="p-6">
                    <h3 className="mb-3 font-mono text-sm font-bold tracking-wider text-red-400">
-                     {locale === "ar" ? `التحدي 0${i + 1}` : locale === "es" ? `DESAFÍO 0${i + 1}` : locale === "ru" ? `ЗАДАЧА 0${i + 1}` : `CHALLENGE 0${i + 1}`}
+                     {locale === "de" ? `HERAUSFORDERUNG 0${i + 1}` : locale === "ar" ? `التحدي 0${i + 1}` : locale === "es" ? `DESAFÍO 0${i + 1}` : locale === "ru" ? `ЗАДАЧА 0${i + 1}` : `CHALLENGE 0${i + 1}`}
                   </h3>
                   <h4 className="font-sans text-lg font-bold text-zinc-100">
                     {challenge.title}
@@ -126,7 +129,7 @@ export function SolutionDetailContent({ industry, locale = "en" }: { industry: s
       </section>
 
       {/* Recommended Products */}
-      <section className="border-t border-white/[0.06] py-16">
+      <section className="cv-auto border-t border-white/[0.06] py-16">
         <div className="container">
           <ScrollReveal>
             <h2 className="mb-8 font-sans text-2xl font-bold tracking-tight text-zinc-100">
@@ -172,7 +175,7 @@ export function SolutionDetailContent({ industry, locale = "en" }: { industry: s
               <div className="flex items-center gap-3 mb-4">
                 <Lock className="h-5 w-5 text-emerald-400" />
                 <h3 className="font-mono text-sm font-bold tracking-wider text-emerald-400">
-                   {locale === "ar" ? "علامة بيضاء وجاهز لاتفاقية NDA" : locale === "es" ? "MARCA BLANCA Y LISTO PARA NDA" : locale === "ru" ? "WHITE-LABEL И ГОТОВНОСТЬ К NDA" : "WHITE-LABEL & NDA-READY"}
+                   {locale === "de" ? "WHITE-LABEL & NDA-FÄHIG" : locale === "ar" ? "علامة بيضاء وجاهز لاتفاقية NDA" : locale === "es" ? "MARCA BLANCA Y LISTO PARA NDA" : locale === "ru" ? "WHITE-LABEL И ГОТОВНОСТЬ К NDA" : "WHITE-LABEL & NDA-READY"}
                 </h3>
               </div>
               <p className="font-mono text-xs leading-relaxed text-zinc-400">
@@ -189,10 +192,10 @@ export function SolutionDetailContent({ industry, locale = "en" }: { industry: s
           <ScrollReveal>
             <div className="text-center">
               <h2 className="font-sans text-2xl font-bold tracking-tight text-zinc-100">
-                 {locale === "ar" ? `هل أنتم مستعدون لمناقشة متطلبات ${solution.name}؟` : locale === "es" ? `¿Listo para hablar de sus requisitos de ${solution.name}?` : locale === "ru" ? `Обсудить требования к ${solution.name}?` : `Ready to Discuss Your ${solution.name} Requirements?`}
+                 {locale === "de" ? `Projektanforderungen für ${solution.name} besprechen?` : locale === "ar" ? `هل أنتم مستعدون لمناقشة متطلبات ${solution.name}؟` : locale === "es" ? `¿Listo para hablar de sus requisitos de ${solution.name}?` : locale === "ru" ? `Обсудить требования к ${solution.name}?` : `Ready to Discuss Your ${solution.name} Requirements?`}
               </h2>
                <p className="mx-auto mt-3 max-w-xl font-mono text-xs leading-relaxed text-zinc-500">
-                 {locale === "ar" ? "أرسلوا مواصفات الكاميرا وظروف الموقع. سيوصي مهندسونا بالتكوين الأمثل للغلاف مع وثائق امتثال كاملة." : locale === "es" ? "Envíenos las especificaciones de la cámara y las condiciones del sitio. Nuestros ingenieros recomendarán la configuración óptima con documentación completa de cumplimiento." : locale === "ru" ? "Передайте характеристики камеры и условия объекта. Инженеры предложат оптимальную конфигурацию корпуса с полным комплектом документов соответствия." : "Send us your camera specifications and site conditions. Our engineers will recommend the optimal housing configuration with complete compliance documentation."}
+                 {locale === "de" ? "Senden Sie uns Kameraspezifikationen und Standortbedingungen. Unsere Ingenieure empfehlen die optimale Gehäusekonfiguration samt Nachweisen." : locale === "ar" ? "أرسلوا مواصفات الكاميرا وظروف الموقع. سيوصي مهندسونا بالتكوين الأمثل للغلاف مع وثائق امتثال كاملة." : locale === "es" ? "Envíenos las especificaciones de la cámara y las condiciones del sitio. Nuestros ingenieros recomendarán la configuración óptima con documentación completa de cumplimiento." : locale === "ru" ? "Передайте характеристики камеры и условия объекта. Инженеры предложат оптимальную конфигурацию корпуса с полным комплектом документов соответствия." : "Send us your camera specifications and site conditions. Our engineers will recommend the optimal housing configuration with complete compliance documentation."}
               </p>
               <div className="mt-6 flex flex-wrap justify-center gap-4">
                 <Button
@@ -266,7 +269,7 @@ export function SolutionDetailContent({ industry, locale = "en" }: { industry: s
                  title={copy.ui.relatedResources}
                 links={[
                   { href: "/certifications", text: "ATEX/IECEx/UL Certification Documentation — Full Technical Specs" },
-                  { href: "/products", text: "Complete Hazardous Area Product Catalog — All 12 Models" },
+                  { href: "/products", text: "Complete Hazardous Area Product Catalog — All Models" },
                   { href: "/contact", text: "Submit Project Specifications — Request a Custom Quotation" },
                 ]}
               />

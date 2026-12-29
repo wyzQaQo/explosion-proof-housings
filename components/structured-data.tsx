@@ -9,18 +9,15 @@ export function OrganizationSchema({ locale = "en" }: { locale?: string }) {
     name: companyInfo.name,
     url: siteConfig.url,
     description: siteConfig.description,
-    logo: `${siteConfig.url}/logo.png`,
+    logo: `${siteConfig.url}/logo.svg`,
     foundingDate: companyInfo.founded,
-    numberOfEmployees: {
-      "@type": "QuantitativeValue",
-      value: parseInt(companyInfo.employees) || 200,
-    },
     contactPoint: {
       "@type": "ContactPoint",
       telephone: companyInfo.phone,
       email: companyInfo.email,
       contactType: "sales",
-     availableLanguage: ["English", "Arabic", "Spanish", "Russian", "Chinese"],
+      url: companyInfo.whatsapp,
+      availableLanguage: ["English", "German", "Arabic", "Spanish", "Russian"],
     },
     address: {
       "@type": "PostalAddress",
@@ -60,7 +57,7 @@ export function WebSiteSchema({ locale = "en" }: { locale?: string }) {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: `${siteConfig.url}/products?search={search_term_string}`,
+        urlTemplate: `${siteConfig.url}/${locale}/products?search={search_term_string}`,
       },
       "query-input": "required name=search_term_string",
     },
@@ -396,8 +393,10 @@ export function ProductFAQSchema({
 // ==================== ItemList Schema for Product Listing ====================
 export function ItemListSchema({
   items,
+  locale = "en",
 }: {
   items: { name: string; slug: string; description: string }[];
+  locale?: string;
 }) {
   const data = {
     "@context": "https://schema.org",
@@ -409,7 +408,7 @@ export function ItemListSchema({
         "@type": "Product",
         name: item.name,
         description: item.description,
-        url: `${siteConfig.url}/products/${item.slug}`,
+        url: `${siteConfig.url}/${locale}/products/${item.slug}`,
       },
     })),
   };

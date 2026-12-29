@@ -9,13 +9,17 @@
     "SS304 Investment Cast Body + Borosilicate Glass": "Корпус SS304, литьё по инвестиционной технологии, + боросиликатное стекло",
     "Investment Cast 316L Stainless Steel": "Нержавеющая сталь 316L, литьё по инвестиционной технологии",
     "CNC Machined 316L Solid Bar Stock": "Стальной круглый прокат 316L, фрезеровка на станках с ЧПУ",
-    "CNC Machined SS304 Bar Stock + Brass Locknut": "Прокат SS304, фрезеровка на станках с ЧПУ, + латунная контргайка"
+    "CNC Machined SS304 Bar Stock + Brass Locknut": "Прокат SS304, фрезеровка на станках с ЧПУ, + латунная контргайка",
+    "Electropolished SS316L (EN 1.4404)": "Электрополированная сталь SS316L (EN 1.4404)",
+    "Investment-Cast SS316L (EN 1.4404)": "Литая сталь SS316L (EN 1.4404)",
+    "Super-Passivated SS316L (EN 1.4404) + FKM/FFKM Seals": "Глубоко пассивированная SS316L (EN 1.4404) + FKM/FFKM"
   },
   "materialGrade": {
     "316L Stainless Steel": "Нержавеющая сталь 316L",
     "304 Stainless Steel": "Нержавеющая сталь 304",
     "316L Stainless Steel + Borosilicate Glass": "Нержавеющая сталь 316L + боросиликатное стекло",
-    "Titanium Grade 2": "Титан класса 2"
+    "Titanium Grade 2": "Титан класса 2",
+    "316L Marine-Grade Stainless Steel": "Морская нержавеющая сталь 316L"
   },
   "finish": {
     "Electropolished + Passivated": "Электрополировка + пассивация",
@@ -28,7 +32,9 @@
     "RAL 7035 Powder Coat over SS304": "Порошковое покрытие RAL 7035 по SS304",
     "Electropolished 316L": "316L с электрополировкой",
     "RAL 7035 Powder Coat": "Порошковое покрытие RAL 7035",
-    "Natural SS304 Machined Finish": "Натуральный обработанный вид SS304"
+    "Natural SS304 Machined Finish": "Натуральный обработанный вид SS304",
+    "Electropolished + Passivated (C5-M marine grade)": "Электрополировка + пассивация (морской класс C5-M)",
+    "Electropolished 316L + Passivated Marine Finish": "Электрополированная 316L + морская пассивация"
   },
   "weight": {
     "28 kg net (45 kg with mounting bracket)": "28 кг нетто (45 кг с монтажным кронштейном)",
@@ -42,7 +48,10 @@
     "8.2 kg net": "8.2 кг нетто",
     "4.5 kg net": "4.5 кг нетто",
     "0.35 kg net": "0.35 кг нетто",
-    "0.22 kg net": "0.22 кг нетто"
+    "0.22 kg net": "0.22 кг нетто",
+    "34 kg net (48 kg with mounting bracket)": "34 кг нетто (48 кг с кронштейном)",
+    "14.5 kg net (21 kg with bracket)": "14,5 кг нетто (21 кг с кронштейном)",
+    "39 kg net (56 kg with marine pedestal)": "39 кг нетто (56 кг с морским пьедесталом)"
   },
   "exProofRating": {
     "N/A — Non-hazardous area": "Н/П — неопасная зона",
@@ -50,7 +59,8 @@
   },
   "ipRating": {
     "IP68 / IP69K (subsea rating available)": "IP68 / IP69K (возможна подводная классификация)",
-    "IP66 / IP68 (with matched seal)": "IP66 / IP68 (с согласованным уплотнением)"
+    "IP66 / IP68 (with matched seal)": "IP66 / IP68 (с согласованным уплотнением)",
+    "IP68 / IP69K (C5-M ISO 12944)": "IP68 / IP69K (морской C5-M ISO 12944)"
   },
   "dimensions": {
     "12 mm tempered borosilicate": "Закалённый боросиликат 12 мм",
@@ -69,7 +79,11 @@
     "Cable OD range: 9.5–16.0 mm": "Диапазон наружного диаметра кабеля: 9.5–16.0 мм",
     "Cable OD: 7.0–12.0 mm": "Наружный диаметр кабеля: 7.0–12.0 мм",
     "38 mm across flats (hex)": "38 мм по граням (шестигранник)",
-    "31 mm across flats (hex)": "31 мм по граням (шестигранник)"
+    "31 mm across flats (hex)": "31 мм по граням (шестигранник)",
+    "180 mm (dual-bay optical + LWIR)": "180 мм (двойной отсек оптика + LWIR)",
+    "10 mm DLC-coated Germanium (8–14 μm) + 12 mm borosilicate": "Германий 10 мм с DLC (8–14 мкм) + боросиликат 12 мм",
+    "8 mm AR/DLC-coated Germanium (7.5–14 μm) + 10 mm borosilicate": "Германий 8 мм AR/DLC (7,5–14 мкм) + боросиликат 10 мм",
+    "12 mm DLC-coated Germanium (LWIR) + 12 mm heated borosilicate": "Германий 12 мм DLC (LWIR) + обогреваемый боросиликат 12 мм"
   },
   "compatibility": {
     "Axis Q60 Series": "Серия Axis Q60",
@@ -123,6 +137,18 @@
     "M20 × 1.5 mm pitch — fits all standard hazardous area enclosures": "Шаг M20 × 1.5 мм — подходит для всех стандартных корпусов опасных зон",
     "Cable OD: 7.0mm to 12.0mm": "Наружный диаметр кабеля: от 7.0 мм до 12.0 мм",
     "Brass locknut + stainless earth tag included": "Латунная контргайка + бирка заземления из нержавеющей стали в комплекте",
-    "Optional armour clamping ring (+$18)": "Опциональное кольцо для зажима брони (+$18)"
+    "Optional armour clamping ring (+$18)": "Опциональное кольцо для зажима брони (+$18)",
+    "FLIR A-Series / FC-Series LWIR cores": "Тепловизионные модули FLIR A-Series / FC-Series",
+    "Axis Q19 / Q87 thermal-optical modules": "Двухспектральные модули Axis Q19 / Q87",
+    "Bosch MIC IP Fusion 9000i": "Bosch MIC IP Fusion 9000i",
+    "Hanwha TNO-4041T / TNO-7180": "Hanwha TNO-4041T / TNO-7180",
+    "Custom CNC thermal-optical payload bracket": "Индивидуальный CNC-кронштейн для тепловизора",
+    "FLIR A50 / A70 / A400 thermal cores": "Тепловизионные модули FLIR A50 / A70 / A400",
+    "Axis Q1951-E / Q1961-TE radiometric modules": "Радиометрические модули Axis Q1951-E / Q1961-TE",
+    "Hanwha TNO-3030T / TNO-4030T": "Hanwha TNO-3030T / TNO-4030T",
+    "Hikvision DS-2TD bi-spectrum bullet modules": "Двухспектральные модули Hikvision DS-2TD",
+    "FLIR PT-Series HD / Ranger thermal-optical payloads": "Тепловизионно-оптические блоки FLIR PT-Series HD / Ranger",
+    "Axis Q8752-E / Q8750 bispectral positioning cores": "Биспектральные модули Axis Q8752-E / Q8750",
+    "Custom offshore thermal + long-range zoom optics": "Морская тепловизионная и длиннофокусная оптика на заказ"
   }
 }

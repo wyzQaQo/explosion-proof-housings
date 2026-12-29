@@ -1,20 +1,177 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { routing } from "@/i18n/routing";
+import { routing, type Locale } from "@/i18n/routing";
 import { pageMetadata } from "@/lib/page-metadata";
 
-type Locale = "en" | "ar" | "es" | "ru";
-const content: Record<Locale, { title: string; description: string; h1: string; intro: string; zone1: string; zone2: string; selection: string; certification: string; price: string; cta: string }> = {
-  en: { title: "ATEX Zone 1 vs Zone 2 Camera Housing Guide", description: "A practical guide to selecting explosion-proof camera housings for ATEX Zone 1 and Zone 2 installations using the documented Ex d, Ex tb and T6 classifications.", h1: "ATEX Zone 1 vs Zone 2 Camera Housing", intro: "Zone classification describes how likely an explosive gas atmosphere is to be present. It is a site classification, not a substitute for checking the equipment marking, certificate scope, gas group, temperature class and ambient range for the selected housing.", zone1: "Zone 1 is an area where an explosive gas atmosphere is likely to occur occasionally during normal operation. The documented EXPTZ products use flameproof Ex d protection and include models marked for Zone 1 and Zone 2 applications.", zone2: "Zone 2 is an area where an explosive gas atmosphere is not likely during normal operation, but could exist for a short period if it occurs. Equipment selection still depends on the complete hazardous-area specification; Zone 2 should not be treated as a generic non-hazardous area.", selection: "For a camera housing, confirm the camera payload and dimensions, installation zone, gas or dust group, temperature class, ambient temperature, ingress protection and cable-entry requirements. The documented EXPTZ-316L Pro, for example, is listed as Ex d IIC T6 Gb / Ex tb IIIC T80°C Db with IP68/IP69K and a -40°C to +60°C range.", certification: "ATEX 2014/34/EU information on this site describes Group II equipment, category 2G for Zone 1 and 2D for Zone 21, with Ex d flameproof protection and Ex tb dust protection. IECEx is shown as an international certificate system. Always request the certificate and marking for the exact model before approval.", price: "There is no universal Zone 1 or Zone 2 price. A quotation depends on the selected housing, material, camera size, cable glands, mounting arrangement, certification scope, quantity and required documentation. Submit those project details for a quotation rather than relying on an unsupported price estimate.", cta: "Request a project-specific quotation" },
-  ar: { title: "دليل غلاف الكاميرا ATEX للمنطقة 1 والمنطقة 2", description: "دليل عملي لاختيار أغلفة الكاميرات المقاومة للانفجار لتركيبات ATEX في المنطقة 1 والمنطقة 2 اعتماداً على تصنيفات Ex d وEx tb وT6 الموثقة.", h1: "غلاف كاميرا ATEX: المنطقة 1 مقابل المنطقة 2", intro: "يوضح تصنيف المنطقة مدى احتمال وجود جو غازي قابل للانفجار. وهو تصنيف للموقع، ولا يغني عن مراجعة وسم المعدة ونطاق الشهادة ومجموعة الغاز وفئة الحرارة ونطاق درجة الحرارة للطراز المختار.", zone1: "المنطقة 1 هي منطقة يُحتمل فيها ظهور جو غازي قابل للانفجار أحياناً أثناء التشغيل العادي. تستخدم منتجات EXPTZ الموثقة حماية Ex d ضد اللهب، وتشمل طرازات مخصصة لتطبيقات المنطقة 1 والمنطقة 2.", zone2: "المنطقة 2 هي منطقة لا يُتوقع فيها ظهور الجو القابل للانفجار أثناء التشغيل العادي، لكنه قد يظهر لفترة قصيرة عند حدوث خلل. يعتمد الاختيار مع ذلك على المواصفة الكاملة للموقع؛ ولا ينبغي اعتبار المنطقة 2 منطقة غير خطرة بشكل عام.", selection: "بالنسبة لغلاف الكاميرا، يجب تأكيد الحمولة والأبعاد والمنطقة ومجموعة الغاز أو الغبار وفئة الحرارة ودرجة الحرارة المحيطة ودرجة الحماية ومتطلبات مداخل الكابلات. يرد طراز EXPTZ-316L Pro، مثلاً، بتصنيف Ex d IIC T6 Gb / Ex tb IIIC T80°C Db وIP68/IP69K ونطاق -40 إلى +60 درجة مئوية.", certification: "توضح معلومات ATEX 2014/34/EU في هذا الموقع معدات المجموعة II والفئة 2G للمنطقة 1 و2D للمنطقة 21، مع حماية Ex d ضد اللهب وEx tb للغبار. وتعرض IECEx كنظام شهادات دولي. اطلب دائماً الشهادة والوسم للطراز المحدد قبل الاعتماد.", price: "لا يوجد سعر عام موحد للمنطقة 1 أو المنطقة 2. يعتمد العرض على الغلاف والمادة وحجم الكاميرا ومداخل الكابلات والتثبيت ونطاق الشهادة والكمية والمستندات المطلوبة. أرسل تفاصيل المشروع للحصول على عرض بدلاً من الاعتماد على تقدير غير موثق.", cta: "اطلب عرضاً خاصاً بالمشروع" },
-  es: { title: "Guía de carcasas ATEX: Zona 1 frente a Zona 2", description: "Guía práctica para seleccionar carcasas de cámara a prueba de explosión para instalaciones ATEX de Zona 1 y Zona 2 usando las clasificaciones documentadas Ex d, Ex tb y T6.", h1: "Carcasa de cámara ATEX: Zona 1 frente a Zona 2", intro: "La clasificación de zona describe la probabilidad de presencia de una atmósfera de gas explosiva. Es una clasificación del emplazamiento y no sustituye la revisión del marcado, el alcance del certificado, el grupo de gas, la clase de temperatura y el rango ambiental del modelo elegido.", zone1: "La Zona 1 es un área donde una atmósfera de gas explosiva puede aparecer ocasionalmente durante el funcionamiento normal. Los productos EXPTZ documentados utilizan protección antideflagrante Ex d e incluyen modelos indicados para aplicaciones de Zona 1 y Zona 2.", zone2: "La Zona 2 es un área donde no se espera una atmósfera explosiva durante el funcionamiento normal, pero podría existir brevemente si se produce una condición anormal. La selección sigue dependiendo de la especificación completa del emplazamiento; Zona 2 no significa automáticamente zona no peligrosa.", selection: "Para una carcasa de cámara, confirme la carga útil y sus dimensiones, la zona, el grupo de gas o polvo, la clase de temperatura, la temperatura ambiente, la protección IP y las entradas de cable. El modelo EXPTZ-316L Pro figura, por ejemplo, como Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, IP68/IP69K y -40°C a +60°C.", certification: "La información ATEX 2014/34/UE de este sitio describe equipos del Grupo II, categoría 2G para Zona 1 y 2D para Zona 21, con protección Ex d y Ex tb. IECEx se presenta como un sistema internacional de certificación. Solicite siempre el certificado y el marcado del modelo exacto antes de aprobarlo.", price: "No existe un precio universal para Zona 1 o Zona 2. La cotización depende de la carcasa, el material, el tamaño de cámara, los prensaestopas, el montaje, el alcance de certificación, la cantidad y la documentación solicitada. Envíe los datos del proyecto para una cotización, sin asumir una cifra no documentada.", cta: "Solicitar una cotización para el proyecto" },
-  ru: { title: "Руководство по корпусам ATEX: зона 1 и зона 2", description: "Практическое руководство по выбору взрывозащищённых корпусов камер для установок ATEX зоны 1 и зоны 2 на основе документированных обозначений Ex d, Ex tb и T6.", h1: "Корпус камеры ATEX: зона 1 и зона 2", intro: "Классификация зоны показывает вероятность присутствия взрывоопасной газовой атмосферы. Это характеристика объекта, поэтому дополнительно нужно проверить маркировку оборудования, область сертификата, газовую группу, температурный класс и диапазон окружающей температуры выбранной модели.", zone1: "Зона 1 — место, где взрывоопасная газовая атмосфера может периодически возникать при нормальной работе. В документированных изделиях EXPTZ применяется взрывонепроницаемая защита Ex d; модели указаны для применения в зонах 1 и 2.", zone2: "Зона 2 — место, где взрывоопасная атмосфера обычно не возникает при нормальной работе, но может появиться на короткое время при неисправности. Выбор всё равно определяется полной спецификацией объекта; зона 2 не является автоматически безопасной зоной.", selection: "Для корпуса камеры проверьте полезную нагрузку и размеры камеры, зону установки, газовую или пылевую группу, температурный класс, окружающую температуру, степень защиты и кабельные вводы. Для EXPTZ-316L Pro, например, указаны Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, IP68/IP69K и диапазон -40°C…+60°C.", certification: "Информация ATEX 2014/34/EU на сайте описывает оборудование группы II, категорию 2G для зоны 1 и 2D для зоны 21, с защитой Ex d и Ex tb. IECEx представлен как международная система сертификации. Перед согласованием запросите сертификат и маркировку именно выбранной модели.", price: "Универсальной цены для зоны 1 или зоны 2 нет. Стоимость предложения зависит от корпуса, материала, размера камеры, кабельных вводов, крепления, области сертификации, количества и требуемой документации. Передайте данные проекта для расчёта, не используя неподтверждённую цифру.", cta: "Запросить расчёт для проекта" },
+const content: Record<
+  Locale,
+  {
+    eyebrow: string;
+    title: string;
+    description: string;
+    h1: string;
+    intro: string;
+    zone1: string;
+    zone2: string;
+    selectionHeading: string;
+    selection: string;
+    certHeading: string;
+    certification: string;
+    priceHeading: string;
+    price: string;
+    cta: string;
+  }
+> = {
+  en: {
+    eyebrow: "Technical Guide",
+    title: "ATEX Zone 1 vs Zone 2 Camera Housing Guide",
+    description: "Practical guide to selecting Ex d IIC T6 explosion-proof and dual-spectrum thermal camera housings for ATEX Zone 1 and Zone 2 sites.",
+    h1: "ATEX Zone 1 vs Zone 2 Camera Housing",
+    intro: "Zone classification describes how likely an explosive gas atmosphere is to be present. It is a site classification, not a substitute for checking equipment marking, certificate scope, gas group (including IIC for hydrogen), temperature class, and ambient range.",
+    zone1: "Zone 1 is an area where an explosive gas atmosphere is likely to occur occasionally during normal operation. The documented EXPTZ and EXH2 housings use flameproof Ex d IIC T6 protection suitable for Zone 1 and Zone 2.",
+    zone2: "Zone 2 is an area where an explosive gas atmosphere is not likely during normal operation, but could persist briefly under abnormal conditions. Selection still depends on the full hazardous-area specification.",
+    selectionHeading: "How to select the housing",
+    selection: "Confirm camera payload dimensions, installation zone, gas group (IIB vs IIC for hydrogen electrolyzers), thermal LWIR germanium vs borosilicate window needs, temperature class, ambient range, IP68/IP69K sealing, and cable entries.",
+    certHeading: "Certification check",
+    certification: "ATEX 2014/34/EU covers Group II Category 2G (Zone 1) and 2D (Zone 21) with Ex d flameproof and Ex tb dust protection. IECEx provides international conformity across 35+ countries. Always request the model-specific certificate before approval.",
+    priceHeading: "Price and quotation",
+    price: "Quotation depends on housing series, 316L vs 304 vs titanium material, single or dual-spectrum thermal optics, cable glands, mounting brackets, and required documentation. Contact sales@100excam.com or WhatsApp +1 (786) 408-2951.",
+    cta: "Request a project-specific quotation",
+  },
+  de: {
+    eyebrow: "Technischer Leitfaden",
+    title: "ATEX Zone 1 vs. Zone 2: Kameragehäuse-Auswahlleitfaden",
+    description: "Praxisleitfaden zur Auswahl druckfester Ex-d-IIC-T6- und Dual-Spektrum-Wärmebild-Kameragehäuse für ATEX Zone 1 und Zone 2.",
+    h1: "ATEX-Kameragehäuse: Zone 1 im Vergleich zu Zone 2",
+    intro: "Die Zoneneinteilung beschreibt die Wahrscheinlichkeit einer explosionsfähigen Atmosphäre. Sie ersetzt nicht die Prüfung von Ex-Kennzeichnung, Zertifikatsumfang, Gasgruppe (einschließlich IIC für Wasserstoff), Temperaturklasse und Umgebungstemperatur.",
+    zone1: "In Zone 1 ist im Normalbetrieb gelegentlich mit einer explosionsfähigen Gasatmosphäre zu rechnen. Unsere Serien EXPTZ und EXH2 nutzen druckfeste Kapselung Ex d IIC T6 Gb für Zone 1 und Zone 2.",
+    zone2: "In Zone 2 tritt eine explosionsfähige Atmosphäre im Normalbetrieb nicht oder nur kurzzeitig auf. Auch hier bestimmt die vollständige Ex-Zonendokumentation die zulässige Geräteauswahl.",
+    selectionHeading: "Auswahlkriterien für Ihr Kameragehäuse",
+    selection: "Prüfen Sie Kameramaße, Ex-Zone, Gasgruppe (IIB vs. IIC bei Wasserstoff-Elektrolyseuren), Germanium-LWIR- vs. Borosilikatfenster, Temperaturklasse T6, Umgebungstemperatur, IP68/IP69K und Kabeleinführungen.",
+    certHeading: "Zertifizierungsprüfung",
+    certification: "ATEX 2014/34/EU deckt Gerätegruppe II, Kategorie 2G (Zone 1) und 2D (Zone 21) mit Zündschutzart Ex d und Ex tb ab. IECEx gilt international in über 35 Staaten. Bitte fordern Sie vor Freigabe das modellspezifische Zertifikat an.",
+    priceHeading: "Angebot & Projektkalkulation",
+    price: "Die Preisgestaltung richtet sich nach Gehäuseserie, Werkstoff (316L, 304 oder Titan), Einzel- oder Dual-Spektrum-Optik, Kabeleinführungen und Prüfdokumentation. Schreiben Sie an sales@100excam.com oder per WhatsApp an +1 (786) 408-2951.",
+    cta: "Projektspezifisches Angebot anfordern",
+  },
+  ar: {
+    eyebrow: "دليل فني",
+    title: "دليل غلاف الكاميرا ATEX للمنطقة 1 والمنطقة 2",
+    description: "دليل عملي لاختيار أغلفة الكاميرات المقاومة للانفجار والحرارية مزدوجة الطيف Ex d IIC T6 لمنطقتي ATEX Zone 1 وZone 2.",
+    h1: "غلاف كاميرا ATEX: المنطقة 1 مقابل المنطقة 2",
+    intro: "يوضح تصنيف المنطقة مدى احتمال وجود جو غازي قابل للانفجار، ولا يغني عن مراجعة وسم المعدة ونطاق الشهادة ومجموعة الغاز (بما فيها IIC للهيدروجين) وفئة الحرارة ونطاق التشغيل.",
+    zone1: "المنطقة 1 يُحتمل فيها ظهور جو غازي قابل للانفجار أحياناً أثناء التشغيل العادي. تعتمد سلسلتي EXPTZ وEXH2 حماية Ex d IIC T6 المناسبة للمنطقتين 1 و2.",
+    zone2: "المنطقة 2 لا يُتوقع فيها ظهور الجو القابل للانفجار أثناء التشغيل العادي إلا لفترة قصيرة عند حدوث خلل، ويظل الاختيار مرتبطاً بمواصفة الموقع الكاملة.",
+    selectionHeading: "كيفية اختيار الغلاف المناسب",
+    selection: "تحقق من أبعاد الكاميرا والمنطقة ومجموعة الغاز (IIC لمحللات الهيدروجين) والحاجة إلى نافذة جرمانيوم حرارية LWIR أو بوروسيليكات، ونطاق الحرارة، وحماية IP68/IP69K ومداخل الكبل.",
+    certHeading: "مراجعة الشهادة",
+    certification: "تغطي ATEX 2014/34/EU معدات المجموعة II والفئة 2G للمنطقة 1 و2D للمنطقة 21 بحماية Ex d وEx tb، بينما توفر IECEx قبولاً في أكثر من 35 دولة. اطلب الشهادة الخاصة بالطراز قبل الاعتماد.",
+    priceHeading: "السعر وطلب العرض",
+    price: "يعتمد العرض على طراز الغلاف والمادة (316L أو 304 أو تيتانيوم) والنافذة البصرية أو الحرارية ومداخل الكبل والوثائق المطلوبة. تواصلوا عبر sales@100excam.com أو واتساب +1 (786) 408-2951.",
+    cta: "اطلب عرضاً خاصاً بالمشروع",
+  },
+  es: {
+    eyebrow: "Guía técnica",
+    title: "Guía de carcasas ATEX: Zona 1 frente a Zona 2",
+    description: "Guía práctica para elegir carcasas antideflagrantes y térmicas doble espectro Ex d IIC T6 para instalaciones ATEX Zona 1 y Zona 2.",
+    h1: "Carcasa de cámara ATEX: Zona 1 frente a Zona 2",
+    intro: "La clasificación de zona indica la probabilidad de atmósfera explosiva, pero no sustituye verificar el marcado, el alcance del certificado, el grupo de gas (incluido IIC para hidrógeno), la clase de temperatura y el rango ambiental.",
+    zone1: "La Zona 1 presenta probabilidad ocasional de atmósfera explosiva en operación normal. Las series EXPTZ y EXH2 ofrecen envolvente antideflagrante Ex d IIC T6 Gb para Zona 1 y Zona 2.",
+    zone2: "La Zona 2 solo presenta atmósfera explosiva de forma breve en condiciones anormales; la selección sigue dependiendo de la especificación completa del emplazamiento.",
+    selectionHeading: "Cómo seleccionar la carcasa",
+    selection: "Confirme dimensiones de cámara, zona, grupo de gas (IIB frente a IIC en electrolizadores de hidrógeno), ventana de germanio LWIR o borosilicato, rango ambiental, sellado IP68/IP69K y entradas de cable.",
+    certHeading: "Comprobación de certificación",
+    certification: "ATEX 2014/34/UE cubre Grupo II categoría 2G (Zona 1) y 2D (Zona 21) con protección Ex d y Ex tb; IECEx ofrece conformidad en más de 35 países. Solicite siempre el certificado del modelo exacto.",
+    priceHeading: "Precio y cotización",
+    price: "La cotización depende de la serie, material (316L, 304 o titanio), óptica simple o doble espectro térmico, prensaestopas y documentación. Escriba a sales@100excam.com o WhatsApp +1 (786) 408-2951.",
+    cta: "Solicitar una cotización para el proyecto",
+  },
+  ru: {
+    eyebrow: "Техническое руководство",
+    title: "Корпуса ATEX Zone 1 и Zone 2 — выбор",
+    description: "Практическое руководство по выбору взрывозащищённых и тепловизионных корпусов Ex d IIC T6 для установок ATEX Zone 1 и Zone 2.",
+    h1: "Корпус камеры ATEX: зона 1 и зона 2",
+    intro: "Классификация зоны отражает вероятность взрывоопасной атмосферы и не заменяет проверку маркировки, области сертификата, газовой группы (включая IIC для водорода), температурного класса и диапазона температур.",
+    zone1: "Зона 1 — область вероятного периодического присутствия взрывоопасного газа при нормальной работе. Серии EXPTZ и EXH2 имеют защиту Ex d IIC T6 Gb для зон 1 и 2.",
+    zone2: "Зона 2 — область маловероятного кратковременного появления взрывоопасной атмосферы при неисправности; выбор определяется полной спецификацией объекта.",
+    selectionHeading: "Как выбрать корпус",
+    selection: "Уточните габариты камеры, зону, газовую группу (IIC для водородных электролизёров), необходимость германиевого LWIR-окна, температурный диапазон, IP68/IP69K и кабельные вводы.",
+    certHeading: "Проверка сертификата",
+    certification: "ATEX 2014/34/EU охватывает группу II, категории 2G (зона 1) и 2D (зона 21) с защитой Ex d и Ex tb; IECEx признаётся более чем в 35 странах. Запросите сертификат выбранной модели до согласования.",
+    priceHeading: "Цена и расчёт",
+    price: "Стоимость зависит от серии корпуса, стали 316L/304 или титана, одинарной или двухспектральной оптики и пакета документов. Пишите на sales@100excam.com или WhatsApp +1 (786) 408-2951.",
+    cta: "Запросить расчёт для проекта",
+  },
 };
 
-export function generateStaticParams() { return routing.locales.map((locale) => ({ locale })); }
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> { const { locale } = await params; const copy = content[locale as Locale] ?? content.en; return pageMetadata({ locale, path: "/guides/atex-zone-1-vs-zone-2", title: copy.title, description: copy.description }); }
-export default async function AtexGuidePage({ params }: { params: Promise<{ locale: string }> }) {
-  const { locale } = await params; setRequestLocale(locale); const copy = content[locale as Locale] ?? content.en;
-  return <article className="min-h-screen bg-zinc-950 px-6 pb-24 pt-32 text-zinc-300"><div className="mx-auto max-w-4xl"><p className="font-mono text-xs uppercase tracking-[0.25em] text-amber-500">{locale === "en" ? "Technical Guide" : locale === "ar" ? "دليل فني" : locale === "es" ? "Guía técnica" : "Техническое руководство"}</p><h1 className="mt-4 font-sans text-4xl font-bold tracking-tight text-zinc-100 sm:text-5xl">{copy.h1}</h1><p className="mt-6 max-w-3xl text-base leading-8 text-zinc-400">{copy.intro}</p><div className="mt-12 grid gap-6 md:grid-cols-2"><section className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-6"><h2 className="font-sans text-2xl font-bold text-zinc-100">Zone 1</h2><p className="mt-4 leading-7 text-zinc-400">{copy.zone1}</p></section><section className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-6"><h2 className="font-sans text-2xl font-bold text-zinc-100">Zone 2</h2><p className="mt-4 leading-7 text-zinc-400">{copy.zone2}</p></section></div><section className="mt-8 rounded-xl border border-white/[0.08] bg-white/[0.02] p-6"><h2 className="font-sans text-2xl font-bold text-zinc-100">{locale === "en" ? "How to select the housing" : locale === "ar" ? "كيفية اختيار الغلاف" : locale === "es" ? "Cómo seleccionar la carcasa" : "Как выбрать корпус"}</h2><p className="mt-4 leading-7 text-zinc-400">{copy.selection}</p></section><section className="mt-8 rounded-xl border border-white/[0.08] bg-white/[0.02] p-6"><h2 className="font-sans text-2xl font-bold text-zinc-100">{locale === "en" ? "Certification check" : locale === "ar" ? "مراجعة الشهادة" : locale === "es" ? "Comprobación de certificación" : "Проверка сертификата"}</h2><p className="mt-4 leading-7 text-zinc-400">{copy.certification}</p></section><section className="mt-8 rounded-xl border border-amber-500/20 bg-amber-500/[0.04] p-6"><h2 className="font-sans text-2xl font-bold text-zinc-100">{locale === "en" ? "Price and quotation" : locale === "ar" ? "السعر وطلب العرض" : locale === "es" ? "Precio y cotización" : "Цена и запрос предложения"}</h2><p className="mt-4 leading-7 text-zinc-400">{copy.price}</p><Link href="/contact" className="mt-6 inline-flex rounded border border-amber-500/40 px-4 py-3 font-mono text-xs font-semibold text-amber-500 hover:bg-amber-500/10">{copy.cta}</Link></section></div></article>;
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const copy = content[locale as Locale] ?? content.en;
+  return pageMetadata({
+    locale,
+    path: "/guides/atex-zone-1-vs-zone-2",
+    title: copy.title,
+    description: copy.description,
+  });
+}
+
+export default async function AtexGuidePage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const copy = content[locale as Locale] ?? content.en;
+
+  return (
+    <article className="min-h-screen bg-zinc-950 px-6 pb-24 pt-32 text-zinc-300">
+      <div className="mx-auto max-w-4xl">
+        <p className="font-mono text-xs uppercase tracking-[0.25em] text-amber-500">
+          {copy.eyebrow}
+        </p>
+        <h1 className="mt-4 font-sans text-4xl font-bold tracking-tight text-zinc-100 sm:text-5xl">
+          {copy.h1}
+        </h1>
+        <p className="mt-6 max-w-3xl text-base leading-8 text-zinc-400">{copy.intro}</p>
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
+          <section className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-6">
+            <h2 className="font-sans text-2xl font-bold text-zinc-100">Zone 1</h2>
+            <p className="mt-4 leading-7 text-zinc-400">{copy.zone1}</p>
+          </section>
+          <section className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-6">
+            <h2 className="font-sans text-2xl font-bold text-zinc-100">Zone 2</h2>
+            <p className="mt-4 leading-7 text-zinc-400">{copy.zone2}</p>
+          </section>
+        </div>
+        <section className="cv-auto mt-8 rounded-xl border border-white/[0.08] bg-white/[0.02] p-6">
+          <h2 className="font-sans text-2xl font-bold text-zinc-100">{copy.selectionHeading}</h2>
+          <p className="mt-4 leading-7 text-zinc-400">{copy.selection}</p>
+        </section>
+        <section className="cv-auto mt-8 rounded-xl border border-white/[0.08] bg-white/[0.02] p-6">
+          <h2 className="font-sans text-2xl font-bold text-zinc-100">{copy.certHeading}</h2>
+          <p className="mt-4 leading-7 text-zinc-400">{copy.certification}</p>
+        </section>
+        <section className="cv-auto mt-8 rounded-xl border border-amber-500/20 bg-amber-500/[0.04] p-6">
+          <h2 className="font-sans text-2xl font-bold text-zinc-100">{copy.priceHeading}</h2>
+          <p className="mt-4 leading-7 text-zinc-400">{copy.price}</p>
+          <Link
+            href="/contact"
+            className="mt-6 inline-flex rounded border border-amber-500/40 px-4 py-3 font-mono text-xs font-semibold text-amber-500 hover:bg-amber-500/10"
+          >
+            {copy.cta}
+          </Link>
+        </section>
+      </div>
+    </article>
+  );
 }

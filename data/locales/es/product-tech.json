@@ -9,13 +9,17 @@
     "SS304 Investment Cast Body + Borosilicate Glass": "Cuerpo SS304 fundido a la inversión + vidrio borosilicato",
     "Investment Cast 316L Stainless Steel": "Acero inoxidable 316L fundido a la inversión",
     "CNC Machined 316L Solid Bar Stock": "Barra maciza de acero 316L mecanizada CNC",
-    "CNC Machined SS304 Bar Stock + Brass Locknut": "Barra de SS304 mecanizada CNC + contratuerca de latón"
+    "CNC Machined SS304 Bar Stock + Brass Locknut": "Barra de SS304 mecanizada CNC + contratuerca de latón",
+    "Electropolished SS316L (EN 1.4404)": "Acero inoxidable SS316L electropulido (EN 1.4404)",
+    "Investment-Cast SS316L (EN 1.4404)": "Acero inoxidable SS316L fundido a la inversión (EN 1.4404)",
+    "Super-Passivated SS316L (EN 1.4404) + FKM/FFKM Seals": "Acero SS316L superpasivado (EN 1.4404) + juntas FKM/FFKM"
   },
   "materialGrade": {
     "316L Stainless Steel": "Acero inoxidable 316L",
     "304 Stainless Steel": "Acero inoxidable 304",
     "316L Stainless Steel + Borosilicate Glass": "Acero inoxidable 316L + vidrio borosilicato",
-    "Titanium Grade 2": "Titanio grado 2"
+    "Titanium Grade 2": "Titanio grado 2",
+    "316L Marine-Grade Stainless Steel": "Acero inoxidable marino 316L"
   },
   "finish": {
     "Electropolished + Passivated": "Pulido electrólitico + pasivado",
@@ -28,7 +32,9 @@
     "RAL 7035 Powder Coat over SS304": "Capa de polvo RAL 7035 sobre SS304",
     "Electropolished 316L": "316L pulido electrólitico",
     "RAL 7035 Powder Coat": "Capa de polvo RAL 7035",
-    "Natural SS304 Machined Finish": "Acabado mecanizado natural SS304"
+    "Natural SS304 Machined Finish": "Acabado mecanizado natural SS304",
+    "Electropolished + Passivated (C5-M marine grade)": "Electropulido + pasivado (grado marino C5-M)",
+    "Electropolished 316L + Passivated Marine Finish": "316L electropulido + acabado marino pasivado"
   },
   "weight": {
     "28 kg net (45 kg with mounting bracket)": "28 kg netos (45 kg con soporte de montaje)",
@@ -42,7 +48,10 @@
     "8.2 kg net": "8.2 kg netos",
     "4.5 kg net": "4.5 kg netos",
     "0.35 kg net": "0.35 kg netos",
-    "0.22 kg net": "0.22 kg netos"
+    "0.22 kg net": "0.22 kg netos",
+    "34 kg net (48 kg with mounting bracket)": "34 kg netos (48 kg con soporte de montaje)",
+    "14.5 kg net (21 kg with bracket)": "14,5 kg netos (21 kg con soporte)",
+    "39 kg net (56 kg with marine pedestal)": "39 kg netos (56 kg con pedestal marino)"
   },
   "exProofRating": {
     "N/A — Non-hazardous area": "N/A — área no peligrosa",
@@ -50,7 +59,8 @@
   },
   "ipRating": {
     "IP68 / IP69K (subsea rating available)": "IP68 / IP69K (clasificación submarina disponible)",
-    "IP66 / IP68 (with matched seal)": "IP66 / IP68 (con junta emparejada)"
+    "IP66 / IP68 (with matched seal)": "IP66 / IP68 (con junta emparejada)",
+    "IP68 / IP69K (C5-M ISO 12944)": "IP68 / IP69K (C5-M ISO 12944)"
   },
   "dimensions": {
     "12 mm tempered borosilicate": "Borosilicato templado de 12 mm",
@@ -69,7 +79,11 @@
     "Cable OD range: 9.5–16.0 mm": "Rango de diámetro exterior de cable: 9.5–16.0 mm",
     "Cable OD: 7.0–12.0 mm": "Diámetro exterior de cable: 7.0–12.0 mm",
     "38 mm across flats (hex)": "38 mm entre caras (hexagonal)",
-    "31 mm across flats (hex)": "31 mm entre caras (hexagonal)"
+    "31 mm across flats (hex)": "31 mm entre caras (hexagonal)",
+    "180 mm (dual-bay optical + LWIR)": "180 mm (doble bahía óptica + LWIR)",
+    "10 mm DLC-coated Germanium (8–14 μm) + 12 mm borosilicate": "Germanio con recubrimiento DLC de 10 mm (8–14 μm) + borosilicato de 12 mm",
+    "8 mm AR/DLC-coated Germanium (7.5–14 μm) + 10 mm borosilicate": "Germanio AR/DLC de 8 mm (7,5–14 μm) + borosilicato de 10 mm",
+    "12 mm DLC-coated Germanium (LWIR) + 12 mm heated borosilicate": "Germanio DLC de 12 mm (LWIR) + borosilicato calefactado de 12 mm"
   },
   "compatibility": {
     "Axis Q60 Series": "Serie Axis Q60",
@@ -123,6 +137,18 @@
     "M20 × 1.5 mm pitch — fits all standard hazardous area enclosures": "Paso M20 × 1.5 mm — se ajusta a todas las carcasas estándar para áreas peligrosas",
     "Cable OD: 7.0mm to 12.0mm": "Diámetro exterior de cable: 7.0 mm a 12.0 mm",
     "Brass locknut + stainless earth tag included": "Contratuerca de latón + etiqueta de tierra de acero inoxidable incluida",
-    "Optional armour clamping ring (+$18)": "Anillo de sujeción de armadura opcional (+18 $)"
+    "Optional armour clamping ring (+$18)": "Anillo de sujeción de armadura opcional (+18 $)",
+    "FLIR A-Series / FC-Series LWIR cores": "Núcleos LWIR FLIR Serie A / Serie FC",
+    "Axis Q19 / Q87 thermal-optical modules": "Módulos térmico-ópticos Axis Q19 / Q87",
+    "Bosch MIC IP Fusion 9000i": "Bosch MIC IP Fusion 9000i",
+    "Hanwha TNO-4041T / TNO-7180": "Hanwha TNO-4041T / TNO-7180",
+    "Custom CNC thermal-optical payload bracket": "Soporte CNC personalizado para carga térmico-óptica",
+    "FLIR A50 / A70 / A400 thermal cores": "Núcleos térmicos FLIR A50 / A70 / A400",
+    "Axis Q1951-E / Q1961-TE radiometric modules": "Módulos radiométricos Axis Q1951-E / Q1961-TE",
+    "Hanwha TNO-3030T / TNO-4030T": "Hanwha TNO-3030T / TNO-4030T",
+    "Hikvision DS-2TD bi-spectrum bullet modules": "Módulos bala biespectro Hikvision DS-2TD",
+    "FLIR PT-Series HD / Ranger thermal-optical payloads": "Cargas térmico-ópticas FLIR PT-Series HD / Ranger",
+    "Axis Q8752-E / Q8750 bispectral positioning cores": "Unidades biespectro Axis Q8752-E / Q8750",
+    "Custom offshore thermal + long-range zoom optics": "Óptica offshore térmica y zoom de largo alcance a medida"
   }
 }

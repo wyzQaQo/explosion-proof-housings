@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "products": "Produkte",
+    "solutions": "Lösungen",
+    "certifications": "Zertifizierungen",
+    "contact": "Kontakt",
+    "getQuote": "Angebot anfordern"
+  },
+  "cta": {
+    "title": "Benötigen Sie ein Ex-geschütztes Kameragehäuse für Ihre Ex-Zone?",
+    "subtitle": "Senden Sie uns Kameramodell, Montageart und Zoneneinstufung — unsere Ingenieure erstellen einen präzisen Ex-d-Gehäusevorschlag.",
+    "button": "Angebot anfordern"
+  },
+  "footer": {
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "products": {
+    "title": "Explosionsgeschützte Kameragehäuse & Ex-Zonen-Technik",
+    "subtitle": "ATEX-, IECEx- und UL-zertifizierte 316L-Gehäuse für Wasserstoff, Chemie, Öl & Gas sowie Offshore.",
+    "viewDetails": "Details ansehen",
+    "related": "Ähnliche Produkte"
+  },
+  "common": {
+    "requestQuote": "Angebot anfordern",
+    "b2b": "Industrie-B2B"
+  }
+}

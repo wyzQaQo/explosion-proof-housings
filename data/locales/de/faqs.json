@@ -1,0 +1,108 @@
+{
+  "homepage": [
+    {
+      "question": "Was ist ein explosionsgeschütztes Kameragehäuse?",
+      "answer": "Ein explosionsgeschütztes Kameragehäuse ist ein druckfest gekapseltes Edelstahlgehäuse (Ex d), das eine interne Zündung sicher einschließt und Flammenaustritt in die explosionsfähige Atmosphäre verhindert. Unsere 316L- und 304-Gehäuse mit Kennzeichnung Ex d IIC T6 Gb decken auch Wasserstoff- und Acetylengemische (Gasgruppe IIC) bei maximal 85 °C Oberflächentemperatur ab."
+    },
+    {
+      "question": "Eignen sich Ihre Dual-Spektrum-Wärmebildgehäuse für Wasserstoff-Elektrolyseure?",
+      "answer": "Ja. Unsere Serie EXH2 kombiniert ein DLC-beschichtetes Germanium-Wärmebildfenster (8–14 μm LWIR) und ein Borosilikat-Sichtfenster in einem 316L-Gehäuse mit Ex d IIC T6 Gb für Zone 1 und Zone 2. Damit erkennen Betreiber unsichtbare Wasserstoffflammen, Stack-Hotspots und Leckagen an PEM- und Alkali-Elektrolyseuren."
+    },
+    {
+      "question": "Welche Zertifizierungen und Prüfdokumente liefern Sie mit?",
+      "answer": "Dokumentiert sind Ausführungen nach ATEX 2014/34/EU, IECEx (IEC 60079-0/-1/-31), UL 1203, IP68/IP69K sowie ISO 9001:2015 und ISO 14001:2015. Auftragsbezogen liefern wir Abnahmeprüfzeugnisse EN 10204 3.1, hydrostatische Druckprüfberichte und Maßprotokolle."
+    },
+    {
+      "question": "Welche Branchen setzen Ex-geschützte Kameragehäuse ein?",
+      "answer": "Zu den wichtigsten Einsatzfeldern zählen grüne Wasserstoff-Elektrolyseanlagen, Offshore-Plattformen, Raffinerien, LNG-Terminals, Chemieparks, Pharmabetriebe und kritische Energieinfrastruktur in Ex-Zone 1, Zone 2, Zone 21 und Zone 22."
+    },
+    {
+      "question": "Liefern Sie White-Label- oder OEM-Gehäuse für EPC-Projekte?",
+      "answer": "Ja. Alle Gehäuse können neutral ohne Fremdlogo geliefert werden, inklusive Rückverfolgbarkeitsunterlagen und gegenseitiger Geheimhaltungsvereinbarung (NDA) vor Angebotserstellung sowie NDAA-Section-889-Konformitätserklärung für die rein mechanische Gehäusekomponente."
+    }
+  ],
+  "products": [
+    {
+      "question": "Worin unterscheiden sich Ex-d-Gehäuse, Dual-Spektrum-Wärmebildgehäuse und Marine-Gehäuse?",
+      "answer": "EXPTZ- und EXH2-Gehäuse sind druckfest gekapselte Ex-d-IIC-T6-Ausführungen für gasexplosionsgefährdete Bereiche (Zone 1/2); EXH2 ergänzt ein Germanium-LWIR-Fenster für Wärmebildkameras. MarinePro/MarineCorr sind auf C5-M-Salznebelkorrosion im nicht-explosionsgefährdeten Offshore-Bereich ausgelegt."
+    },
+    {
+      "question": "Welche Kamerahersteller passen in Ihre Gehäuse?",
+      "answer": "Vorkonfiguriert sind Halterungen für Axis (Q19/Q60/Q61/Q62/Q87), Bosch (MIC IP / Fusion), Hanwha (TNO / WiseNet), FLIR (A-/PT-/M-Serie), Hikvision und Dahua. Für abweichende Kameras konstruieren wir kundenspezifische CNC-Adapter anhand Ihres 3D-CAD-Modells binnen 48 Stunden."
+    },
+    {
+      "question": "Wie hoch ist die Mindestbestellmenge (MOQ)?",
+      "answer": "Die Mindestbestellmenge beträgt 1 Stück für Muster und Pilotanlagen. Staffelpreise gelten ab 10 Stück, Projektkonditionen ab 50 Stück. Standardlieferzeiten liegen bei 4–6 Wochen, größere EPC-Lose bei 8–10 Wochen."
+    },
+    {
+      "question": "Warum verwenden Sie 316L (EN 1.4404) für Wasserstoff- und Offshore-Anlagen?",
+      "answer": "Elektropolierter und passivierter Edelstahl 316L (EN 1.4404, >2,5 % Molybdän) widersteht Chlorid-Lochfraß, H₂S und salzhaltiger Offshore-Luft deutlich länger als 304 oder beschichteter Stahl. Für dauerhafte Spritzwasserzonen steht zusätzlich Titan Grade 2 (ASTM B348) bereit."
+    },
+    {
+      "question": "Welche Fenstermaterialien nutzen Dual-Spektrum-Wärmebildgehäuse?",
+      "answer": "Für den sichtbaren Kanal wird 10–12 mm gehärtetes Borosilikatglas eingesetzt; für den LWIR-Wärmebildkanal (7,5–14 μm) kommt 8–12 mm DLC-/AR-beschichtetes Germanium mit hoher IR-Transmission und hoher Kratz- sowie Salzwasserbeständigkeit zum Einsatz."
+    }
+  ],
+  "solutions": [
+    {
+      "question": "Warum verlangt die Überwachung von Wasserstoff-Elektrolyseuren Gasgruppe IIC?",
+      "answer": "Wasserstoff besitzt eine sehr geringe Mindestzündenergie und eine kleine Normspaltweite (MESG), weshalb er in die strengste Explosionsgruppe IIC fällt. Nur Gehäuse mit nachgewiesener Ex-d-IIC-Kapselung und Temperaturklasse T6 (≤85 °C) decken Wasserstoffanlagen der Zone 1/2 normgerecht ab."
+    },
+    {
+      "question": "Was unterscheidet ATEX Zone 1 und Zone 2?",
+      "answer": "In Zone 1 ist im Normalbetrieb gelegentlich mit explosionsfähiger Gasatmosphäre zu rechnen (10 bis 1.000 Stunden/Jahr), in Zone 2 nur kurzzeitig im Störfall (<10 Stunden/Jahr). Unsere Ex-d-IIC-T6-Gb-Gehäuse decken beide Zonen ab."
+    },
+    {
+      "question": "Wie verhindert ein druckfestes Gehäuse (Ex d) eine Zündübertragung?",
+      "answer": "Präzisionsgefertigte zünddurchschlagsichere Spalte (<0,03 mm Toleranz) zwischen Gehäusekörper und Deckel kühlen austretende Verbrennungsgase unter die Zündtemperatur der umgebenden Atmosphäre ab, bevor sie nach außen gelangen."
+    },
+    {
+      "question": "Welchen Temperaturbereich decken die Gehäuse im Offshore- und Wüstenbetrieb ab?",
+      "answer": "Der Standardbereich liegt bei -40 °C bis +60 °C (bis +65 °C bei EXH2/EXOffshore). Selbstregelnde PTC-Heizungen verhindern Beschlag und Vereisung, während doppelwandige Sonnenschutzdächer die Innentemperatur bei starker Sonneneinstrahlung um bis zu 15 °C senken."
+    }
+  ],
+  "certifications": [
+    {
+      "question": "Was bedeutet die Kennzeichnung Ex d IIC T6 Gb?",
+      "answer": "Ex steht für Explosionsschutz, d für druckfeste Kapselung nach EN/IEC 60079-1, IIC für alle Gasgruppen einschließlich Wasserstoff und Acetylen, T6 für eine maximale Oberflächentemperatur ≤85 °C und Gb für das Geräteschutzniveau in Zone 1."
+    },
+    {
+      "question": "Worin liegt der Unterschied zwischen ATEX und IECEx?",
+      "answer": "ATEX (2014/34/EU) ist im EU-/EWR-Raum gesetzlich vorgeschrieben; IECEx ist ein internationales Zertifizierungssystem mit Anerkennung in über 35 Staaten. Beide basieren technisch auf der Normenreihe IEC 60079."
+    },
+    {
+      "question": "Wann wird UL 1203 benötigt?",
+      "answer": "Für Anlagen in den USA und Kanada schreiben NEC/CEC eine UL- oder CSA-Zulassung nach Class I Division 1/2 bzw. Class I Zone 1 AEx d IIC T6 vor. Bitte fordern Sie bei Nordamerika-Projekten explizit die UL-gelistete Ausführung an."
+    },
+    {
+      "question": "Worin unterscheiden sich IP68 und IP69K?",
+      "answer": "IP68 schützt staubdicht gegen dauerhaftes Untertauchen (2 m, 72 Stunden); IP69K ergänzt die Beständigkeit gegen 80 °C Heißwasser-Hochdruckreinigung mit 80–100 bar aus vier Winkeln."
+    },
+    {
+      "question": "Wie sichern Sie die Werkstoffqualität ab?",
+      "answer": "Jede Rohmaterialcharge durchläuft eine XRF-PMI-Prüfung (>2,5 % Molybdän bei 316L). Jedes fertige Gehäuse wird einzeln bei 1,5-fachem Auslegungsdruck über 30 Minuten hydrostatisch geprüft und mit EN-10204-3.1-Zeugnissen ausgeliefert."
+    }
+  ],
+  "contact": [
+    {
+      "question": "Wie schnell erhalten Sie ein technisches Angebot?",
+      "answer": "Standardanfragen beantworten wir innerhalb von 12 Werkstunden per E-Mail an sales@100excam.com oder direkt per WhatsApp unter +1 (786) 408-2951. Kundenspezifische CNC-CAD-Prüfungen dauern in der Regel 48 Stunden, mehrteilige EPC-Pakete 2–3 Werktage."
+    },
+    {
+      "question": "Unterzeichnen Sie vor Angebotsabgabe eine NDA?",
+      "answer": "Ja. Wir schließen regelmäßig gegenseitige Geheimhaltungsvereinbarungen (NDA) ab, die Ihre Projektspezifikationen, Kameradaten, Einsatzorte und sämtliche hochgeladenen CAD-Zeichnungen schützen."
+    },
+    {
+      "question": "Welche CAD-Dateiformate können Sie einreichen?",
+      "answer": "Wir verarbeiten .STEP, .STP, .DWG, .DXF, .IGES, .STL sowie .PDF-Spezifikationen bis 50 MB je Datei (max. 5 Dateien) über eine TLS-1.3-verschlüsselte Übertragung."
+    },
+    {
+      "question": "Welche Zahlungsbedingungen gelten für EPC-Aufträge?",
+      "answer": "Standardkonditionen sind 30 % Anzahlung und 70 % vor Versand. Für qualifizierte EPC-Unternehmen sind Akkreditive (L/C bei Sicht) und Meilensteinzahlungen in EUR oder USD möglich."
+    },
+    {
+      "question": "Bieten Sie technische Unterstützung bei der Inbetriebnahme?",
+      "answer": "Ja. Eine Fernunterstützung per Videokonferenz ist bei jeder Lieferung enthalten; projektspezifische Vor-Ort-Unterstützung bei Montage und Ex-Abnahme wird bedarfsgerecht angeboten."
+    }
+  ]
+}

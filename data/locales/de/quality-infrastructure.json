@@ -1,0 +1,10 @@
+{
+  "pmiTesting": "PMI-Werkstoffprüfung",
+  "pmiTestingDesc": "100 % Wareneingangsprüfung per XRF-Spektrometer. Jede 316L-Schmelze wird auf Molybdängehalt (>2,5 %) und Werkstoffidentität geprüft.",
+  "hydrostaticTesting": "Hydrostatische Druckprüfung",
+  "hydrostaticTestingDesc": "Jedes druckfeste Gehäuse durchläuft eine hydrostatische Prüfung beim 1,5-Fachen des Auslegungsdrucks mit 30 Minuten Haltezeit und Einzelprotokoll.",
+  "cmmDimensional": "KMG-Maßprüfung",
+  "cmmDimensionalDesc": "Koordinatenmessprüfung kritischer Bohrungen, Zünddurchschlags-Spaltmaße und O-Ring-Nutgeometrien nach ASME Y14.5.",
+  "batchTraceability": "Chargenrückverfolgbarkeit",
+  "batchTraceabilityDesc": "Lückenlose Rückverfolgung von der Schmelznummer über CNC-Bearbeitung, Montage und Prüfung bis zum Versand inkl. Abnahmeprüfzeugnis EN 10204 3.1."
+}

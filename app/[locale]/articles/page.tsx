@@ -19,10 +19,18 @@ const UI: Record<
   en: {
     eyebrow: "Technical Articles & Guides",
     title: "Articles & Technical Guides",
-    desc: "Application notes, certification guidance and engineering deep-dives for explosion-proof and marine-grade camera housings in hazardous areas.",
+    desc: "Application notes, certification guidance and engineering deep-dives for explosion-proof and dual-spectrum thermal camera housings in hazardous areas.",
     empty: "No published articles yet",
     emptyDesc: "Technical articles and guides are being prepared and will appear here.",
     readMore: "Read article",
+  },
+  de: {
+    eyebrow: "Fachartikel & Technische Leitfäden",
+    title: "Fachartikel & Ex-Leitfäden",
+    desc: "Anwendungshinweise, Zertifizierungspraxis und Auslegungshilfen für explosionsgeschützte und Dual-Spektrum-Wärmebild-Kameragehäuse in Ex-Zonen.",
+    empty: "Noch keine Fachartikel veröffentlicht",
+    emptyDesc: "Technische Leitfäden und Anwendungsberichte erscheinen in Kürze an dieser Stelle.",
+    readMore: "Artikel lesen",
   },
   ar: {
     eyebrow: "مقالات وأدلة فنية",

@@ -2,10 +2,9 @@ import { defineRouting } from "next-intl/routing";
 import { createNavigation } from "next-intl/navigation";
 
 export const routing = defineRouting({
-  // Explosion-proof surveillance exports heaviest to Middle-East oil & gas
-  // (ar), Russia (ru) and Latin America (es); English stays the procurement
-  // default.
-  locales: ["en", "ar", "ru", "es"],
+  // Overseas hazardous-area surveillance markets: English (default), German (DACH / EU ATEX),
+  // Arabic (GCC / MENA oil, gas & hydrogen), Spanish (EU & Latin America), and Russian (CIS).
+  locales: ["en", "de", "ar", "es", "ru"],
   defaultLocale: "en",
   localePrefix: "always",
 });

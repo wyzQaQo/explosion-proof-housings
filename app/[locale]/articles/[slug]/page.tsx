@@ -13,6 +13,7 @@ const UI: Record<
   { back: string; published: string; by: string }
 > = {
   en: { back: "Back to Articles", published: "Published", by: "By" },
+  de: { back: "Zurück zu den Fachartikeln", published: "Veröffentlicht", by: "Autor" },
   ar: { back: "العودة إلى المقالات", published: "نُشر", by: "بقلم" },
   es: { back: "Volver a los artículos", published: "Publicado", by: "Por" },
   ru: { back: "Назад к статьям", published: "Опубликовано", by: "Автор" },

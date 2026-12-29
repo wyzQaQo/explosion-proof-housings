@@ -1,1 +1,224 @@
-{}
+{
+  "exh2-dual-thermal-ptz": {
+    "categoryName": "Térmica doble espectro",
+    "category_keyword": "Carcasa PTZ térmica doble espectro antideflagrante",
+    "description": "Carcasa PTZ antideflagrante de doble espectro térmico y óptico certificada ATEX e IECEx Ex d IIC T6 en acero inoxidable 316L electropulido para salas de electrolizadores de hidrógeno verde Zone 1/2, estaciones de compresión H2 y plataformas offshore. Combina ventana de germanio LWIR de 10 mm con recubrimiento DLC (8-14 μm) y borosilicato templado de 12 mm.",
+    "shortDescription": "Carcasa PTZ 316L Ex d IIC T6 térmica de germanio y óptica doble espectro para electrolizadores H2.",
+    "features": [
+      "Paso de llama mecanizado para grupo de gas IIC (hidrógeno y acetileno)",
+      "Doble ventana independiente: germanio DLC de 10 mm (LWIR) + borosilicato de 12 mm",
+      "Giro continuo 360° e inclinación de -90° a +90° con precisión de ±0,1°",
+      "Cuerpo de acero inoxidable 316L (EN 1.4404) electropulido con informe PMI XRF 100%",
+      "Limpiaparabrisas de silicona, calefactor PTC antiempañamiento y parasol ventilado",
+      "Entradas Ex d IIC 2× M25 y 1× M20 certificadas con bornes de tierra",
+      "Prueba hidrostática individual a 1,5× y certificado de material EN 10204 3.1",
+      "Opción de junta rotativa de fibra óptica (FORJ) para largos tendidos"
+    ],
+    "applications": [
+      "Salas de electrolizadores PEM y alcalinos de hidrógeno verde (Zone 1 IIC)",
+      "Compresión de hidrógeno y bahías de carga de remolques tubulares",
+      "Plataformas offshore de hidrógeno eólico",
+      "Plantas de amoníaco verde y muelles de transferencia LH2 / LNG",
+      "Vigilancia térmica perimetral de antorchas y fugas petroquímicas"
+    ],
+    "answer_lead": "EXH2-DualThermal-PTZ es una carcasa PTZ antideflagrante de doble espectro térmico y visible en acero inoxidable 316L electropulido con clasificación Ex d IIC T6 Gb / Ex tb IIIC T80°C Db e IP68/IP69K de -40 °C a +65 °C. Sus ventanas de germanio DLC de 10 mm y borosilicato de 12 mm detectan llamas invisibles de hidrógeno y puntos calientes en Zone 1.",
+    "use_cases": [
+      {
+        "scenario": "Salas de electrolizadores PEM y alcalinos de hidrógeno verde (Zone 1 IIC)",
+        "detail": "La llama de hidrógeno es casi invisible de día; combinar termografía LWIR por ventana de germanio DLC con verificación óptica detecta fugas y sobrecalentamiento de pilas."
+      },
+      {
+        "scenario": "Compresión de hidrógeno y bahías de carga de remolques tubulares",
+        "detail": "El giro continuo de 360° cubre compresores de alta presión y bridas desde un solo mástil Ex d IIC T6 con superficie máxima ≤85 °C."
+      },
+      {
+        "scenario": "Plataformas offshore de hidrógeno eólico",
+        "detail": "El acero 316L electropulido, el recubrimiento DLC del germanio y el sellado IP68/IP69K soportan niebla salina y lavado a alta presión."
+      },
+      {
+        "scenario": "Plantas de amoníaco verde y muelles de transferencia LH2 / LNG",
+        "detail": "El rango hasta -40 °C, el desempañador PTC y la opción FORJ mantienen radiometría térmica continua en brazos criogénicos."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXH2-DualThermal-PTZ",
+      "alternative_label": "Carcasa óptica simple Ex d IIB",
+      "rows": [
+        {
+          "dimension": "Cumplimiento grupo de gas hidrógeno",
+          "ours": "Ex d IIC T6 Gb (válida para hidrógeno y acetileno, MESG < 0,5 mm)",
+          "alternative": "Solo Ex d IIB — no apta para electrolizadores H2"
+        },
+        {
+          "dimension": "Transmisión térmica LWIR",
+          "ours": "Ventana dedicada de germanio DLC de 10 mm (8–14 μm LWIR)",
+          "alternative": "Solo vidrio borosilicato — bloquea LWIR"
+        },
+        {
+          "dimension": "Detección de llamas y puntos calientes",
+          "ours": "Carga útil doble espectro visible + térmica LWIR simultánea",
+          "alternative": "Solo luz visible; no detecta llamas H2 invisibles"
+        },
+        {
+          "dimension": "Estanqueidad y resistencia marina",
+          "ours": "IP68 / IP69K, 316L electropulido (grado marino C5-M)",
+          "alternative": "Aluminio pintado o acero 304 IP66"
+        },
+        {
+          "dimension": "Temperatura operativa",
+          "ours": "-40 °C a +65 °C con calefacción PTC integrada",
+          "alternative": "-20 °C a +50 °C"
+        }
+      ]
+    },
+    "imageAlt": "Carcasa PTZ antideflagrante térmica y óptica de doble espectro EXH2-DualThermal-PTZ en acero inoxidable 316L Ex d IIC T6"
+  },
+  "exh2-fixed-thermal-316l": {
+    "categoryName": "Térmica doble espectro",
+    "category_keyword": "Carcasa fija térmica doble espectro antideflagrante",
+    "description": "Carcasa fija compacta antideflagrante de doble espectro térmico y óptico fundida en acero inoxidable 316L para pasillos de electrolizadores de hidrógeno Zone 1/2, barras colectoras y skids de válvulas. Certificada Ex d IIC T6 Gb con ventana de germanio AR/DLC de 8 mm y borosilicato de 10 mm en solo 14,5 kg.",
+    "shortDescription": "Carcasa fija compacta de 14,5 kg en 316L Ex d IIC T6 doble espectro térmico/visible para racks H2.",
+    "features": [
+      "Cuerpo compacto de 14,5 kg en 316L fundido para montaje en bastidores",
+      "Brida frontal doble: germanio AR/DLC de 8 mm + borosilicato templado de 10 mm",
+      "Geometría de paso de llama grupo IIC para hidrógeno y clase T6",
+      "Doble junta tórica de silicona IP68 / IP69K para lavado industrial",
+      "Calefactor PTC autorregulado contra condensación en óptica de germanio",
+      "2 entradas Ex d M25 para alimentación, Ethernet y contactos de alarma",
+      "Incluye certificado EN 10204 3.1 e informe hidrostático individual",
+      "Soportes modulares en 316L para pared, techo y mástil corto"
+    ],
+    "applications": [
+      "Pasillos de pilas de electrolizadores PEM y alcalinos",
+      "Skids de colectores de válvulas y secadores de gas H2",
+      "Monitorización térmica de rectificadores y barras DC",
+      "Módulos contenerizados Power-to-X y BESS de hidrógeno",
+      "Salas de bombas petroquímicas confinadas en Zone 1"
+    ],
+    "answer_lead": "EXH2-ThermalFixed-316L es una carcasa fija antideflagrante de doble espectro térmico y visible de 14,5 kg en acero inoxidable 316L certificada Ex d IIC T6 Gb / Ex tb IIIC T80°C Db e IP68/IP69K (-40 °C a +60 °C). Sus ventanas de germanio AR/DLC de 8 mm y borosilicato de 10 mm encajan en pasillos estrechos de electrolizadores.",
+    "use_cases": [
+      {
+        "scenario": "Pasillos de pilas de electrolizadores PEM y alcalinos",
+        "detail": "Su longitud compacta de 490 mm se instala directamente sobre vigas metálicas sin interferir con puentes grúa."
+      },
+      {
+        "scenario": "Skids de colectores de válvulas y secadores de gas H2",
+        "detail": "La monitorización fija vigila bridas críticas y válvulas PSA las 24 horas sin intervalos ciegos de barrido."
+      },
+      {
+        "scenario": "Monitorización térmica de rectificadores y barras DC",
+        "detail": "El sensor radiométrico LWIR detecta sobrecalentamientos de conexiones DC antes de fallos de aislamiento."
+      },
+      {
+        "scenario": "Módulos contenerizados Power-to-X y BESS de hidrógeno",
+        "detail": "Su bajo peso de 14,5 kg resulta ideal para contenedores prefabricados de 20 y 40 pies con exigencia Ex d IIC."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXH2-ThermalFixed-316L",
+      "alternative_label": "Carcasa PTZ térmica pesada Ex d",
+      "rows": [
+        {
+          "dimension": "Peso neto",
+          "ours": "14,5 kg — montaje en estructura estándar o skid",
+          "alternative": "34–42 kg — exige mástil o pedestal reforzado"
+        },
+        {
+          "dimension": "Continuidad de vigilancia",
+          "ours": "Vista fija 100% continua del objetivo crítico",
+          "alternative": "Recorrido secuencial entre preposiciones"
+        },
+        {
+          "dimension": "Cumplimiento hidrógeno",
+          "ours": "Ex d IIC T6 Gb (ATEX / IECEx)",
+          "alternative": "Ex d IIC T6 Gb (ATEX / IECEx)"
+        },
+        {
+          "dimension": "Ventana térmica",
+          "ours": "Germanio AR/DLC de 8 mm (7,5–14 μm)",
+          "alternative": "Germanio de 10–12 mm"
+        },
+        {
+          "dimension": "Coste por punto vigilado",
+          "ours": "$3,450 — rentable en salas con múltiples pilas",
+          "alternative": "$6,400+"
+        }
+      ]
+    },
+    "imageAlt": "Carcasa fija antideflagrante térmica de doble espectro EXH2-ThermalFixed-316L en acero inoxidable 316L con ventana de germanio"
+  },
+  "exoffshore-thermal-c5m": {
+    "categoryName": "Térmica doble espectro",
+    "category_keyword": "Carcasa pan-tilt offshore térmica doble espectro antideflagrante",
+    "description": "Carcasa pan-tilt offshore de servicio pesado de doble espectro térmico y óptico en acero inoxidable 316L superpasivado con clasificación marina C5-M y protección Ex d IIC T6 Gb. Equipada con ventana de germanio DLC de 12 mm, borosilicato calefactado de 12 mm, limpiaparabrisas con boquilla lavadora y resistencia al viento de 240 km/h para FPSO y plataformas marinas.",
+    "shortDescription": "Carcasa pan-tilt offshore C5-M y Ex d IIC T6 en 316L doble espectro térmico/óptico con limpiaparabrisas.",
+    "features": [
+      "Doble protección Ex d IIC T6 Gb para zonas peligrosas + ISO 12944 C5-M marina",
+      "Ventana LWIR de germanio DLC de 12 mm + vidrio borosilicato calefactado de 12 mm",
+      "Limpiaparabrisas marino de silicona y boquilla lavadora de agua dulce integrada",
+      "Validada para vientos sostenidos de 240 km/h con tornillería 316L",
+      "Opción de juntas FKM/FFKM resistentes a hidrocarburos, H2S y fluidos",
+      "Giro continuo 360° e inclinación -90° a +90° con transmisión marina sin holgura",
+      "Opción de conversor de fibra monomodo y anillo deslizante FORJ",
+      "Verificación PMI XRF 100%, ensayo hidrostático 1,5× y certificado EN 10204 3.1"
+    ],
+    "applications": [
+      "Cubiertas de proceso FPSO y supervisión de torretas",
+      "Plataformas offshore convertidoras de eólica a hidrógeno",
+      "Vigilancia térmica de antorchas y brazos de venteo offshore",
+      "Detección térmica en helipuertos y perímetros marinos",
+      "Terminales costeras de exportación de LNG y amoníaco verde"
+    ],
+    "answer_lead": "EXOffshore-DualThermal-C5M es una carcasa pan-tilt antideflagrante de doble espectro térmico y visible en acero inoxidable 316L superpasivado certificada Ex d IIC T6 Gb con protección marina ISO 12944 C5-M e IP68/IP69K (-40 °C a +65 °C). Diseñada con ventanas de germanio DLC de 12 mm, borosilicato calefactado y limpiaparabrisas/lavador para FPSO y plataformas offshore.",
+    "use_cases": [
+      {
+        "scenario": "Cubiertas de proceso FPSO y supervisión de torretas",
+        "detail": "Detecta anomalías térmicas en separadores y verifica la cubierta bajo niebla salina, vientos de 240 km/h y exposición Zone 1."
+      },
+      {
+        "scenario": "Plataformas offshore convertidoras de eólica a hidrógeno",
+        "detail": "Las plataformas no tripuladas requieren certificación Group IIC y lavado remoto para ampliar intervalos entre viajes de mantenimiento."
+      },
+      {
+        "scenario": "Vigilancia térmica de antorchas y brazos de venteo offshore",
+        "detail": "La óptica de germanio DLC de 12 mm resiste cristales salinos y ciclos térmicos confirmando llama piloto incluso con niebla densa."
+      },
+      {
+        "scenario": "Terminales costeras de exportación de LNG y amoníaco verde",
+        "detail": "Las juntas FKM/FFKM y el 316L electropulido eliminan la corrosión por salinidad y vapores de amoníaco en muelles expuestos."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXOffshore-DualThermal-C5M",
+      "alternative_label": "Carcasa PTZ marina sin certificación Ex",
+      "rows": [
+        {
+          "dimension": "Aprobación área peligrosa",
+          "ours": "ATEX / IECEx Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+          "alternative": "Solo áreas seguras no peligrosas"
+        },
+        {
+          "dimension": "Resistencia salina offshore",
+          "ours": "ISO 9227 / ISO 12944 C5-M, 316L electropulido + FKM/FFKM",
+          "alternative": "Solo marina C5-M sin contención de llama"
+        },
+        {
+          "dimension": "Óptica térmica + visible",
+          "ours": "Germanio DLC 12 mm (LWIR) + borosilicato calefactado 12 mm",
+          "alternative": "Ventana única de vidrio visible"
+        },
+        {
+          "dimension": "Limpieza en cubierta",
+          "ours": "Limpiaparabrisas marino + lavador remoto + IP69K",
+          "alternative": "Limpieza manual o limpiaparabrisas básico"
+        },
+        {
+          "dimension": "Carga de viento",
+          "ours": "240 km/h sostenidos con transmisión sin holgura",
+          "alternative": "160–180 km/h típico"
+        }
+      ]
+    },
+    "imageAlt": "Carcasa pan-tilt offshore antideflagrante térmica de doble espectro EXOffshore-DualThermal-C5M con certificación C5-M y Ex d IIC T6"
+  }
+}

@@ -36,7 +36,7 @@ export default function SolutionsPage() {
               {heading}
             </h1>
             <p className="mt-3 max-w-2xl font-mono text-xs leading-relaxed text-zinc-500">
-              {locale === "ar" ? "حلول أغلفة مسبقة الهندسة مع وثائق اعتماد كاملة وتتبع للمواد وتقارير اختبار الضغط، جاهزة لتقديم مشاريع EPC." : locale === "es" ? "Soluciones de carcasas prediseñadas con documentación completa, trazabilidad de materiales e informes de presión, listas para proyectos EPC." : locale === "ru" ? "Предварительно спроектированные решения с полными сертификатами, прослеживаемостью материалов и отчётами о давлении для EPC-проектов." : "Pre-engineered enclosure solutions with complete certification documentation, material traceability, and pressure test reports — ready for EPC project submission."}
+              {locale === "de" ? "Vorkonfigurierte Ex-d-IIC-T6- und Dual-Spektrum-Wärmebildlösungen mit vollständiger Werkstoffrückverfolgbarkeit und Druckprüfberichten — bereit für EPC-Projekte." : locale === "ar" ? "حلول أغلفة مسبقة الهندسة مع وثائق اعتماد كاملة وتتبع للمواد وتقارير اختبار الضغط، جاهزة لتقديم مشاريع EPC." : locale === "es" ? "Soluciones de carcasas prediseñadas con documentación completa, trazabilidad de materiales e informes de presión, listas para proyectos EPC." : locale === "ru" ? "Предварительно спроектированные решения с полными сертификатами, прослеживаемостью материалов и отчётами о давлении для EPC-проектов." : "Pre-engineered enclosure solutions with complete certification documentation, material traceability, and pressure test reports — ready for EPC project submission."}
             </p>
           </ScrollReveal>
         </div>
@@ -81,7 +81,7 @@ export default function SolutionsPage() {
       </section>
 
       {/* ==================== FAQ + SEO ==================== */}
-      <section className="border-t border-white/[0.06] py-16">
+      <section className="cv-auto border-t border-white/[0.06] py-16">
         <div className="container">
           <FAQPageSchema faqs={localizedFaqs} />
           <BreadcrumbListSchema
@@ -113,17 +113,18 @@ export default function SolutionsPage() {
               <SEOInternalLinks
                  title={copy.ui.certifiedProducts}
                 links={[
+                  { href: "/products/exh2-dual-thermal-ptz", text: "EXH2-DualThermal-PTZ — Hydrogen Electrolyzer Ex d IIC T6 Dual-Spectrum PTZ" },
+                  { href: "/products/exoffshore-dual-thermal-c5m", text: "EXOffshore-DualThermal-C5M — Offshore C5-M & Ex d IIC T6 Dual-Spectrum Pan-Tilt" },
                   { href: "/products/exptz-316l-pro", text: "EXPTZ-316L Pro — ATEX Zone 1 Camera Housing for Oil & Gas" },
                   { href: "/products/marinepro-ss304", text: "MarinePro SS304 — C5-M Marine-Grade Enclosure for Offshore" },
-                  { href: "/products/exptz-pan-tilt-hd", text: "EXPTZ Pan-Tilt HD — Thermal/Visible Dual-Sensor for Border Security" },
-                  { href: "/products/explight-led-100w", text: "EXLight LED-100W — ATEX Floodlight for Chemical Plant Illumination" },
                 ]}
               />
               <SEOInternalLinks
                  title={copy.ui.relatedResources}
                 links={[
                   { href: "/certifications", text: "ATEX/IECEx/UL Certification — Equipment Marking & Standards Explained" },
-                  { href: "/products", text: "Complete Product Catalog — 12 Models Across 4 Categories" },
+                  { href: "/products", text: "Complete Hazardous Area Product Catalog — All Models" },
+                  { href: "/articles/hydrogen-electrolyzer-dual-spectrum-thermal-ex-d-iic-guide", text: "Dual-Spectrum Thermal Ex d IIC Technical Article" },
                   { href: "/contact", text: "Submit EPC Project Specifications — Get Consolidated Quotation" },
                 ]}
               />

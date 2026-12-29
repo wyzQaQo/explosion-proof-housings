@@ -1,29 +1,32 @@
 import type { Metadata } from "next";
 import { siteConfig } from "@/config/site";
-
-const TITLE_MAX = 65;
-const DESC_MAX = 165;
+import { routing } from "@/i18n/routing";
 
 /**
- * Trim at a word boundary. Product titles ran to 101 characters and
- * descriptions to 350; Google truncates both, just not where we want.
+ * Per-market SEO title and description width limits aligned with seo-suite markets.json.
+ */
+const MARKET_LIMITS: Record<string, { title: number; desc: number; ogLocale: string }> = {
+  en: { title: 60, desc: 155, ogLocale: "en_US" },
+  de: { title: 65, desc: 150, ogLocale: "de_DE" },
+  ar: { title: 60, desc: 155, ogLocale: "ar_AE" },
+  es: { title: 60, desc: 155, ogLocale: "es_ES" },
+  ru: { title: 55, desc: 160, ogLocale: "ru_RU" },
+};
+
+/**
+ * Trim at a word boundary to fit the target market's display width budget.
  */
 export function clamp(text: string, max: number): string {
-  if (text.length <= max) return text;
-  const cut = text.slice(0, max);
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max);
   const space = cut.lastIndexOf(" ");
-  return (space > max * 0.6 ? cut.slice(0, space) : cut).replace(/[\s|,–—-]+$/, "");
+  return (space > max * 0.6 ? cut.slice(0, space) : cut).replace(/[\s|,–—:;-]+$/, "");
 }
 
 /**
- * Per-route metadata for the marketing routes.
- *
- * The root layout declares `canonical: "/"`, and Next inherits a layout's
- * `alternates` into every descendant that does not declare its own. That is
- * how /products, /solutions, /certifications, /contact and all four
- * /solutions/<industry> pages ended up telling crawlers they were duplicates
- * of the homepage. Every route that needs a canonical of its own builds it
- * here instead of relying on the layout.
+ * Per-route metadata with self-referencing HTTPS canonical and 100% reciprocal
+ * hreflang links + x-default pointing to the English canonical baseline.
  */
 export function pageMetadata({
   locale = "en",
@@ -39,21 +42,25 @@ export function pageMetadata({
   description: string;
   keywords?: string[];
 }): Metadata {
-  const url = `${siteConfig.url}/${locale}${path}`;
-  // The brand used to arrive via the layout's `%s | ExProof` template, which
-  // stacked on top of titles that already carried it — 11 of 21 URLs measured
-  // 66-82 characters. The template is gone, so the brand is appended here only
-  // when it fits inside the 65-character limit.
+  const limits = MARKET_LIMITS[locale] ?? MARKET_LIMITS.en;
+  const normalizedPath = path === "/" ? "" : path;
+  const url = `${siteConfig.url}/${locale}${normalizedPath}`;
   const brand = ` | ${siteConfig.shortName}`;
   const withBrand = title.includes(siteConfig.shortName)
     ? title
-    : title.length + brand.length <= TITLE_MAX
+    : title.length + brand.length <= limits.title
       ? `${title}${brand}`
       : title;
-  const t = clamp(withBrand, TITLE_MAX);
-  const d = clamp(description, DESC_MAX);
-  const ogLocale = locale === "ar" ? "ar_AR" : locale === "es" ? "es_ES" : locale === "ru" ? "ru_RU" : "en_US";
-  const languages = Object.fromEntries(["en", "ar", "es", "ru"].map((lang) => [lang, `${siteConfig.url}/${lang}${path}`]));
+  const t = clamp(withBrand, limits.title);
+  const d = clamp(description, limits.desc);
+
+  const languages: Record<string, string> = {
+    ...Object.fromEntries(
+      routing.locales.map((lang) => [lang, `${siteConfig.url}/${lang}${normalizedPath}`])
+    ),
+    "x-default": `${siteConfig.url}/en${normalizedPath}`,
+  };
+
   return {
     title: t,
     description: d,
@@ -61,12 +68,12 @@ export function pageMetadata({
     alternates: { canonical: url, languages },
     openGraph: {
       type: "website",
-      locale: ogLocale,
+      locale: limits.ogLocale,
       url,
       title: t,
       description: d,
       siteName: siteConfig.name,
-      images: [{ url: siteConfig.ogImage, width: 1200, height: 630 }],
+      images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: t }],
     },
     twitter: {
       card: "summary_large_image",

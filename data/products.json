@@ -126,6 +126,355 @@
     ]
   },
   {
+    "id": "exh2-dual-thermal-ptz",
+    "name": "EXH2-DualThermal-PTZ",
+    "slug": "exh2-dual-thermal-ptz",
+    "category": "dual-spectrum-thermal",
+    "categoryName": "Dual-Spectrum Thermal",
+    "description": "ATEX and IECEx Ex d IIC T6 dual-spectrum thermal and optical explosion-proof PTZ camera housing engineered in electropolished 316L stainless steel for Zone 1/2 green hydrogen electrolyzer halls, H2 compression stations, and offshore energy platforms. Combines a 10 mm DLC-coated germanium LWIR thermal window (8-14 um) and a 12 mm tempered borosilicate visible window for simultaneous invisible hydrogen flame detection, stack hotspot monitoring, and visual verification.",
+    "shortDescription": "Ex d IIC T6 316L dual-spectrum germanium thermal + optical PTZ housing for hydrogen electrolyzers & Zone 1.",
+    "price": 6400,
+    "material": "Electropolished SS316L (EN 1.4404)",
+    "materialGrade": "316L Stainless Steel",
+    "exProofRating": "Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+    "ipRating": "IP68 / IP69K",
+    "tempRange": "-40°C to +65°C",
+    "weight": "34 kg net (48 kg with mounting bracket)",
+    "finish": "Electropolished + Passivated (C5-M marine grade)",
+    "certifications": [
+      "ATEX 2014/34/EU (II 2G Ex d IIC T6 Gb)",
+      "IECEx (IEC 60079-0 / 60079-1)",
+      "ISO 9001:2015"
+    ],
+    "internalDimensions": {
+      "usableLength": "410 mm",
+      "usableDiameter": "180 mm (dual-bay optical + LWIR)",
+      "maxCameraSize": "360 × 155 × 145 mm",
+      "windowThickness": "10 mm DLC-coated Germanium (8–14 μm) + 12 mm borosilicate"
+    },
+    "externalDimensions": {
+      "totalLength": "650 mm",
+      "bodyDiameter": "215 mm",
+      "sunshieldWidth": "260 mm"
+    },
+    "compatibility": [
+      "FLIR A-Series / FC-Series LWIR cores",
+      "Axis Q19 / Q87 thermal-optical modules",
+      "Bosch MIC IP Fusion 9000i",
+      "Hanwha TNO-4041T / TNO-7180",
+      "Custom CNC thermal-optical payload bracket"
+    ],
+    "features": [
+      "Full Gas Group IIC flamepath machined for hydrogen & acetylene atmospheres",
+      "Dual independent windows: 10 mm DLC-coated Germanium (LWIR) + 12 mm borosilicate",
+      "360° continuous pan and -90° to +90° tilt with ±0.1° preset repeatability",
+      "Electropolished & passivated 316L (EN 1.4404) body with 100% XRF PMI report",
+      "Integrated silicone wiper, PTC auto-defogger, and forced-convection sunshield",
+      "Dual M25 + M20 Ex d IIC certified cable gland entries & earth bonding studs",
+      "Individual 1.5× hydrostatic pressure test report and EN 10204 3.1 mill cert",
+      "Optional fiber-optic rotary joint (FORJ) & media converter bay for long runs"
+    ],
+    "applications": [
+      "Green Hydrogen PEM & Alkaline Electrolyzer Halls (Zone 1 IIC)",
+      "Hydrogen Compression & Tube-Trailer Loading Bays",
+      "Offshore Wind-to-Hydrogen Platforms",
+      "Ammonia Synthesis & LH2 / LNG Transfer Jetties",
+      "Petrochemical Flare & Gas-Leak Thermal Perimeter"
+    ],
+    "imagePlaceholder": "exh2-dual-thermal-ptz",
+    "featured": true,
+    "answer_lead": "The EXH2-DualThermal-PTZ is an electropolished 316L stainless steel dual-spectrum thermal and visible explosion-proof PTZ camera housing rated Ex d IIC T6 Gb / Ex tb IIIC T80°C Db and IP68/IP69K from -40°C to +65°C. Its 10 mm DLC-coated germanium LWIR window and 12 mm borosilicate window enable continuous invisible hydrogen flame and stack hotspot monitoring inside Zone 1 electrolyzer and offshore facilities.",
+    "use_cases": [
+      {
+        "scenario": "Green Hydrogen PEM & Alkaline Electrolyzer Halls (Zone 1 IIC)",
+        "detail": "Hydrogen flames are nearly invisible in daylight; pairing LWIR thermal imaging through a DLC germanium window with visible optical verification detects hydrogen leaks and stack overheating inside Gas Group IIC rooms."
+      },
+      {
+        "scenario": "Hydrogen Compression & Tube-Trailer Loading Bays",
+        "detail": "360° continuous pan covers high-pressure compressor skids, relief vents and manifold flanges from a single Ex d IIC T6 mast with surface temperatures capped at ≤85°C."
+      },
+      {
+        "scenario": "Offshore Wind-to-Hydrogen Platforms",
+        "detail": "Electropolished 316L stainless steel, DLC exterior germanium protection and IP68/IP69K sealing resist salt spray and high-pressure deck washdown while eliminating corrosion pitting."
+      },
+      {
+        "scenario": "Ammonia Synthesis & LH2 / LNG Transfer Jetties",
+        "detail": "The -40°C ambient rating, PTC auto-defogger and optional fiber-optic rotary joint maintain uninterrupted thermal radiometry across cryogenic loading arms."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXH2-DualThermal-PTZ",
+      "alternative_label": "Single-window Ex d IIB optical housing",
+      "rows": [
+        {
+          "dimension": "Hydrogen gas group compliance",
+          "ours": "Ex d IIC T6 Gb (approved for hydrogen & acetylene, MESG < 0.5 mm)",
+          "alternative": "Ex d IIB only — non-compliant for hydrogen electrolyzers"
+        },
+        {
+          "dimension": "Thermal LWIR transmission",
+          "ours": "Dedicated 10 mm DLC-coated Germanium window (8–14 μm LWIR)",
+          "alternative": "Borosilicate glass only — blocks LWIR thermal imaging"
+        },
+        {
+          "dimension": "Flame & hotspot detection",
+          "ours": "Simultaneous visible + LWIR thermal dual-spectrum payload",
+          "alternative": "Visible light only; misses invisible H2 flames"
+        },
+        {
+          "dimension": "Ingress & marine protection",
+          "ours": "IP68 / IP69K, electropolished 316L (C5-M marine grade)",
+          "alternative": "IP66 painted aluminum or 304 steel"
+        },
+        {
+          "dimension": "Operating temperature",
+          "ours": "-40°C to +65°C with integrated PTC heating",
+          "alternative": "-20°C to +50°C"
+        }
+      ]
+    },
+    "category_keyword": "Dual-Spectrum Thermal Explosion-Proof PTZ Housing",
+    "image": "/images/products/ex-h2-dual-thermal-ptz.webp",
+    "imageAlt": "EXH2-DualThermal-PTZ 316L stainless steel Ex d IIC T6 dual-spectrum thermal and optical explosion-proof PTZ camera housing",
+    "imageTitle": "EXH2-DualThermal-PTZ dual-spectrum thermal explosion-proof PTZ camera housing",
+    "images": [
+      "/images/products/ex-h2-dual-thermal-ptz.webp"
+    ]
+  },
+  {
+    "id": "exh2-fixed-thermal-316l",
+    "name": "EXH2-ThermalFixed-316L",
+    "slug": "exh2-thermal-fixed-316l",
+    "category": "dual-spectrum-thermal",
+    "categoryName": "Dual-Spectrum Thermal",
+    "description": "Compact fixed dual-spectrum thermal and optical explosion-proof camera housing cast from 316L stainless steel for Zone 1 and Zone 2 hydrogen electrolyzer aisles, rectifier busbars, and hazardous balance-of-plant skids. Engineered to Ex d IIC T6 Gb with an 8 mm AR/DLC-coated germanium thermal window alongside a 10 mm borosilicate visible window in a 14.5 kg low-profile body.",
+    "shortDescription": "Compact 14.5 kg Ex d IIC T6 316L fixed dual-sensor germanium thermal + visible housing for H2 racks.",
+    "price": 3450,
+    "material": "Investment-Cast SS316L (EN 1.4404)",
+    "materialGrade": "316L Stainless Steel",
+    "exProofRating": "Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+    "ipRating": "IP68 / IP69K",
+    "tempRange": "-40°C to +60°C",
+    "weight": "14.5 kg net (21 kg with bracket)",
+    "finish": "Electropolished + Passivated",
+    "certifications": [
+      "ATEX 2014/34/EU (II 2G Ex d IIC T6 Gb)",
+      "IECEx (IEC 60079-0 / 60079-1)",
+      "ISO 9001:2015"
+    ],
+    "internalDimensions": {
+      "usableLength": "330 mm",
+      "usableDiameter": "155 mm",
+      "maxCameraSize": "295 × 135 × 125 mm",
+      "windowThickness": "8 mm AR/DLC-coated Germanium (7.5–14 μm) + 10 mm borosilicate"
+    },
+    "externalDimensions": {
+      "totalLength": "490 mm",
+      "bodyDiameter": "185 mm",
+      "sunshieldWidth": "220 mm"
+    },
+    "compatibility": [
+      "FLIR A50 / A70 / A400 thermal cores",
+      "Axis Q1951-E / Q1961-TE radiometric modules",
+      "Hanwha TNO-3030T / TNO-4030T",
+      "Hikvision DS-2TD bi-spectrum bullet modules",
+      "Custom CNC thermal-optical payload bracket"
+    ],
+    "features": [
+      "Compact 14.5 kg investment-cast 316L body for overhead pipe-rack mounting",
+      "Dual window front flange: 8 mm AR/DLC Germanium + 10 mm tempered borosilicate",
+      "Certified flamepath geometry for Gas Group IIC hydrogen & T6 surface limit",
+      "Dual-seal silicone O-rings rated IP68 / IP69K for chemical & washdown zones",
+      "Self-regulating PTC heater prevents internal condensation on germanium optics",
+      "2 × M25 Ex d cable gland entries for power, Ethernet, and dry-contact alarm",
+      "Supplied with EN 10204 3.1 mill certificate and unit hydrostatic test record",
+      "Modular wall, ceiling, and stub-mast 316L brackets available"
+    ],
+    "applications": [
+      "PEM & Alkaline Electrolyzer Stack Aisles",
+      "Hydrogen Valve Manifold & Gas Dryer Skids",
+      "Rectifier Transformer & Busbar Thermal Monitoring",
+      "BESS & Hydrogen Containerized Power-to-X Modules",
+      "Confined Zone 1 Petrochemical Pump Houses"
+    ],
+    "imagePlaceholder": "exh2-fixed-thermal-316l",
+    "featured": true,
+    "answer_lead": "The EXH2-ThermalFixed-316L is a 14.5 kg 316L stainless steel fixed dual-spectrum thermal and visible explosion-proof camera housing certified Ex d IIC T6 Gb / Ex tb IIIC T80°C Db and IP68/IP69K (-40°C to +60°C). Its dual 8 mm AR/DLC germanium and 10 mm borosilicate windows fit tight hydrogen electrolyzer aisles and skid-mounted manifolds where full PTZ housings cannot be installed.",
+    "use_cases": [
+      {
+        "scenario": "PEM & Alkaline Electrolyzer Stack Aisles",
+        "detail": "Low-profile 490 mm housing mounts directly onto structural steel above electrolyzer cell stacks for continuous radiometric hotspot tracking without blocking crane clearance."
+      },
+      {
+        "scenario": "Hydrogen Valve Manifold & Gas Dryer Skids",
+        "detail": "Fixed dual-spectrum monitoring locks onto high-risk flange joints and PSA purification valves 24/7 without pan-tilt scan blind windows."
+      },
+      {
+        "scenario": "Rectifier Transformer & Busbar Thermal Monitoring",
+        "detail": "Radiometric LWIR core behind the AR/DLC germanium window flags elevated DC busbar connections before insulation failure occurs in classified rooms."
+      },
+      {
+        "scenario": "BESS & Hydrogen Containerized Power-to-X Modules",
+        "detail": "Compact footprint and 14.5 kg weight suit prefabricated 20 ft / 40 ft containerized electrolyzer enclosures requiring Ex d IIC compliance."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXH2-ThermalFixed-316L",
+      "alternative_label": "Heavy dual-sensor Ex d PTZ housing",
+      "rows": [
+        {
+          "dimension": "Net weight",
+          "ours": "14.5 kg — mounts on standard structural steel or skid frame",
+          "alternative": "34–42 kg — requires reinforced mast or pedestal"
+        },
+        {
+          "dimension": "Monitoring continuity",
+          "ours": "100% continuous staring view of target stack or manifold",
+          "alternative": "Periodic patrol sweep across presets"
+        },
+        {
+          "dimension": "Hydrogen compliance",
+          "ours": "Ex d IIC T6 Gb (ATEX / IECEx)",
+          "alternative": "Ex d IIC T6 Gb (ATEX / IECEx)"
+        },
+        {
+          "dimension": "Thermal window",
+          "ours": "8 mm AR/DLC-coated Germanium (7.5–14 μm)",
+          "alternative": "10–12 mm Germanium"
+        },
+        {
+          "dimension": "Unit cost per monitoring point",
+          "ours": "$3,450 — economical for multi-stack electrolyzer halls",
+          "alternative": "$6,400+"
+        }
+      ]
+    },
+    "category_keyword": "Fixed Dual-Spectrum Thermal Explosion-Proof Housing",
+    "image": "/images/products/ex-h2-fixed-thermal-housing.webp",
+    "imageAlt": "EXH2-ThermalFixed-316L compact 316L stainless steel fixed dual-spectrum thermal explosion-proof camera housing with germanium window",
+    "imageTitle": "EXH2-ThermalFixed-316L fixed dual-spectrum thermal explosion-proof camera housing",
+    "images": [
+      "/images/products/ex-h2-fixed-thermal-housing.webp"
+    ]
+  },
+  {
+    "id": "exoffshore-thermal-c5m",
+    "name": "EXOffshore-DualThermal-C5M",
+    "slug": "exoffshore-dual-thermal-c5m",
+    "category": "dual-spectrum-thermal",
+    "categoryName": "Dual-Spectrum Thermal",
+    "description": "Heavy-duty offshore marine dual-spectrum thermal and optical explosion-proof pan-tilt camera housing engineered in super-passivated 316L stainless steel with C5-M salt-fog corrosion rating and Ex d IIC T6 Gb flameproof protection. Equipped with a 12 mm DLC-coated germanium thermal window, heated 12 mm borosilicate optical window, synchronized wiper/washer nozzle, and 240 km/h wind-load stability for FPSOs, offshore wind-to-hydrogen substations, and flare booms.",
+    "shortDescription": "Offshore C5-M & Ex d IIC T6 316L dual-spectrum thermal/optical pan-tilt housing with wiper & washer.",
+    "price": 7200,
+    "material": "Super-Passivated SS316L (EN 1.4404) + FKM/FFKM Seals",
+    "materialGrade": "316L Marine-Grade Stainless Steel",
+    "exProofRating": "Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+    "ipRating": "IP68 / IP69K (C5-M ISO 12944)",
+    "tempRange": "-40°C to +65°C",
+    "weight": "39 kg net (56 kg with marine pedestal)",
+    "finish": "Electropolished 316L + Passivated Marine Finish",
+    "certifications": [
+      "ATEX 2014/34/EU (II 2G Ex d IIC T6 Gb)",
+      "IECEx (IEC 60079-0 / 60079-1)",
+      "ISO 9227 / ISO 12944 C5-M",
+      "ISO 9001:2015"
+    ],
+    "internalDimensions": {
+      "usableLength": "430 mm",
+      "usableDiameter": "185 mm",
+      "maxCameraSize": "380 × 165 × 150 mm",
+      "windowThickness": "12 mm DLC-coated Germanium (LWIR) + 12 mm heated borosilicate"
+    },
+    "externalDimensions": {
+      "totalLength": "680 mm",
+      "bodyDiameter": "220 mm",
+      "sunshieldWidth": "265 mm"
+    },
+    "compatibility": [
+      "FLIR PT-Series HD / Ranger thermal-optical payloads",
+      "Axis Q8752-E / Q8750 bispectral positioning cores",
+      "Bosch MIC IP Fusion 9000i",
+      "Custom offshore thermal + long-range zoom optics",
+      "Custom CNC thermal-optical payload bracket"
+    ],
+    "features": [
+      "Combined Ex d IIC T6 Gb hazardous-area rating + ISO 12944 C5-M marine protection",
+      "12 mm heavy-duty DLC-coated Germanium LWIR window + heated borosilicate glass",
+      "Integrated marine silicone wiper and pressurized freshwater washer nozzle",
+      "Wind-load validated to 240 km/h sustained offshore gusts with 316L fasteners",
+      "FKM/FFKM elastomer option resists hydrocarbon mist, H2S, and drilling fluids",
+      "360° continuous pan, -90° to +90° tilt, zero-backlash marine worm-gear drive",
+      "Optional integrated single-mode fiber media converter & FORJ slip-ring",
+      "Full PMI XRF material verification, 1.5× hydrostatic report, and EN 10204 3.1 cert"
+    ],
+    "applications": [
+      "FPSO Process Decks & Turret Swivel Monitoring",
+      "Offshore Wind-to-Hydrogen Converter Platforms",
+      "Offshore Flare & Vent Boom Thermal Surveillance",
+      "Helideck & Perimeter All-Weather Thermal Detection",
+      "Coastal LNG & Green Ammonia Export Terminals"
+    ],
+    "imagePlaceholder": "exoffshore-thermal-c5m",
+    "featured": true,
+    "answer_lead": "The EXOffshore-DualThermal-C5M is a super-passivated 316L stainless steel offshore dual-spectrum thermal and visible explosion-proof pan-tilt camera housing certified Ex d IIC T6 Gb with ISO 12944 C5-M marine protection and IP68/IP69K sealing (-40°C to +65°C). Built with 12 mm DLC germanium and heated borosilicate windows plus an integrated wiper/washer, it is engineered for FPSO decks, flare booms, and offshore green hydrogen platforms.",
+    "use_cases": [
+      {
+        "scenario": "FPSO Process Decks & Turret Swivel Monitoring",
+        "detail": "Simultaneously resolves gas-separator thermal anomalies and visual deck status under continuous salt spray, 240 km/h storm gusts and Zone 1 hydrocarbon/hydrogen exposure."
+      },
+      {
+        "scenario": "Offshore Wind-to-Hydrogen Converter Platforms",
+        "detail": "Unmanned offshore electrolyzer platforms require Gas Group IIC certification together with remote wiper/washer cleaning to extend service intervals between crew transfers."
+      },
+      {
+        "scenario": "Offshore Flare & Vent Boom Thermal Surveillance",
+        "detail": "12 mm DLC-coated germanium optics withstand salt crystals and thermal cycling while verifying continuous pilot-flame combustion in zero-visibility fog."
+      },
+      {
+        "scenario": "Coastal LNG & Green Ammonia Export Terminals",
+        "detail": "FKM/FFKM sealing and electropolished 316L eliminate corrosion from coastal salt fog and ammonia/hydrocarbon vapors along exposed marine jetties."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXOffshore-DualThermal-C5M",
+      "alternative_label": "Non-Ex marine PTZ camera housing",
+      "rows": [
+        {
+          "dimension": "Hazardous area approval",
+          "ours": "ATEX / IECEx Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+          "alternative": "Non-hazardous safe-area only"
+        },
+        {
+          "dimension": "Salt-fog & offshore durability",
+          "ours": "ISO 9227 / ISO 12944 C5-M, electropolished 316L + FKM/FFKM",
+          "alternative": "C5-M marine only, no flameproof containment"
+        },
+        {
+          "dimension": "Thermal + optical optics",
+          "ours": "12 mm DLC Germanium LWIR + 12 mm heated borosilicate",
+          "alternative": "Single visible glass window"
+        },
+        {
+          "dimension": "Offshore deck cleaning",
+          "ours": "Integrated marine wiper + remote washer nozzle + IP69K",
+          "alternative": "Manual lens cleaning or basic wiper only"
+        },
+        {
+          "dimension": "Wind load rating",
+          "ours": "240 km/h sustained with zero-backlash pan-tilt drive",
+          "alternative": "160–180 km/h typical"
+        }
+      ]
+    },
+    "category_keyword": "Offshore Dual-Spectrum Thermal Explosion-Proof PTZ Housing",
+    "image": "/images/products/ex-offshore-thermal-ptz.webp",
+    "imageAlt": "EXOffshore-DualThermal-C5M offshore marine C5-M and Ex d IIC T6 dual-spectrum thermal explosion-proof pan-tilt camera housing",
+    "imageTitle": "EXOffshore-DualThermal-C5M offshore dual-spectrum thermal explosion-proof pan-tilt housing",
+    "images": [
+      "/images/products/ex-offshore-thermal-ptz.webp"
+    ]
+  },
+  {
     "id": "marinepro-ss304",
     "name": "MarinePro SS304",
     "slug": "marinepro-ss304",

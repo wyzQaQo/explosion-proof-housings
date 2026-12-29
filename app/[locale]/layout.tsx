@@ -8,6 +8,7 @@ import { siteConfig } from "@/config/site";
 import { OrganizationSchema, WebSiteSchema } from "@/components/structured-data";
 import { MainNav } from "@/components/main-nav";
 import { SiteFooter } from "@/components/site-footer";
+import { QuickInquiryPopover } from "@/components/quick-inquiry-popover";
 import { routing } from "@/i18n/routing";
 
 const inter = Inter({
@@ -28,7 +29,7 @@ export function generateStaticParams() {
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
-  title: `${siteConfig.name} — ATEX/IECEx/UL Certified Explosion-Proof Camera Housings & Hazardous Area Equipment`,
+  title: `${siteConfig.shortName} | ATEX & IECEx Ex d IIC Camera Housings`,
   description: siteConfig.description,
 };
 
@@ -54,10 +55,12 @@ export default async function LocaleLayout({
         className={`${inter.variable} ${jetbrainsMono.variable} min-h-screen bg-background font-sans antialiased`}
       >
         <NextIntlClientProvider messages={messages}>
+          <div className="scroll-progress-bar" aria-hidden="true" />
           <div className="relative flex min-h-screen flex-col">
             <MainNav />
             <main className="flex-1">{children}</main>
             <SiteFooter />
+            <QuickInquiryPopover />
           </div>
         </NextIntlClientProvider>
       </body>

@@ -266,7 +266,7 @@ export function CADUploadDrawer({
                           value={email}
                           onChange={(e) => setEmail(e.target.value)}
                           required
-                          placeholder="you@example.com"
+                          placeholder="engineering@yourcompany.com"
                           className="w-full rounded border border-white/[0.08] bg-white/[0.02] px-3 py-2 font-mono text-xs text-zinc-200 placeholder:text-zinc-600 focus:border-amber-500/40 focus:outline-none focus:ring-1 focus:ring-amber-500/20"
                         />
                       </div>
@@ -335,11 +335,11 @@ export function CADUploadDrawer({
                     )}
                   </Button>
                   <p className="mt-2 text-center font-mono text-[10px] text-zinc-600">
-                    By submitting, you agree to our{" "}
-                    <a href="/privacy" className="text-zinc-500 underline underline-offset-2 hover:text-zinc-400">
-                      Privacy Policy
+                    Encrypted TLS 1.3 transfer · Mutual NDA available via{" "}
+                    <a href="mailto:sales@100excam.com" className="text-zinc-400 underline underline-offset-2 hover:text-amber-400">
+                      sales@100excam.com
                     </a>
-                    . We&apos;ll never share your data.
+                    .
                   </p>
                 </div>
               </form>

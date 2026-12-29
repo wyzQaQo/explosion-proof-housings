@@ -1,0 +1,522 @@
+{
+  "exptz-316l-pro": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes PTZ-Kameragehäuse",
+    "description": "ATEX- und IECEx-zertifiziertes druckfestes PTZ-Kameragehäuse aus massivem Edelstahl 316L (EN 1.4404) für Zone 1 und Zone 2 mit Ex d IIC T6 Gb / Ex tb IIIC T80°C Db. Mit intelligenter PTC-Heizung, Beschlagschutz und Scheibenwischer für Raffinerien, LNG und Chemieanlagen.",
+    "shortDescription": "ATEX-/IECEx-zertifiziertes 316L-Edelstahl-PTZ-Gehäuse (Ex d IIC T6) für Ex-Zone 1/2.",
+    "features": [
+      "Massiver 316L-Feingusskörper mit CNC-Präzisionsbearbeitung",
+      "Silikon-O-Ring-Dichtungssystem nach IP68/IP69K",
+      "Selbstregelnde PTC-Heizung mit automatischer Entfeuchtung",
+      "Integrierter Scheibenwischer mit mehrstufiger Steuerung",
+      "Doppelwandiges Sonnenschutzdach mit Konvektionskühlung",
+      "Kabeleinführungen: 2× M25, 1× M20 (Ex-d-zertifiziert)",
+      "Interne und externe Erdungsanschlüsse",
+      "Elektropoliert & passiviert oder Pulverbeschichtung RAL 7035"
+    ],
+    "applications": [
+      "Öl- & Gasraffinerien (Zone 1 / Zone 2)",
+      "Chemische Prozessanlagen",
+      "LNG-Speicherterminals",
+      "Offshore-Bohrplattformen",
+      "Petrochemische Tanklager"
+    ],
+    "answer_lead": "Das EXPTZ-316L Pro ist ein explosionsgeschütztes PTZ-Kameragehäuse aus Edelstahl 316L nach ATEX 2014/34/EU und IECEx (Ex d IIC T6 Gb / Ex tb IIIC T80°C Db) mit IP68/IP69K und -40 °C bis +60 °C für den Einsatz in Raffinerien, LNG-Terminals und Chemieanlagen der Zone 1 und Zone 2.",
+    "use_cases": [
+      {
+        "scenario": "Öl- & Gasraffinerien (Zone 1 / Zone 2)",
+        "detail": "Durch Ex d IIC T6 Gb kann die Kamera direkt innerhalb der klassifizierten Prozessanlage montiert werden, bei einer Oberflächentemperatur von maximal 85 °C."
+      },
+      {
+        "scenario": "Chemische Prozessanlagen",
+        "detail": "Elektropolierter, passivierter Edelstahl 316L widersteht Säuren, Lösungsmitteln und Chloriden, die lackierte Gehäuse rasch angreifen."
+      },
+      {
+        "scenario": "LNG-Speicherterminals",
+        "detail": "Die Tieftemperaturauslegung bis -40 °C und PTC-Heizung sichern den zuverlässigen Betrieb in kryogenen Tankbereichen."
+      },
+      {
+        "scenario": "Offshore-Bohrplattformen",
+        "detail": "IP69K-Abdichtung, 316L-Marinequalität und 28 kg Gussmasse widerstehen Salznebel, Hochdruckwäsche und Vibrationen."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXPTZ-316L Pro",
+      "alternative_label": "Edelstahlgehäuse ohne Ex-Zulassung",
+      "rows": [
+        {
+          "dimension": "Ex-Zulassung",
+          "ours": "ATEX 2014/34/EU + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+          "alternative": "Keine — nur IP-Schutzart"
+        },
+        {
+          "dimension": "Zoneneignung",
+          "ours": "Zone 1 und Zone 2 bis Gasgruppe IIC (Wasserstoff, Acetylen)",
+          "alternative": "Nur nicht-explosionsgefährdete Bereiche"
+        },
+        {
+          "dimension": "Schutzart",
+          "ours": "IP68 / IP69K",
+          "alternative": "Üblicherweise IP66"
+        },
+        {
+          "dimension": "Temperaturklasse",
+          "ours": "T6 (≤85 °C bei +60 °C Umgebung)",
+          "alternative": "Nicht spezifiziert"
+        },
+        {
+          "dimension": "Korrosionsschutz",
+          "ours": "316L Feinguss, elektropoliert + passiviert",
+          "alternative": "304 oder pulverbeschichteter Stahl"
+        }
+      ]
+    },
+    "imageAlt": "EXPTZ-316L Pro explosionsgeschütztes 316L-Edelstahl-PTZ-Kameragehäuse mit doppelten Ex-d-Kabeleinführungen"
+  },
+  "exh2-dual-thermal-ptz": {
+    "categoryName": "Dual-Spektrum Wärmebild",
+    "category_keyword": "Dual-Spektrum Wärmebild Ex-d-PTZ-Kameragehäuse",
+    "description": "ATEX- und IECEx-zertifiziertes Dual-Spektrum-Wärmebild- und Optik-PTZ-Kameragehäuse (Ex d IIC T6) aus elektropoliertem Edelstahl 316L für Wasserstoff-Elektrolyseurhallen (Zone 1/2), H₂-Verdichterstationen und Offshore-Plattformen. Mit 10 mm DLC-beschichtetem Germanium-LWIR-Fenster (8–14 μm) und 12 mm Borosilikatglas zur Erkennung unsichtbarer Wasserstoffflammen und Stack-Hotspots.",
+    "shortDescription": "Ex-d-IIC-T6 316L Dual-Spektrum-PTZ-Gehäuse mit DLC-Germanium-Wärmebild- & Sichtfenster für H₂-Elektrolyseure.",
+    "features": [
+      "Zünddurchschlagsicherer Spalt nach Gasgruppe IIC für Wasserstoff & Acetylen",
+      "Zwei getrennte Fenster: 10 mm DLC-Germanium (LWIR) + 12 mm Borosilikatglas",
+      "Endlose 360°-Schwenkbewegung und -90° bis +90° Neigung (±0,1° Präzision)",
+      "Elektropolierter, passivierter 316L-Körper (EN 1.4404) mit 100 % XRF-PMI",
+      "Integrierter Silikonwischer, PTC-Entfeuchtung und Konvektions-Sonnendach",
+      "Ex-d-IIC-Kabeleinführungen: 2× M25 + 1× M20 sowie Erdungspunkte",
+      "Einzel-Druckprüfbericht (1,5×) und Werkstoffzeugnis EN 10204 3.1",
+      "Optionale faseroptische Drehdurchführung (FORJ) & Medienkonverter-Fach"
+    ],
+    "applications": [
+      "Grüne Wasserstoff-PEM- & Alkali-Elektrolyseurhallen (Zone 1 IIC)",
+      "Wasserstoff-Verdichter- & Trailer-Verladestationen",
+      "Offshore-Wind-zu-Wasserstoff-Plattformen",
+      "Ammoniak-Synthese & LH₂-/LNG-Verladeterminals",
+      "Wärmebild-Fackel- und Leckageüberwachung in Raffinerien"
+    ],
+    "answer_lead": "Das EXH2-DualThermal-PTZ ist ein Dual-Spektrum-Wärmebild- und Optik-PTZ-Kameragehäuse aus elektropoliertem Edelstahl 316L mit Ex d IIC T6 Gb / Ex tb IIIC T80°C Db und IP68/IP69K (-40 °C bis +65 °C). Dank 10 mm DLC-Germanium-LWIR-Fenster und 12 mm Borosilikatglas überwacht es unsichtbare Wasserstoffflammen und Stack-Hotspots in Zone 1.",
+    "use_cases": [
+      {
+        "scenario": "Grüne Wasserstoff-PEM- & Alkali-Elektrolyseurhallen (Zone 1 IIC)",
+        "detail": "Wasserstoffflammen sind bei Tageslicht kaum sichtbar; die Kombination aus LWIR-Wärmebild durch DLC-Germanium und Sichtkanal erkennt Lecks und Zellüberhitzungen in Gasgruppe IIC."
+      },
+      {
+        "scenario": "Wasserstoff-Verdichter- & Trailer-Verladestationen",
+        "detail": "360°-Dauerschwenk deckt Hochdruckverdichter, Abblaseventile und Flansche von einem Ex-d-IIC-T6-Mast bei ≤85 °C Oberflächentemperatur ab."
+      },
+      {
+        "scenario": "Offshore-Wind-zu-Wasserstoff-Plattformen",
+        "detail": "Elektropolierter 316L-Stahl, DLC-Schutzschicht auf Germanium und IP68/IP69K verhindern Lochfraß durch Salznebel und Deckwäsche."
+      },
+      {
+        "scenario": "Ammoniak-Synthese & LH₂-/LNG-Verladeterminals",
+        "detail": "Einsatz bis -40 °C, PTC-Heizung und optionale FORJ-Durchführung sichern stabile Radiometrie an kryogenen Verladearmen."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXH2-DualThermal-PTZ",
+      "alternative_label": "Einzelfenster-Ex-d-IIB-Optikgehäuse",
+      "rows": [
+        {
+          "dimension": "Wasserstoff-Gasgruppe",
+          "ours": "Ex d IIC T6 Gb (für Wasserstoff & Acetylen, MESG < 0,5 mm)",
+          "alternative": "Nur Ex d IIB — nicht zulässig für H₂-Elektrolyseure"
+        },
+        {
+          "dimension": "LWIR-Wärmebildtransmission",
+          "ours": "Dediziertes 10 mm DLC-Germaniumfenster (8–14 μm)",
+          "alternative": "Nur Borosilikatglas — blockiert LWIR-Strahlung"
+        },
+        {
+          "dimension": "Flammen- & Hotspoterkennung",
+          "ours": "Simultane optische + LWIR-Wärmebild-Nutzlast",
+          "alternative": "Nur sichtbares Licht; übersieht unsichtbare H₂-Flammen"
+        },
+        {
+          "dimension": "Schutzart & Korrosion",
+          "ours": "IP68 / IP69K, 316L elektropoliert (C5-M)",
+          "alternative": "IP66 lackiertes Aluminium oder 304"
+        },
+        {
+          "dimension": "Temperaturbereich",
+          "ours": "-40 °C bis +65 °C mit integrierter PTC-Heizung",
+          "alternative": "-20 °C bis +50 °C"
+        }
+      ]
+    },
+    "imageAlt": "EXH2-DualThermal-PTZ 316L Edelstahl Dual-Spektrum Wärmebild- und Optik-Ex-d-IIC-T6-PTZ-Kameragehäuse"
+  },
+  "exh2-fixed-thermal-316l": {
+    "categoryName": "Dual-Spektrum Wärmebild",
+    "category_keyword": "Kompaktes Dual-Spektrum Wärmebild Ex-d-Gehäuse",
+    "description": "Kompaktes feststehendes Dual-Spektrum-Wärmebild- und Optik-Kameragehäuse (14,5 kg) aus 316L-Feinguss für Elektrolyseurgänge, Gleichrichter-Stromschienen und Ex-Zone-1/2-Ventilskids. Ausgelegt nach Ex d IIC T6 Gb mit 8 mm AR/DLC-Germaniumfenster und 10 mm Borosilikatglas.",
+    "shortDescription": "Kompaktes 14,5 kg 316L Ex-d-IIC-T6 Dual-Spektrum-Festgehäuse mit Germaniumfenster für H₂-Stacks.",
+    "features": [
+      "Kompakter 14,5 kg 316L-Feingusskörper für Rohrbrücken und Hallenbinder",
+      "Doppelfenster-Frontflansch: 8 mm AR/DLC-Germanium + 10 mm Borosilikat",
+      "Zertifizierte Ex-d-IIC-Spaltgeometrie für Wasserstoff und Klasse T6",
+      "Doppel-Silikon-O-Ringe nach IP68 / IP69K für Chemie- und Waschzonen",
+      "Selbstregelnde PTC-Heizung gegen Kondensation an der Germaniumoptik",
+      "2 × M25 Ex-d-Kabeleinführungen für Strom, Ethernet und Alarmkontakte",
+      "Inklusive EN 10204 3.1 Werkstoffzeugnis und 1,5× Druckprüfprotokoll",
+      "Modulare 316L-Wand-, Decken- und Kurzmast-Halterungen"
+    ],
+    "applications": [
+      "PEM- & Alkali-Elektrolyseur-Stackgänge",
+      "Wasserstoff-Ventilblöcke & Gastrockner-Skids",
+      "Wärmebildkontrolle an Gleichrichtern & DC-Stromschienen",
+      "Containerisierte Power-to-X- & BESS-Wasserstoffmodule",
+      "Beengte Pumpenhäuser in Ex-Zone 1"
+    ],
+    "answer_lead": "Das EXH2-ThermalFixed-316L ist ein 14,5 kg leichtes Dual-Spektrum-Festgehäuse aus Edelstahl 316L mit Ex d IIC T6 Gb / Ex tb IIIC T80°C Db und IP68/IP69K (-40 °C bis +60 °C). Mit 8 mm AR/DLC-Germanium und 10 mm Borosilikatglas eignet es sich ideal für beengte Elektrolyseurgänge und Skid-Montagen.",
+    "use_cases": [
+      {
+        "scenario": "PEM- & Alkali-Elektrolyseur-Stackgänge",
+        "detail": "Die kompakte Baulänge von 490 mm erlaubt direkte Stahlträger-Montage über Zellstacks ohne Einschränkung der Kranbahn."
+      },
+      {
+        "scenario": "Wasserstoff-Ventilblöcke & Gastrockner-Skids",
+        "detail": "Permanente Doppelkanal-Überwachung fixiert kritische Flansche und PSA-Ventile rund um die Uhr ohne Schwenkpausen."
+      },
+      {
+        "scenario": "Wärmebildkontrolle an Gleichrichtern & DC-Stromschienen",
+        "detail": "Radiometrische LWIR-Kameras melden erhöhte Kontaktwiderstände an DC-Schienen frühzeitig vor einem Isolationsfehler."
+      },
+      {
+        "scenario": "Containerisierte Power-to-X- & BESS-Wasserstoffmodule",
+        "detail": "Geringes Gewicht und kompakte Maße passen optimal in vorgefertigte 20- und 40-Fuß-Elektrolyse-Container."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXH2-ThermalFixed-316L",
+      "alternative_label": "Schweres Ex-d-Dual-PTZ-Gehäuse",
+      "rows": [
+        {
+          "dimension": "Nettogewicht",
+          "ours": "14,5 kg — Montage an Standard-Stahlbau oder Skid",
+          "alternative": "34–42 kg — erfordert verstärkten Mast"
+        },
+        {
+          "dimension": "Überwachungskontinuität",
+          "ours": "100 % lückenlose Dauerüberwachung des Zielbereichs",
+          "alternative": "Periodische Rundfahrt zwischen Presets"
+        },
+        {
+          "dimension": "Wasserstoff-Zulassung",
+          "ours": "Ex d IIC T6 Gb (ATEX / IECEx)",
+          "alternative": "Ex d IIC T6 Gb (ATEX / IECEx)"
+        },
+        {
+          "dimension": "Wärmebildfenster",
+          "ours": "8 mm AR/DLC-Germanium (7,5–14 μm)",
+          "alternative": "10–12 mm Germanium"
+        },
+        {
+          "dimension": "Kosten je Messpunkt",
+          "ours": "$3,450 — wirtschaftlich bei vielen Stack-Gängen",
+          "alternative": "$6,400+"
+        }
+      ]
+    },
+    "imageAlt": "EXH2-ThermalFixed-316L kompaktes 316L Edelstahl Dual-Spektrum Wärmebild Ex-d-IIC-T6 Kameragehäuse"
+  },
+  "exoffshore-thermal-c5m": {
+    "categoryName": "Dual-Spektrum Wärmebild",
+    "category_keyword": "Offshore Dual-Spektrum Wärmebild Ex-d-Schwenk-Neige-Gehäuse",
+    "description": "Hochbelastbares Offshore-Dual-Spektrum-Wärmebild- und Optik-Schwenk-Neige-Gehäuse aus hochpassiviertem Edelstahl 316L mit C5-M-Salznebelschutz und Ex d IIC T6 Gb. Ausgestattet mit 12 mm DLC-Germaniumfenster, beheiztem 12 mm Borosilikatglas, integriertem Wischer/Wascher und 240 km/h Windlastfestigkeit für FPSOs und Offshore-Wasserstoffplattformen.",
+    "shortDescription": "Offshore C5-M & Ex-d-IIC-T6 316L Dual-Spektrum-Wärmebild-Schwenk-Neige-Gehäuse mit Wischer & Wascher.",
+    "features": [
+      "Kombination aus Ex d IIC T6 Gb Explosionsschutz und ISO 12944 C5-M Marineschutz",
+      "12 mm DLC-Germanium-LWIR-Fenster + 12 mm beheiztes Borosilikatglas",
+      "Integrierter Marine-Silikonwischer und Frischwasser-Waschdüse",
+      "Windlastgeprüft bis 240 km/h Dauerwind mit 316L-Befestigungselementen",
+      "Optionale FKM-/FFKM-Dichtungen gegen H₂S, Kohlenwasserstoffnebel & Bohrspülung",
+      "360°-Endlosschwenk, -90° bis +90° Neigung mit spielfreiem Schneckenantrieb",
+      "Optionaler Singlemode-LWL-Medienkonverter & FORJ-Schleifring",
+      "100 % XRF-PMI, 1,5× Druckprüfung und Abnahmeprüfzeugnis EN 10204 3.1"
+    ],
+    "applications": [
+      "FPSO-Prozessdecks & Turret-Swivel-Überwachung",
+      "Offshore-Wind-zu-Wasserstoff-Konverterplattformen",
+      "Offshore-Fackel- & Abblaseausleger-Wärmebildüberwachung",
+      "Helideck- & Perimeterschutz bei jedem Wetter",
+      "Küstennahe LNG- & grüne Ammoniak-Exportterminals"
+    ],
+    "answer_lead": "Das EXOffshore-DualThermal-C5M ist ein hochpassiviertes 316L-Offshore-Dual-Spektrum-Wärmebild- und Optik-Schwenk-Neige-Gehäuse nach Ex d IIC T6 Gb, ISO 12944 C5-M und IP68/IP69K (-40 °C bis +65 °C). Mit 12 mm DLC-Germanium, beheiztem Borosilikatglas sowie Wischer/Wascher ist es für FPSO-Decks und Offshore-Wasserstoffplattformen konstruiert.",
+    "use_cases": [
+      {
+        "scenario": "FPSO-Prozessdecks & Turret-Swivel-Überwachung",
+        "detail": "Erfasst gleichzeitig thermische Anomalien an Separatoren und optische Deckbilder bei Salznebel, 240 km/h Böen und Zone 1."
+      },
+      {
+        "scenario": "Offshore-Wind-zu-Wasserstoff-Konverterplattformen",
+        "detail": "Unbemannte Elektrolyse-Plattformen erfordern Gasgruppe IIC kombiniert mit ferngesteuerter Wischer-/Waschreinigung für lange Wartungsintervalle."
+      },
+      {
+        "scenario": "Offshore-Fackel- & Abblaseausleger-Wärmebildüberwachung",
+        "detail": "12 mm DLC-Germanium widersteht Salzkristallen und Temperaturwechseln und bestätigt die Pilotflamme auch im dichten Seenebel."
+      },
+      {
+        "scenario": "Küstennahe LNG- & grüne Ammoniak-Exportterminals",
+        "detail": "FKM-/FFKM-Dichtungen und elektropolierter 316L-Stahl verhindern Korrosion durch Salzluft und Ammoniakdämpfe."
+      }
+    ],
+    "comparison": {
+      "ours_label": "EXOffshore-DualThermal-C5M",
+      "alternative_label": "Nicht-Ex-Marine-PTZ-Gehäuse",
+      "rows": [
+        {
+          "dimension": "Ex-Zulassung",
+          "ours": "ATEX / IECEx Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+          "alternative": "Nur nicht-explosionsgefährdete Bereiche"
+        },
+        {
+          "dimension": "Offshore-Korrosionsschutz",
+          "ours": "ISO 9227 / ISO 12944 C5-M, 316L elektropoliert + FKM/FFKM",
+          "alternative": "Nur C5-M ohne druckfeste Kapselung"
+        },
+        {
+          "dimension": "Wärmebild- + Sichtoptik",
+          "ours": "12 mm DLC-Germanium LWIR + 12 mm beheiztes Borosilikat",
+          "alternative": "Nur einzelnes Sichtfenster"
+        },
+        {
+          "dimension": "Reinigung auf See",
+          "ours": "Integrierter Marinewischer + Waschdüse + IP69K",
+          "alternative": "Manuelle Reinigung oder Basiswischer"
+        },
+        {
+          "dimension": "Windlastfestigkeit",
+          "ours": "240 km/h Dauerwind mit spielfreiem Antrieb",
+          "alternative": "Typisch 160–180 km/h"
+        }
+      ]
+    },
+    "imageAlt": "EXOffshore-DualThermal-C5M Offshore C5-M und Ex-d-IIC-T6 Dual-Spektrum Wärmebild Schwenk-Neige-Kameragehäuse"
+  },
+  "marinepro-ss304": {
+    "categoryName": "Marine-Gehäuse",
+    "category_keyword": "Marine-PTZ-Kameragehäuse (C5-M)",
+    "description": "Korrosionsbeständiges Marine-PTZ-Kameragehäuse aus elektropoliertem Edelstahl 304 mit Nano-Keramik-Beschichtung für Häfen, Offshore-Plattformen und Küsteninfrastruktur. Klassifiziert nach C5-M (>5.000 h Salzsprühnebel), IP68/IP69K und 240 km/h Windlast.",
+    "shortDescription": "C5-M Marine-PTZ-Gehäuse aus Edelstahl 304 mit >5.000 h Salznebelbeständigkeit und IP68/IP69K.",
+    "answer_lead": "Das MarinePro SS304 ist ein Marine-PTZ-Kameragehäuse aus elektropoliertem Edelstahl 304 nach Korrosionsklasse C5-M (>5.000 h Salznebel), IP68/IP69K und -30 °C bis +55 °C für Häfen, Containerkräne und Offshore-Strukturen.",
+    "imageAlt": "MarinePro SS304 C5-M seewasserbeständiges Edelstahl-304-PTZ-Kameragehäuse"
+  },
+  "exptz-compact": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Kompaktes Ex-d-Festkameragehäuse",
+    "description": "Platzsparendes explosionsgeschütztes Festkameragehäuse aus 304-Feinguss (8,5 kg) nach Ex d IIC T6 Gb und IP68 für Pipeline-Stationen, Tankpeilungen und beengte Zone-1-Bereiche.",
+    "shortDescription": "Kompaktes 8,5 kg ATEX-/IECEx-Festkameragehäuse (Ex d IIC T6) für beengte Ex-Bereiche.",
+    "answer_lead": "Das EXPTZ Compact ist ein 8,5 kg leichtes, druckfestes Edelstahl-304-Festkameragehäuse mit ATEX/IECEx Ex d IIC T6 Gb und IP68 (-30 °C bis +55 °C) für beengte Zone-1-Montagepunkte.",
+    "imageAlt": "EXPTZ Compact kompaktes explosionsgeschütztes Edelstahl-Festkameragehäuse für Zone 1"
+  },
+  "marinecorr-titanium": {
+    "categoryName": "Marine-Gehäuse",
+    "category_keyword": "Titan-Grade-2-Marine-Kameragehäuse",
+    "description": "Reintitan-PTZ-Gehäuse (Grade 2, ASTM B348) für extreme Spritzwasserzonen, Unterwasser-Einsätze und tropische Tiefsee-Plattformen — vollständig immun gegen Chlorid-Spannungsrisskorrosion bei über 25 Jahren Auslegungslebensdauer.",
+    "shortDescription": "Titan-Grade-2-PTZ-Gehäuse mit 25+ Jahren Auslegungslebensdauer für extreme Offshore-Spritzwasserzonen.",
+    "answer_lead": "Das MarineCorr Ti Grade 2 besteht aus Reintitan (ASTM B348) mit IP68/IP69K, -50 °C bis +70 °C und über 25 Jahren Auslegungslebensdauer für Spritzwasser- und Unterwasser-Installationen.",
+    "imageAlt": "MarineCorr Ti Grade 2 Titan-Kameragehäuse für extreme Offshore- und Spritzwasserzonen"
+  },
+  "exptz-pan-tilt-hd": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Ex-d-Schwenk-Neige-Kameragehäuse",
+    "description": "Schweres explosionsgeschütztes Schwenk-Neige-System aus 316L-Guss mit 360°-Endlosschwenk, -90° bis +90° Neigung und Doppel-Fenster (Germanium + Borosilikat) für große Dual-Sensor-Nutzlasten in Zone 1.",
+    "shortDescription": "Schweres 316L Ex-d-IIC-T6 Schwenk-Neige-Gehäuse für Dual-Sensor-Nutzlasten in Zone 1.",
+    "answer_lead": "Das EXPTZ Pan-Tilt HD ist ein 316L-Ex-d-IIC-T6-Schwenk-Neige-Kameragehäuse mit 360°-Endlosschwenk, IP68 und Doppel-Fenster für schwere Wärmebild-/Optik-Nutzlasten in Zone 1.",
+    "imageAlt": "EXPTZ Pan-Tilt HD schweres explosionsgeschütztes 316L Schwenk-Neige-Kameragehäuse"
+  },
+  "exptz-ss304-economy": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Wirtschaftliches Ex-d-PTZ-Kameragehäuse",
+    "description": "Kostenoptimiertes ATEX-PTZ-Gehäuse aus Edelstahl 304 (Ex d IIC T6 Gb, IP67) für großflächige Tanklager, Öl-Depots und Zone-2-Serienprojekte.",
+    "shortDescription": "Wirtschaftliches ATEX-304-Edelstahl-PTZ-Gehäuse (Ex d IIC T6) für Tanklager und Großprojekte.",
+    "answer_lead": "Das EXPTZ-Economy SS304 ist ein kostenoptimiertes ATEX-PTZ-Gehäuse aus Edelstahl 304 mit Ex d IIC T6 Gb und IP67 für großvolumige Zone-1/2-Rollouts in Tanklagern.",
+    "imageAlt": "EXPTZ-Economy SS304 wirtschaftliches Edelstahl-304-PTZ-Kameragehäuse"
+  },
+  "explight-led-100w": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Ex-d-IR-Kuppelkameragehäuse",
+    "description": "ATEX- und IECEx-zertifiziertes IR-Kuppelkameragehäuse aus Edelstahl 316L (Ex d IIC T6 Gb, IP68/IP69K) für Tag-/Nacht-Überwachung in Raffinerien und Offshore-Prozesszonen.",
+    "shortDescription": "316L Ex-d-IIC-T6 IR-Kuppelkameragehäuse mit abgedichtetem Borosilikatfenster für Zone 1/2.",
+    "answer_lead": "Das EXDome-IR100 ist ein ATEX-/IECEx-zertifiziertes 316L-IR-Kuppelkameragehäuse mit Ex d IIC T6 Gb und IP68/IP69K (-40 °C bis +60 °C) für Zone 1 und Zone 2.",
+    "imageAlt": "EXDome-IR100 explosionsgeschütztes 316L Edelstahl-IR-Kuppelkameragehäuse"
+  },
+  "explight-led-50w": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Ex-d-Kameragehäuse mit Sonnenschutzdach",
+    "description": "Explosionsgeschütztes Edelstahl-304-Kameragehäuse mit integriertem Sonnenschutzdach nach Ex d IIC T6 Gb und IP68/IP69K für sonnenexponierte Außenbereiche in Zone 1/2.",
+    "shortDescription": "SS304 Ex-d-IIC-T6 Kameragehäuse mit integriertem Sonnenschutzdach für Außenbereiche.",
+    "answer_lead": "Das EXShield-SS304 ist ein druckfestes 304-Edelstahl-Kameragehäuse mit Sonnenschutzdach, Ex d IIC T6 Gb und IP68/IP69K für heiße Außenanlagen.",
+    "imageAlt": "EXShield-SS304 explosionsgeschütztes Edelstahl-Kameragehäuse mit Sonnenschutzdach"
+  },
+  "exjb-316l-6way": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Ex-d-316L-Festkameragehäuse mit 6× M25",
+    "description": "Massives 316L-Festkameragehäuse mit 12 mm Borosilikatfenster und sechs M25-Ex-d-Kabeleinführungen für Prozessanlagen, LNG-Terminals und Offshore-Decks.",
+    "shortDescription": "316L Ex-d-Festkameragehäuse mit großem Borosilikatfenster und 6× M25 Kabeleinführungen.",
+    "answer_lead": "Das EXFixed-316L-GW ist ein 316L-Festkameragehäuse mit 12 mm Borosilikatglas, sechs M25-Ex-d-Einführungen, Ex d IIC T6 Gb und IP68/IP69K.",
+    "imageAlt": "EXFixed-316L-GW 316L explosionsgeschütztes Festkameragehäuse mit Borosilikatfenster"
+  },
+  "exjb-ss304-4way": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Ex-d-SS304-Festkameragehäuse",
+    "description": "Wirtschaftliches SS304-Festkameragehäuse mit versiegeltem Sichtfenster und vier M20-Ex-d-Einführungen nach Ex d IIC T6 Gb und IP67 für Zone-2-Anlagen.",
+    "shortDescription": "Kostenoptimiertes SS304 Ex-d-Festkameragehäuse mit 4× M20 Einführungen für Zone 2.",
+    "answer_lead": "Das EXFixed-SS304-W ist ein wirtschaftliches SS304-Ex-d-Festkameragehäuse mit vier M20-Einführungen, Ex d IIC T6 Gb und IP67 für Zone-2-Überwachung.",
+    "imageAlt": "EXFixed-SS304-W SS304 explosionsgeschütztes Festkameragehäuse mit Sichtfenster"
+  },
+  "excg-ss316l-m25": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Ex-d-316L-Kameraschutzgehäuse mit M25",
+    "description": "Robustes 316L-Ex-d-Kameraschutzgehäuse mit seitlichen M25-Kabeleinführungen, 12 mm Borosilikatglas und IP68/IP69K für LNG-, Offshore- und Chemiebetriebe.",
+    "shortDescription": "Robustes 316L Ex-d-Gehäuse mit seitlichen M25-Kabeleinführungen und IP68/IP69K.",
+    "answer_lead": "Das EXEnclosure-316L-M25 ist ein druckfestes 316L-Kameragehäuse mit seitlichen M25-Ex-d-Einführungen, Ex d IIC T6 Gb und IP68/IP69K für Zone 1 und Zone 2.",
+    "imageAlt": "EXEnclosure-316L-M25 316L druckfest gekapseltes Kameragehäuse mit seitlicher M25-Einführung"
+  },
+  "excg-ss304-m20": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Ex-d-Bullet-Kameragehäuse (SS304)",
+    "description": "Kompaktes SS304-Bullet-Kameragehäuse (6,2 kg) mit M20-Ex-d-Einführung nach Ex d IIC T6 Gb und IP66/IP68 für Pipelines und Tanklager-Perimeter.",
+    "shortDescription": "Kompaktes 6,2 kg SS304 Ex-d-Bullet-Kameragehäuse mit M20-Einführung für Zone 2.",
+    "answer_lead": "Das EXBullet-SS304-M20 ist ein kompaktes 6,2 kg SS304-Bullet-Kameragehäuse mit M20-Ex-d-Einführung, Ex d IIC T6 Gb und IP66/IP68.",
+    "imageAlt": "EXBullet-SS304-M20 explosionsgeschütztes Edelstahl-304-Bullet-Kameragehäuse"
+  },
+  "excam-housing-01": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXCyl-01 Stainless Camera Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXCyl-01 Stainless Camera Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXCyl-01 Stainless Camera Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-housing-03": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXBullet-03 Stainless IR Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXBullet-03 Stainless IR Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXBullet-03 Stainless IR Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-housing-04": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXCyl-04 Stainless Camera Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXCyl-04 Stainless Camera Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXCyl-04 Stainless Camera Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-housing-05": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXCool-05 Water-Cooled Camera Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXCool-05 Water-Cooled Camera Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXCool-05 Water-Cooled Camera Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-housing-07": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXDome-07 Stainless Dome Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXDome-07 Stainless Dome Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXDome-07 Stainless Dome Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-housing-08": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXCyl-08 Stainless IR Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXCyl-08 Stainless IR Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXCyl-08 Stainless IR Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-housing-09": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXCyl-09 Stainless Short Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXCyl-09 Stainless Short Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXCyl-09 Stainless Short Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-housing-10": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXCool-10 304 Cooling Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXCool-10 304 Cooling Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXCool-10 304 Cooling Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-housing-11": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXFixed-11 Stainless PoE Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXFixed-11 Stainless PoE Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXFixed-11 Stainless PoE Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-housing-12": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXFixed-12 Chemical-Area Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXFixed-12 Chemical-Area Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXFixed-12 Chemical-Area Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-housing-13": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXHighTemp-13 Stainless Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXHighTemp-13 Stainless Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXHighTemp-13 Stainless Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-housing-14": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXFixed-14 Stainless Vision Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXFixed-14 Stainless Vision Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXFixed-14 Stainless Vision Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-housing-15": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXIR-15 Stainless IR Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXIR-15 Stainless IR Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXIR-15 Stainless IR Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-ptz-16": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXPTZ-16 Stainless PTZ Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXPTZ-16 Stainless PTZ Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXPTZ-16 Stainless PTZ Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-ptz-18": {
+    "categoryName": "Explosionsgeschützt",
+    "category_keyword": "Explosionsgeschütztes Edelstahl-Kameragehäuse",
+    "description": "EXPTZ-18 Stainless Dual-Head Housing: Zylindrisches Edelstahl-Kameraschutzgehäuse für industrielle und explosionsgefährdete Anwendungen. Ex-Zertifikat, Schutzart und Werkstoffzeugnis werden modellspezifisch im Angebot dokumentiert.",
+    "shortDescription": "Edelstahl-Kameragehäuse-Ausführung; detaillierte Ex-/IP-Daten auf Projektanfrage.",
+    "answer_lead": "Für EXPTZ-18 Stainless Dual-Head Housing stellen wir Ihnen vor Auftragsvergabe exakte Maßzeichnungen, Ex-Zertifikatsumfang (ATEX/IECEx), IP-Prüfnachweise und Werkstoffangaben bereit.",
+    "imageAlt": "EXPTZ-18 Stainless Dual-Head Housing Edelstahl-Kameragehäuse für industrielle Ex-Bereiche"
+  },
+  "excam-ptz-20": {
+    "categoryName": "Montagezubehör",
+    "category_keyword": "Edelstahl-Montagehalterung für Ex-PTZ-Gehäuse",
+    "description": "EXPTZ Mount-20 Housing Bracket: Verstellbare Edelstahl-Montagehalterung für Ex-PTZ-Kameragehäuse. Werkstoffgüte, Traglast und Bohrbild werden projektbezogen per Zeichnung bestätigt.",
+    "shortDescription": "Verstellbare Edelstahl-PTZ-Halterung; Traglast und Zeichnung auf Projektanfrage.",
+    "answer_lead": "Bei EXPTZ Mount-20 Housing Bracket handelt es sich um eine Edelstahl-Montagehalterung (kein eigenständiges Ex-Gehäuse). Bitte fordern Sie vor Beschaffung Maßzeichnung, Traglastnachweis und Kompatibilität an.",
+    "imageAlt": "EXPTZ Mount-20 Housing Bracket Edelstahl-Montagehalterung für Ex-Kameragehäuse"
+  },
+  "excam-ptz-21": {
+    "categoryName": "Montagezubehör",
+    "category_keyword": "Edelstahl-Montagehalterung für Ex-PTZ-Gehäuse",
+    "description": "EXPTZ Mount-21 Stainless Bracket: Verstellbare Edelstahl-Montagehalterung für Ex-PTZ-Kameragehäuse. Werkstoffgüte, Traglast und Bohrbild werden projektbezogen per Zeichnung bestätigt.",
+    "shortDescription": "Verstellbare Edelstahl-PTZ-Halterung; Traglast und Zeichnung auf Projektanfrage.",
+    "answer_lead": "Bei EXPTZ Mount-21 Stainless Bracket handelt es sich um eine Edelstahl-Montagehalterung (kein eigenständiges Ex-Gehäuse). Bitte fordern Sie vor Beschaffung Maßzeichnung, Traglastnachweis und Kompatibilität an.",
+    "imageAlt": "EXPTZ Mount-21 Stainless Bracket Edelstahl-Montagehalterung für Ex-Kameragehäuse"
+  }
+}

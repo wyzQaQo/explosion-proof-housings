@@ -1,0 +1,117 @@
+[
+  {
+    "id": "hydrogen-electrolyzer",
+    "name": "Wasserstoff-Elektrolyse & Offshore-Wärmebild",
+    "headline": "Ex-d-IIC-T6 Dual-Spektrum-Wärmebildüberwachung für grünen Wasserstoff & Offshore",
+    "subheadline": "ATEX- und IECEx-druckfest gekapselte 316L-Edelstahlgehäuse mit DLC-beschichtetem Germanium-LWIR-Fenster und Borosilikatglas für PEM-/Alkali-Elektrolyseure, H₂-Verdichter und C5-M-Offshore-Decks.",
+    "challenges": [
+      {
+        "title": "Zündrisiko durch Wasserstoff (Gasgruppe IIC)",
+        "description": "Wasserstoff besitzt eine äußerst geringe Mindestzündenergie (~0,017 mJ) und eine sehr kleine Normspaltweite (MESG < 0,5 mm). Herkömmliche Ex-d-IIB-Gehäuse für Kohlenwasserstoffe bieten in Elektrolyseurhallen keinen normgerechten Schutz.",
+        "ourSolution": "Unsere Serien EXH2 und EXOffshore werden nach strengen Ex-d-IIC-Spaltmaßen gemäß EN/IEC 60079-1 gefertigt und halten die Temperaturklasse T6 (≤85 °C) für den direkten Einsatz in Zone 1 ein."
+      },
+      {
+        "title": "Unsichtbare Wasserstoffflammen & Stack-Hotspots",
+        "description": "Wasserstoff verbrennt bei Tageslicht mit nahezu unsichtbarer Flamme, während Überhitzungen an Zellstacks oder Gleichrichter-Stromschienen lange vor einem akustischen Gasalarm entstehen. Normales Glas blockiert langwellige Infrarotstrahlung.",
+        "ourSolution": "Zwei getrennte Frontfenster kombinieren ein 8–12 mm DLC-/AR-beschichtetes Germanium-LWIR-Fenster (7,5–14 μm) mit einem beheizten Borosilikatfenster — für simultane radiometrische Frühwarnung und visuelle Verifizierung."
+      },
+      {
+        "title": "Offshore-Salznebel & lange Wartungsintervalle",
+        "description": "Offshore-Wind-zu-Wasserstoff-Plattformen und FPSO-Decks belasten Gehäuse mit aggressivem Chloridnebel, 240 km/h Orkanböen und teuren Helikopter-Wartungsfenstern.",
+        "ourSolution": "Elektropolierter, passivierter Edelstahl 316L (EN 1.4404) mit 100 % XRF-PMI, DLC-Außenvergütung auf Germanium, FKM-/FFKM-Dichtungen sowie integrierte Wischer-/Wascheinheiten sichern C5-M-Langlebigkeit."
+      }
+    ],
+    "whiteLabelMessage": "Neutrale White-Label-Lieferung für Wasserstoff-EPC-Auftragnehmer, Elektrolyseur-OEMs und Offshore-Betreiber inklusive Abnahmeprüfzeugnis EN 10204 3.1, XRF-PMI-Protokoll, 1,5-facher Druckprüfung und modellspezifischem ATEX-/IECEx-Dokumentenpaket."
+  },
+  {
+    "id": "oil-gas",
+    "name": "Öl- & Gasraffinerien",
+    "headline": "Zündsichere Überwachung für explosionsgefährdete Bereiche der Zone 1",
+    "subheadline": "ATEX-zertifizierte druckfeste Gehäuse (Ex d IIC T6), entwickelt zum sicheren Einschluss interner Zündungen selbst bei Wasserstoff und Acetylen.",
+    "challenges": [
+      {
+        "title": "Explosionsfähige Gasatmosphären",
+        "description": "Raffinerien und Petrochemieanlagen sind als Zone 1 oder Zone 2 eingestuft, in denen brennbare Gas-Luft-Gemische auftreten können. Herkömmliche Kameragehäuse stellen eine unmittelbare Zündquelle dar.",
+        "ourSolution": "Druckfest gekapselte EXPTZ-Gehäuse (Ex d IIC T6) halten interne Explosionen stand und kühlen austretende Gase über präzisionsbearbeitete Zünddurchschlagsspalte unter die Zündtemperatur ab. T6 begrenzt die Oberfläche auf ≤85 °C."
+      },
+      {
+        "title": "Korrosion durch H₂S und SO₂",
+        "description": "Bei der Sauergasverarbeitung greifen Schwefelwasserstoff (H₂S) und Schwefeldioxid (SO₂) herkömmliche Metalle und unzureichend passivierten Edelstahl binnen weniger Monate an.",
+        "ourSolution": "Feingusskörper aus 316L mit Lösungsglühen und Elektropolitur entfernen Eisenverunreinigungen und erzeugen eine dichte Chromoxid-Passivschicht gegen Loch- und interkristalline Korrosion."
+      },
+      {
+        "title": "Fernüberwachung & Nachtbetrieb",
+        "description": "Weitläufige Pipeline-Korridore und Fackelanlagen erfordern Wärmebildsensorik zur Leckage- und Flammenerkennung bei Dunkelheit.",
+        "ourSolution": "Unsere Dual-Sensor-Gehäuse kombinieren Germanium- und Borosilikatfenster sowie optionale faseroptische Drehdurchführungen (FORJ) für endlose 360°-Schwenkbewegungen."
+      }
+    ],
+    "whiteLabelMessage": "Vollständige White-Label-Ausführung ohne Fremdkennzeichnung für EPC- und NDAA-konforme Sicherheitsprojekte inklusive Werkstoff-, Druck- und Maßprüfberichten."
+  },
+  {
+    "id": "marine-offshore",
+    "name": "Marine- & Offshore-Plattformen",
+    "headline": "Salznebelbeständige Gehäuse für über 25 Jahre Einsatz auf See",
+    "subheadline": "Nach Korrosionsklasse C5-M ausgelegte Gehäuse für Orkan-Windlasten bis 240 km/h, Spritzwasser und über 5.000 Stunden Salzsprühnebel-Beständigkeit.",
+    "challenges": [
+      {
+        "title": "Chloridinduzierte Spannungsrisskorrosion",
+        "description": "Hohe Chloridablagerungen (>500 mg/m²/Tag), warme Meeresluft und hohe Luftfeuchte führen bei Standard-Edelstahl innerhalb von 18–24 Monaten zu Spannungsrisskorrosion.",
+        "ourSolution": "MarinePro SS304 nutzt kohlenstoffarmen 304 mit Nano-Keramik-Schutzschicht; für dauerhafte Spritzwasserzonen bietet MarineCorr Ti Grade 2 vollständige Immunität gegen Chloridkorrosion."
+      },
+      {
+        "title": "Taifun- und Orkan-Windlasten",
+        "description": "Auf Bohrplattformen und Hafenkränen überschreiten Böen 240 km/h. Unterdimensionierte Gehäuse verformen sich oder reißen ab.",
+        "ourSolution": "Alle Marine-Gehäuse sind für 240 km/h Dauerwind und 300 km/h Spitzenböen ausgelegt — mit FEA-optimierten 8-Punkt-Halterungen und 316L-Verbindungselementen."
+      },
+      {
+        "title": "Kostenintensive Offshore-Wartung",
+        "description": "Jeder Helikopter- oder Crewboat-Einsatz verursacht hohe Stillstands- und Logistikkosten. Häufige Fensterreinigungen sind unwirtschaftlich.",
+        "ourSolution": "Schnellwechsel-Wischerblätter lassen sich in unter 90 Sekunden ohne Öffnen der Dichtung tauschen; hydrophobe Beschichtungen reduzieren Salzablagerungen deutlich."
+      }
+    ],
+    "whiteLabelMessage": "Vollständige OEM-Integration für Offshore-Systemintegratoren mit Werkstoffrückverfolgbarkeit und Werksabnahmedokumentation (FAT)."
+  },
+  {
+    "id": "border-security",
+    "name": "Grenzschutz & Kritische Infrastruktur",
+    "headline": "NDAA-konforme Überwachungsgehäuse für kritische Sicherheitsanlagen",
+    "subheadline": "Neutrale Edelstahlgehäuse ohne verbotene Telekommunikationselektronik gemäß US NDAA Section 889 — mit vollständiger Herkunfts- und Werkstoffrückverfolgung.",
+    "challenges": [
+      {
+        "title": "NDAA Section 889 Konformität",
+        "description": "Öffentliche Auftraggeber verlangen den Nachweis, dass keine Komponenten von gelisteten Telekommunikationsherstellern verbaut sind.",
+        "ourSolution": "Als reiner Gehäusehersteller liefern wir rein mechanische 316L-/304-Edelstahlgehäuse ohne Telekommunikationselektronik samt unterschriebener NDAA-Konformitätserklärung."
+      },
+      {
+        "title": "Wüsten- und Arktis-Temperaturextreme",
+        "description": "Grenz- und Kraftwerksanlagen arbeiten zwischen -50 °C Frost und +55 °C Wüstenhitze mit Sandabrasion.",
+        "ourSolution": "Selbstregelnde PTC-Heizmodule ohne verschleißanfälligen Bimetallthermostat und doppelwandige Kamin-Sonnenschutzdächer senken die Innentemperatur bei Sonneneinstrahlung um bis zu 15 °C."
+      },
+      {
+        "title": "Mechanischer Schutz & Vandalismusresistenz",
+        "description": "Exponierte Kamerastandorte benötigen hohen Schlagschutz gegen äußere Einwirkungen und unbefugtes Öffnen.",
+        "ourSolution": "12 mm Borosilikatglas (optional 14 mm Saphirglas bei MarineCorr Ti), massive 316L-Wandstärken ab 8 mm und manipulationssichere Spezialschrauben bieten IK10+-Schutz."
+      }
+    ],
+    "whiteLabelMessage": "Lieferung ohne Fremdlogo mit NDAA-Bestätigung, Schmelzzeugnissen und Maßberichten; gegenseitige NDA vor Angebotsabgabe möglich."
+  },
+  {
+    "id": "chemical",
+    "name": "Chemische Verfahrenstechnik",
+    "headline": "Chemikalienbeständige Gehäuse für aggressive Prozessatmosphären",
+    "subheadline": "Beständig gegen Salzsäure-, Natronlauge-, Chlor- und Lösungsmitteldämpfe mit IP69K-Schutz für tägliche CIP-/SIP-Hochdruckreinigung.",
+    "challenges": [
+      {
+        "title": "Angriff durch aggressive Prozessdämpfe",
+        "description": "HCl-, NaOH-, Cl₂- und Lösungsmitteldämpfe lassen Standard-Elastomerdichtungen binnen Wochen verhärten oder quellen.",
+        "ourSolution": "Optionale FFKM-Perfluorelastomer-O-Ringe bieten nahezu PTFE-gleiche Chemikalienbeständigkeit bei dauerhafter IP68-Dichtwirkung für alle EXPTZ-, EXH2- und MarineCorr-Gehäuse."
+      },
+      {
+        "title": "CIP-/SIP-Hochdruckreinigung",
+        "description": "Chemie- und Pharmaanlagen reinigen mit 80–85 °C heißer Lauge und Hochdruckstrahlen, die IP66-Gehäuse zerstören.",
+        "ourSolution": "IP69K hält 80 °C Wasser bei 80–100 bar aus vier Winkeln stand; glatte, elektropolierte Oberflächen minimieren Ablagerungen."
+      }
+    ],
+    "whiteLabelMessage": "Dokumentierte Werkstoff- und Elastomer-Beständigkeitsdaten für Chemie-, Pharma- und Prozessanlagen auf Projektanfrage."
+  }
+]

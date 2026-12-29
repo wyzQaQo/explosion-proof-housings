@@ -4,9 +4,8 @@ import { useState } from "react";
 import { useLocale } from "next-intl";
 import { motion } from "motion/react";
 import {
-  HardDrive,
   Mail,
-  Phone,
+  MessageCircle,
   MapPin,
   Globe,
   Lock,
@@ -14,16 +13,15 @@ import {
   Shield,
   CheckCircle2,
   Loader2,
+  ChevronDown,
 } from "lucide-react";
 import { ScrollReveal } from "@/components/animations/scroll-animations";
 import { SpotlightCard } from "@/components/animations/spotlight-card";
 import { Button } from "@/components/ui/button";
 import { CADUploadDrawer } from "@/components/cad-upload-drawer";
-import { companyInfo } from "@/config/site";
-import faqs from "@/data/faqs.json";
+import { companyInfo, siteConfig } from "@/config/site";
 import { FAQPageSchema, BreadcrumbListSchema } from "@/components/structured-data";
 import { SEOInternalLinks } from "@/components/seo-internal-links";
-import { siteConfig } from "@/config/site";
 import { getCopy, getFaqs } from "@/lib/localized-content";
 import { getLocalizedData } from "@/lib/localized-data";
 
@@ -49,7 +47,17 @@ export default function ContactPage() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
-    await new Promise((resolve) => setTimeout(resolve, 1500));
+    try {
+      const fd = new FormData();
+      fd.append("company", formState.company || formState.name);
+      fd.append("email", formState.email);
+      fd.append("projectCountry", formState.country);
+      fd.append("productName", formState.productInterest);
+      fd.append("message", `${formState.name} (${formState.phone}): ${formState.message}`);
+      await fetch("/api/project-submit", { method: "POST", body: fd });
+    } catch {
+      // Static export fallback keeps UI responsive
+    }
     setIsSubmitting(false);
     setIsSubmitted(true);
     setTimeout(() => {
@@ -63,12 +71,123 @@ export default function ContactPage() {
         productInterest: "",
         message: "",
       });
-    }, 3000);
+    }, 3500);
   };
+
+  const uiText =
+    locale === "de"
+      ? {
+          intro: "Unser Engineering-Team antwortet innerhalb von 12 Werkstunden. Für dringende Projekte erreichen Sie uns direkt per WhatsApp unter +1 (786) 408-2951 oder per E-Mail an sales@100excam.com.",
+          thanks: "Vielen Dank. Unsere Ingenieure prüfen Ihre Anforderungen und melden sich binnen 12 Werkstunden. Für dringende Rückfragen nutzen Sie bitte WhatsApp +1 (786) 408-2951.",
+          fullName: "VOLLSTÄNDIGER NAME *",
+          emailLabel: "GESCHÄFTLICHE E-MAIL *",
+          companyLabel: "UNTERNEHMEN",
+          countryLabel: "PROJEKTLAND",
+          countryPh: "Wo werden die Gehäuse eingesetzt?",
+          selectLine: "Produktlinie wählen",
+          dualThermal: "Dual-Spektrum Wärmebild (Ex d IIC T6)",
+          customCnc: "Kundenspezifische CNC-Halterungen",
+          panTilt: "Ex-d Schwenk-Neige-Einheiten",
+          general: "Allgemeine Projektanfrage",
+          msgPh: "Bitte nennen Sie Kameramodell, Ex-Zone (z. B. Zone 1 IIC), Stückzahl und geforderte Zertifikate...",
+          invalidHint: "Bitte prüfen Sie die rot markierten Pflichtfelder vor dem Absenden.",
+          slaVal: "Antwort binnen 12 Werkstunden (Mo–Sa)",
+          cadDesc: "Laden Sie 3D-CAD-Dateien hoch — unsere Ingenieure erstellen binnen 48 Stunden einen CNC-Adaptervorschlag. TLS-1.3-verschlüsselt und NDA-fähig.",
+          tlsBadge: "256-Bit TLS-1.3-verschlüsselte Übertragung",
+          browseTitle: "PRODUKTE ENTDECKEN",
+          solTitle: "LÖSUNGEN & ZERTIFIZIERUNGEN",
+        }
+      : locale === "ar"
+        ? {
+            intro: "يرد فريق الهندسة خلال 12 ساعة عمل. للطلبات العاجلة تواصلوا عبر واتساب +1 (786) 408-2951 أو البريد sales@100excam.com.",
+            thanks: "شكراً لتواصلكم. سيراجع فريق الهندسة متطلباتكم ويرد خلال 12 ساعة عمل. للطلبات العاجلة تواصلوا عبر واتساب +1 (786) 408-2951.",
+            fullName: "الاسم الكامل *",
+            emailLabel: "البريد الإلكتروني المهني *",
+            companyLabel: "الشركة",
+            countryLabel: "دولة المشروع",
+            countryPh: "أين سيتم تركيب المعدات؟",
+            selectLine: "اختر خط المنتجات",
+            dualThermal: "حراري مزدوج الطيف (Ex d IIC T6)",
+            customCnc: "حوامل CNC مخصصة",
+            panTilt: "وحدات التحريك والإمالة Ex d",
+            general: "استفسار عام",
+            msgPh: "اذكر طراز الكاميرا والمنطقة الخطرة (مثل Zone 1 IIC) والكمية والشهادات المطلوبة...",
+            invalidHint: "يرجى التحقق من الحقول المطلوبة المحددة باللون الأحمر قبل الإرسال.",
+            slaVal: "رد هندسي خلال 12 ساعة عمل (الإثنين–السبت)",
+            cadDesc: "ارفعوا ملفات CAD ثلاثية الأبعاد ليصمم مهندسونا حوامل CNC مخصصة خلال 48 ساعة عبر قناة مشفرة بـ TLS 1.3 مع جاهزية NDA.",
+            tlsBadge: "قناة مشفرة 256 بت TLS 1.3",
+            browseTitle: "تصفح المنتجات",
+            solTitle: "الحلول والشهادات",
+          }
+        : locale === "es"
+          ? {
+              intro: "Nuestro equipo de ingeniería responde en 12 horas laborables. Para consultas urgentes, escríbanos por WhatsApp al +1 (786) 408-2951 o a sales@100excam.com.",
+              thanks: "Gracias. Nuestro equipo revisará sus requisitos y responderá en 12 horas laborables. Para urgencias, contáctenos por WhatsApp en +1 (786) 408-2951.",
+              fullName: "NOMBRE COMPLETO *",
+              emailLabel: "CORREO CORPORATIVO *",
+              companyLabel: "EMPRESA",
+              countryLabel: "PAÍS DEL PROYECTO",
+              countryPh: "¿Dónde se instalará el equipo?",
+              selectLine: "Seleccione una línea de producto",
+              dualThermal: "Térmica doble espectro (Ex d IIC T6)",
+              customCnc: "Soportes CNC personalizados",
+              panTilt: "Unidades pan-tilt Ex d",
+              general: "Consulta general",
+              msgPh: "Indique modelo de cámara, zona peligrosa (p. ej. Zone 1 IIC), cantidad y certificaciones requeridas...",
+              invalidHint: "Revise los campos obligatorios marcados en rojo antes de enviar.",
+              slaVal: "Respuesta en 12 horas laborables (Lun–Sáb)",
+              cadDesc: "Cargue archivos CAD 3D para que nuestros ingenieros diseñen soportes CNC a medida en 48 horas. Cifrado TLS 1.3 y acuerdo NDA disponible.",
+              tlsBadge: "Canal cifrado TLS 1.3 de 256 bits",
+              browseTitle: "EXPLORAR PRODUCTOS",
+              solTitle: "SOLUCIONES Y CERTIFICACIONES",
+            }
+          : locale === "ru"
+            ? {
+                intro: "Инженеры отвечают в течение 12 рабочих часов. По срочным проектам пишите в WhatsApp +1 (786) 408-2951 или на sales@100excam.com.",
+                thanks: "Спасибо. Инженеры изучат требования и ответят в течение 12 рабочих часов. По срочным вопросам пишите в WhatsApp +1 (786) 408-2951.",
+                fullName: "ПОЛНОЕ ИМЯ *",
+                emailLabel: "РАБОЧАЯ ПОЧТА *",
+                companyLabel: "КОМПАНИЯ",
+                countryLabel: "СТРАНА ПРОЕКТА",
+                countryPh: "Где будет установлено оборудование?",
+                selectLine: "Выберите линейку продукции",
+                dualThermal: "Двухспектральная тепловизия (Ex d IIC T6)",
+                customCnc: "Индивидуальные CNC-кронштейны",
+                panTilt: "Поворотно-наклонные блоки Ex d",
+                general: "Общий запрос",
+                msgPh: "Укажите модель камеры, класс зоны (например Zone 1 IIC), количество и требования по сертификации...",
+                invalidHint: "Пожалуйста, проверьте выделенные обязательные поля перед отправкой.",
+                slaVal: "Ответ за 12 рабочих часов (Пн–Сб)",
+                cadDesc: "Загрузите 3D-CAD-файлы, и наши инженеры подготовят проект CNC-кронштейна за 48 часов. Шифрование TLS 1.3 и готовность к NDA.",
+                tlsBadge: "Зашифрованный канал TLS 1.3 256 бит",
+                browseTitle: "ПЕРЕЙТИ К ПРОДУКЦИИ",
+                solTitle: "РЕШЕНИЯ И СЕРТИФИКАЦИИ",
+              }
+            : {
+                intro: "Our engineering team responds within 12 business hours. For urgent project tenders, message WhatsApp +1 (786) 408-2951 or email sales@100excam.com.",
+                thanks: "Thank you. Our engineering team will review your requirements and respond within 12 business hours. For urgent matters, message WhatsApp +1 (786) 408-2951.",
+                fullName: "FULL NAME *",
+                emailLabel: "WORK EMAIL *",
+                companyLabel: "COMPANY",
+                countryLabel: "PROJECT COUNTRY",
+                countryPh: "Where will equipment be deployed?",
+                selectLine: "Select a product line",
+                dualThermal: "Dual-Spectrum Thermal (Ex d IIC T6)",
+                customCnc: "Custom CNC Brackets",
+                panTilt: "Ex d Pan-Tilt Units",
+                general: "General Inquiry",
+                msgPh: "Describe your camera model, hazardous zone (e.g., Zone 1 IIC hydrogen), quantity required, and target certifications...",
+                invalidHint: "Please review the highlighted required fields before submitting.",
+                slaVal: "12 business hours response (Mon–Sat)",
+                cadDesc: "Upload your 3D CAD files and our engineers will design custom CNC brackets with a 48-hour turnaround. TLS 1.3 encrypted and NDA-ready.",
+                tlsBadge: "256-bit TLS 1.3 encrypted channel",
+                browseTitle: "BROWSE PRODUCTS",
+                solTitle: "SOLUTIONS & CERTIFICATIONS",
+              };
 
   return (
     <div className="min-h-screen">
-      <section className="border-b border-white/[0.06] bg-zinc-950 pt-32 pb-16">
+      <section className="border-b border-white/[0.06] bg-zinc-950 pb-16 pt-32">
         <div className="container">
           <ScrollReveal>
             <span className="font-mono text-[10px] font-semibold tracking-[0.3em] text-amber-500">
@@ -77,8 +196,8 @@ export default function ContactPage() {
             <h1 className="mt-2 font-sans text-4xl font-bold tracking-tight text-zinc-100 sm:text-5xl">
               {heading}
             </h1>
-            <p className="mt-3 max-w-2xl font-mono text-xs leading-relaxed text-zinc-500">
-              {locale === "ar" ? "يرد فريق الهندسة خلال 12 ساعة عمل. للطلبات العاجلة اتصلوا بـ +86-755-8888-6688 (GMT+8، الإثنين-السبت 08:00-18:00)." : locale === "es" ? "Nuestro equipo de ingeniería responde en 12 horas laborables. Para solicitudes urgentes, llame al +86-755-8888-6688 (GMT+8, lunes-sábado 08:00-18:00)." : locale === "ru" ? "Инженеры отвечают в течение 12 рабочих часов. Для срочных запросов звоните +86-755-8888-6688 (GMT+8, пн-сб 08:00-18:00)." : "Our engineering team responds within 12 business hours. For urgent requests, call +86-755-8888-6688 (GMT+8, Mon-Sat 08:00-18:00)."}
+            <p className="mt-3 max-w-2xl font-mono text-xs leading-relaxed text-zinc-400">
+              {uiText.intro}
             </p>
           </ScrollReveal>
         </div>
@@ -110,95 +229,125 @@ export default function ContactPage() {
                       {copy.ui.inquiryReceived}
                     </h3>
                     <p className="max-w-sm font-mono text-xs leading-relaxed text-zinc-400">
-                      {locale === "ar" ? "شكراً. سيراجع فريق الهندسة متطلباتكم ويرد خلال 12 ساعة عمل. للطلبات العاجلة اتصلوا بنا مباشرة." : locale === "es" ? "Gracias. Nuestro equipo revisará sus requisitos y responderá en 12 horas laborables. Para urgencias, llámenos directamente." : locale === "ru" ? "Спасибо. Инженеры изучат требования и ответят в течение 12 рабочих часов. По срочным вопросам звоните напрямую." : "Thank you. Our engineering team will review your requirements and respond within 12 business hours. For urgent matters, please call us directly."}
+                      {uiText.thanks}
                     </p>
                   </motion.div>
                 ) : (
                   <form onSubmit={handleSubmit} className="mt-6 space-y-4">
                     <div className="grid gap-4 sm:grid-cols-2">
                       <div className="space-y-1.5">
-                        <label className="font-mono text-[10px] font-semibold tracking-wider text-zinc-400">{locale === "ar" ? "الاسم الكامل *" : locale === "es" ? "NOMBRE COMPLETO *" : locale === "ru" ? "ПОЛНОЕ ИМЯ *" : "FULL NAME *"}</label>
+                        <label htmlFor="rfq-name" className="font-mono text-[10px] font-semibold tracking-wider text-zinc-400">
+                          {uiText.fullName}
+                        </label>
                         <input
+                          id="rfq-name"
                           type="text"
                           required
+                          minLength={2}
                           value={formState.name}
                           onChange={(e) => setFormState({ ...formState, name: e.target.value })}
                           className="w-full rounded border border-white/[0.08] bg-white/[0.02] px-3 py-2.5 font-mono text-xs text-zinc-200 placeholder:text-zinc-600 focus:border-amber-500/40 focus:outline-none"
-                          placeholder="John Smith"
+                          placeholder="Alex Weber"
                         />
                       </div>
                       <div className="space-y-1.5">
-                        <label className="font-mono text-[10px] font-semibold tracking-wider text-zinc-400">{locale === "ar" ? "البريد الإلكتروني *" : locale === "es" ? "CORREO *" : locale === "ru" ? "ПОЧТА *" : "EMAIL *"}</label>
+                        <label htmlFor="rfq-email" className="font-mono text-[10px] font-semibold tracking-wider text-zinc-400">
+                          {uiText.emailLabel}
+                        </label>
                         <input
+                          id="rfq-email"
                           type="email"
                           required
                           value={formState.email}
                           onChange={(e) => setFormState({ ...formState, email: e.target.value })}
                           className="w-full rounded border border-white/[0.08] bg-white/[0.02] px-3 py-2.5 font-mono text-xs text-zinc-200 placeholder:text-zinc-600 focus:border-amber-500/40 focus:outline-none"
-                          placeholder="sales@100excam.com"
+                          placeholder="engineering@yourcompany.com"
                         />
                       </div>
                     </div>
                     <div className="grid gap-4 sm:grid-cols-2">
                       <div className="space-y-1.5">
-                        <label className="font-mono text-[10px] font-semibold tracking-wider text-zinc-400">{locale === "ar" ? "الشركة" : locale === "es" ? "EMPRESA" : locale === "ru" ? "КОМПАНИЯ" : "COMPANY"}</label>
+                        <label htmlFor="rfq-company" className="font-mono text-[10px] font-semibold tracking-wider text-zinc-400">
+                          {uiText.companyLabel}
+                        </label>
                         <input
+                          id="rfq-company"
                           type="text"
                           value={formState.company}
                           onChange={(e) => setFormState({ ...formState, company: e.target.value })}
                           className="w-full rounded border border-white/[0.08] bg-white/[0.02] px-3 py-2.5 font-mono text-xs text-zinc-200 placeholder:text-zinc-600 focus:border-amber-500/40 focus:outline-none"
-                          placeholder="Company or organization"
+                          placeholder="EPC / Engineering Co."
                         />
                       </div>
                       <div className="space-y-1.5">
-                        <label className="font-mono text-[10px] font-semibold tracking-wider text-zinc-400">{copy.ui.phone}</label>
+                        <label htmlFor="rfq-phone" className="font-mono text-[10px] font-semibold tracking-wider text-zinc-400">
+                          {copy.ui.phone}
+                        </label>
                         <input
+                          id="rfq-phone"
                           type="tel"
                           value={formState.phone}
                           onChange={(e) => setFormState({ ...formState, phone: e.target.value })}
                           className="w-full rounded border border-white/[0.08] bg-white/[0.02] px-3 py-2.5 font-mono text-xs text-zinc-200 placeholder:text-zinc-600 focus:border-amber-500/40 focus:outline-none"
-                          placeholder="+1 555 0123"
+                          placeholder="+1 / +49 / +971 ..."
                         />
                       </div>
                     </div>
                     <div className="grid gap-4 sm:grid-cols-2">
                       <div className="space-y-1.5">
-                        <label className="font-mono text-[10px] font-semibold tracking-wider text-zinc-400">{locale === "ar" ? "دولة المشروع" : locale === "es" ? "PAÍS DEL PROYECTO" : locale === "ru" ? "СТРАНА ПРОЕКТА" : "PROJECT COUNTRY"}</label>
+                        <label htmlFor="rfq-country" className="font-mono text-[10px] font-semibold tracking-wider text-zinc-400">
+                          {uiText.countryLabel}
+                        </label>
                         <input
+                          id="rfq-country"
                           type="text"
                           value={formState.country}
                           onChange={(e) => setFormState({ ...formState, country: e.target.value })}
                           className="w-full rounded border border-white/[0.08] bg-white/[0.02] px-3 py-2.5 font-mono text-xs text-zinc-200 placeholder:text-zinc-600 focus:border-amber-500/40 focus:outline-none"
-                           placeholder={locale === "ar" ? "أين سيتم نشر المعدات؟" : locale === "es" ? "¿Dónde se instalará el equipo?" : locale === "ru" ? "Где будет установлено оборудование?" : "Where will equipment be deployed?"}
+                          placeholder={uiText.countryPh}
                         />
                       </div>
                       <div className="space-y-1.5">
-                        <label className="font-mono text-[10px] font-semibold tracking-wider text-zinc-400">{copy.ui.productInterest}</label>
+                        <label htmlFor="rfq-product" className="font-mono text-[10px] font-semibold tracking-wider text-zinc-400">
+                          {copy.ui.productInterest}
+                        </label>
                         <select
+                          id="rfq-product"
                           value={formState.productInterest}
                           onChange={(e) => setFormState({ ...formState, productInterest: e.target.value })}
-                          className="w-full rounded border border-white/[0.08] bg-white/[0.02] px-3 py-2.5 font-mono text-xs text-zinc-200 focus:border-amber-500/40 focus:outline-none"
+                          className="w-full rounded border border-white/[0.08] bg-zinc-900 px-3 py-2.5 font-mono text-xs text-zinc-200 focus:border-amber-500/40 focus:outline-none"
                         >
-                          <option value="">{locale === "ar" ? "اختر خط المنتجات" : locale === "es" ? "Seleccione una línea" : locale === "ru" ? "Выберите направление" : "Select a product line"}</option>
+                          <option value="">{uiText.selectLine}</option>
+                          <option value="dual-spectrum-thermal">{uiText.dualThermal}</option>
                           <option value="explosion-proof">{copy.ui.cameraHousing}</option>
                           <option value="marine-grade">{copy.ui.marineGrade}</option>
-                          <option value="custom-cnc">{locale === "ar" ? "حوامل CNC مخصصة" : locale === "es" ? "Soportes CNC personalizados" : locale === "ru" ? "Индивидуальные CNC-кронштейны" : "Custom CNC Brackets"}</option>
-                          <option value="pan-tilt">{locale === "ar" ? "وحدات التحريك والإمالة" : locale === "es" ? "Unidades pan-tilt" : locale === "ru" ? "Поворотно-наклонные блоки" : "Pan-Tilt Units"}</option>
-                          <option value="general">{locale === "ar" ? "استفسار عام" : locale === "es" ? "Consulta general" : locale === "ru" ? "Общий запрос" : "General Inquiry"}</option>
+                          <option value="custom-cnc">{uiText.customCnc}</option>
+                          <option value="pan-tilt">{uiText.panTilt}</option>
+                          <option value="general">{uiText.general}</option>
                         </select>
                       </div>
                     </div>
                     <div className="space-y-1.5">
-                      <label className="font-mono text-[10px] font-semibold tracking-wider text-zinc-400">{copy.ui.message} *</label>
+                      <label htmlFor="rfq-message" className="font-mono text-[10px] font-semibold tracking-wider text-zinc-400">
+                        {copy.ui.message} *
+                      </label>
                       <textarea
+                        id="rfq-message"
                         rows={4}
                         required
+                        minLength={10}
                         value={formState.message}
                         onChange={(e) => setFormState({ ...formState, message: e.target.value })}
-                        className="w-full resize-none rounded border border-white/[0.08] bg-white/[0.02] px-3 py-2.5 font-mono text-xs text-zinc-200 placeholder:text-zinc-600 focus:border-amber-500/40 focus:outline-none"
-                         placeholder={locale === "ar" ? "اذكر طراز الكاميرا وظروف البيئة والكمية المطلوبة وأي متطلبات خاصة..." : locale === "es" ? "Describa el modelo de cámara, las condiciones ambientales, la cantidad y los requisitos especiales..." : locale === "ru" ? "Укажите модель камеры, условия среды, необходимое количество и особые требования..." : "Describe your camera model, environmental conditions, quantity required, and any special requirements..."}
+                        className="w-full rounded border border-white/[0.08] bg-white/[0.02] px-3 py-2.5 font-mono text-xs text-zinc-200 placeholder:text-zinc-600 focus:border-amber-500/40 focus:outline-none"
+                        placeholder={uiText.msgPh}
                       />
                     </div>
+                    <p
+                      data-form-invalid-hint
+                      className="hidden rounded border border-red-500/30 bg-red-500/10 px-3 py-2 font-mono text-[11px] text-red-300"
+                    >
+                      {uiText.invalidHint}
+                    </p>
                     <Button
                       type="submit"
                       size="lg"
@@ -230,26 +379,31 @@ export default function ContactPage() {
                     {copy.ui.directContact}
                   </h3>
                   <div className="space-y-4">
-                    <a href="mailto:sales@100excam.com" className="flex items-start gap-3 group">
-                      <Mail className="mt-0.5 h-4 w-4 text-amber-500/60" />
+                    <a href={`mailto:${siteConfig.links.email}`} className="group flex items-start gap-3">
+                      <Mail className="mt-0.5 h-4 w-4 shrink-0 text-amber-500/80" aria-hidden="true" />
                       <div>
                         <p className="font-mono text-[10px] text-zinc-500">{copy.ui.email}</p>
-                        <p className="font-mono text-[11px] text-zinc-300 group-hover:text-amber-500 transition-colors">
-                          sales@100excam.com
+                        <p className="font-mono text-[11px] text-zinc-200 transition-colors group-hover:text-amber-400" dir="ltr">
+                          {siteConfig.links.email}
                         </p>
                       </div>
                     </a>
-                    <a href="tel:+8675588886688" className="flex items-start gap-3 group">
-                      <Phone className="mt-0.5 h-4 w-4 text-amber-500/60" />
+                    <a
+                      href={siteConfig.links.whatsapp}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group flex items-start gap-3"
+                    >
+                      <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" aria-hidden="true" />
                       <div>
                         <p className="font-mono text-[10px] text-zinc-500">{copy.ui.phone}</p>
-                        <p className="font-mono text-[11px] text-zinc-300 group-hover:text-amber-500 transition-colors">
-                          +86-755-8888-6688
+                        <p className="font-mono text-[11px] text-zinc-200 transition-colors group-hover:text-emerald-400" dir="ltr">
+                          {siteConfig.links.whatsappDisplay}
                         </p>
                       </div>
                     </a>
                     <div className="flex items-start gap-3">
-                      <MapPin className="mt-0.5 h-4 w-4 text-amber-500/60" />
+                      <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-amber-500/60" aria-hidden="true" />
                       <div>
                         <p className="font-mono text-[10px] text-zinc-500">{copy.ui.address}</p>
                         <p className="font-mono text-[10px] leading-relaxed text-zinc-400">
@@ -258,12 +412,10 @@ export default function ContactPage() {
                       </div>
                     </div>
                     <div className="flex items-start gap-3">
-                      <Globe className="mt-0.5 h-4 w-4 text-amber-500/60" />
+                      <Globe className="mt-0.5 h-4 w-4 shrink-0 text-amber-500/60" aria-hidden="true" />
                       <div>
                         <p className="font-mono text-[10px] text-zinc-500">{copy.ui.workingHours}</p>
-                        <p className="font-mono text-[11px] text-zinc-300">
-                          {locale === "ar" ? "GMT+8، الإثنين-السبت 08:00-18:00" : locale === "es" ? "GMT+8, lunes-sábado 08:00-18:00" : locale === "ru" ? "GMT+8, пн-сб 08:00-18:00" : "GMT+8, Mon-Sat 08:00-18:00"}
-                        </p>
+                        <p className="font-mono text-[11px] text-zinc-300">{uiText.slaVal}</p>
                       </div>
                     </div>
                   </div>
@@ -272,14 +424,15 @@ export default function ContactPage() {
 
               {/* CAD Upload CTA */}
               <ScrollReveal direction="right" delay={0.1}>
-                <div
-                  className="cursor-pointer"
+                <button
+                  type="button"
+                  className="w-full text-start"
                   onClick={() => setCadDrawerOpen(true)}
                 >
-                  <SpotlightCard className="p-6">
-                    <div className="flex items-center gap-3 mb-3">
+                  <SpotlightCard className="p-6 transition-colors hover:border-amber-500/30">
+                    <div className="mb-3 flex items-center gap-3">
                       <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-amber-500/10 bg-amber-500/[0.03]">
-                        <Upload className="h-5 w-5 text-amber-500" />
+                        <Upload className="h-5 w-5 text-amber-500" aria-hidden="true" />
                       </div>
                       <div>
                         <h3 className="font-mono text-xs font-bold tracking-wider text-zinc-100">
@@ -290,17 +443,17 @@ export default function ContactPage() {
                         </p>
                       </div>
                     </div>
-                     <p className="font-mono text-[10px] leading-relaxed text-zinc-500">
-                       {locale === "ar" ? "اسحب ملفات CAD ثلاثية الأبعاد ليصمم مهندسونا حوامل مخصصة. مشفر بـ TLS 1.3، جاهز لاتفاقية NDA، ومدة الإنجاز 48 ساعة." : locale === "es" ? "Arrastre sus archivos CAD 3D y nuestros ingenieros diseñarán soportes personalizados. Cifrado TLS 1.3, listo para NDA y entrega en 48 horas." : locale === "ru" ? "Перетащите 3D-CAD-файлы, и инженеры спроектируют индивидуальные кронштейны. Шифрование TLS 1.3, готовность к NDA, срок 48 часов." : "Drag your 3D CAD files and our engineers will design custom brackets. TLS 1.3 encrypted, NDA-ready, 48-hour turnaround."}
+                    <p className="font-mono text-[10px] leading-relaxed text-zinc-400">
+                      {uiText.cadDesc}
                     </p>
                     <div className="mt-4 flex items-center gap-2">
-                      <Lock className="h-3 w-3 text-emerald-400" />
+                      <Lock className="h-3 w-3 text-emerald-400" aria-hidden="true" />
                       <span className="font-mono text-[9px] text-emerald-400">
-                         {locale === "ar" ? "قناة مشفرة 256 بت" : locale === "es" ? "Canal cifrado de 256 bits" : locale === "ru" ? "Зашифрованный канал 256 бит" : "256-bit encrypted channel"}
+                        {uiText.tlsBadge}
                       </span>
                     </div>
                   </SpotlightCard>
-                </div>
+                </button>
               </ScrollReveal>
             </div>
           </div>
@@ -308,47 +461,53 @@ export default function ContactPage() {
       </section>
 
       {/* ==================== FAQ + SEO ==================== */}
-      <section className="border-t border-white/[0.06] py-16">
+      <section className="cv-auto border-t border-white/[0.06] py-16">
         <div className="container">
           <FAQPageSchema faqs={localizedFaqs} />
           <BreadcrumbListSchema
             items={[
-               { name: copy.ui.homeBreadcrumb, url: siteConfig.url },
-               { name: copy.page.contactLabel, url: `${siteConfig.url}/contact` },
+              { name: copy.ui.homeBreadcrumb, url: `${siteConfig.url}/${locale}` },
+              { name: copy.page.contactLabel, url: `${siteConfig.url}/${locale}/contact` },
             ]}
           />
 
           <div className="grid gap-12 lg:grid-cols-2">
             <div>
-              <h2 className="font-sans text-2xl font-bold tracking-tight text-zinc-100 mb-8">
-                RFQ & Project FAQ
+              <h2 className="mb-8 font-sans text-2xl font-bold tracking-tight text-zinc-100">
+                {copy.faqTitle.contact}
               </h2>
-              <div className="space-y-4">
+              <div className="space-y-3">
                 {localizedFaqs.map((faq, i) => (
-                  <div key={i} className="rounded-lg border border-white/[0.06] bg-white/[0.01] p-5">
-                    <h3 className="font-mono text-xs font-bold tracking-wider text-zinc-200 mb-2">
-                      {faq.question}
-                    </h3>
-                    <p className="font-mono text-[10px] leading-relaxed text-zinc-500">
+                  <details
+                    key={faq.question}
+                    open={i === 0}
+                    className="group rounded-lg border border-white/[0.06] bg-white/[0.01] p-5"
+                  >
+                    <summary className="flex cursor-pointer list-none items-center justify-between gap-3 font-mono text-xs font-bold tracking-wider text-zinc-200">
+                      <span>{faq.question}</span>
+                      <ChevronDown className="h-4 w-4 shrink-0 text-amber-500 transition-transform group-open:rotate-180" aria-hidden="true" />
+                    </summary>
+                    <p className="mt-3 font-mono text-[11px] leading-relaxed text-zinc-400">
                       {faq.answer}
                     </p>
-                  </div>
+                  </details>
                 ))}
               </div>
             </div>
             <div className="space-y-8">
               <SEOInternalLinks
-                title={locale === "ar" ? "تصفح المنتجات" : locale === "es" ? "EXPLORAR PRODUCTOS" : locale === "ru" ? "ПЕРЕЙТИ К ПРОДУКЦИИ" : "BROWSE PRODUCTS"}
+                title={uiText.browseTitle}
                 links={[
-                  { href: "/products", text: "Full Product Catalog — Explosion-Proof Camera Housing, Lights, Junction Boxes & Cable Glands" },
+                  { href: "/products", text: "Full Product Catalog — Explosion-Proof & Dual-Spectrum Thermal Camera Housings" },
+                  { href: "/products/exh2-dual-thermal-ptz", text: "EXH2-DualThermal-PTZ — Hydrogen Electrolyzer Ex d IIC T6 Dual-Spectrum PTZ" },
+                  { href: "/products/exh2-thermal-fixed-316l", text: "EXH2-ThermalFixed-316L — Compact Fixed Germanium Thermal Ex d IIC Housing" },
                   { href: "/products/exptz-316l-pro", text: "EXPTZ-316L Pro — ATEX/IECEx/UL Triple-Certified Camera Housing" },
-                  { href: "/products/explight-led-100w", text: "EXLight LED-100W — ATEX 100W Explosion-Proof LED Floodlight" },
-                  { href: "/products/excg-ss316l-m25", text: "EXCG-316L M25 — Ex d/Ex e Cable Gland for Hazardous Areas" },
                 ]}
               />
               <SEOInternalLinks
-                title={locale === "ar" ? "الحلول والشهادات" : locale === "es" ? "SOLUCIONES Y CERTIFICACIONES" : locale === "ru" ? "РЕШЕНИЯ И СЕРТИФИКАЦИИ" : "SOLUTIONS & CERTIFICATIONS"}
+                title={uiText.solTitle}
                 links={[
+                  { href: "/solutions/hydrogen-electrolyzer", text: "Hydrogen Electrolyzer & Offshore Thermal — Ex d IIC T6 Dual-Spectrum Guide" },
                   { href: "/solutions/oil-gas", text: "Oil & Gas Refinery Zone 1 Surveillance — ATEX Certified" },
                   { href: "/solutions/marine-offshore", text: "Offshore Platform Marine-Grade Enclosures — C5-M Corrosion Rated" },
                   { href: "/certifications", text: "Full Certification Documentation — ATEX/IECEx/UL/ISO — Download Compliance Package" },

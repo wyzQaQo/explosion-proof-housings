@@ -11,11 +11,13 @@ import { SEOInternalLinks } from "@/components/seo-internal-links";
 import { siteConfig } from "@/config/site";
 import { getCopy, getFaqs } from "@/lib/localized-content";
 import { getLocalizedData } from "@/lib/localized-data";
+import qualityDe from "@/data/locales/de/quality-infrastructure.json";
 import qualityAr from "@/data/locales/ar/quality-infrastructure.json";
 import qualityEs from "@/data/locales/es/quality-infrastructure.json";
 import qualityRu from "@/data/locales/ru/quality-infrastructure.json";
 
 const qualityInfrastructure = {
+  de: qualityDe,
   ar: qualityAr,
   es: qualityEs,
   ru: qualityRu,
@@ -60,7 +62,7 @@ export default function CertificationsPage() {
               {heading}
             </h1>
             <p className="mt-3 max-w-2xl font-mono text-xs leading-relaxed text-zinc-500">
-              {locale === "ar" ? "يأتي كل غلاف مع حزمة اعتماد كاملة. يضمن نظام الجودة التتبع من اختبار PMI للمواد الخام حتى اختبار الضغط والفحص البُعدي النهائي لكل وحدة." : locale === "es" ? "Cada carcasa se entrega con un paquete completo de certificación. Nuestro sistema de calidad garantiza la trazabilidad desde el PMI de la materia prima hasta la prueba de presión y la inspección dimensional final." : locale === "ru" ? "Каждый корпус поставляется с полным пакетом сертификатов. Система качества обеспечивает прослеживаемость от PMI сырья до финальных испытаний давления и размеров." : "Every housing ships with complete certification packages. Our quality system ensures full traceability from raw material PMI testing through final pressure test and dimensional inspection for every unit."}
+              {locale === "de" ? "Jedes Gehäuse wird mit vollständiger Zertifizierungs- und Prüfdokumentation geliefert — von der XRF-PMI-Werkstoffprüfung bis zur hydrostatischen Stückprüfung und Maßkontrolle." : locale === "ar" ? "يأتي كل غلاف مع حزمة اعتماد كاملة. يضمن نظام الجودة التتبع من اختبار PMI للمواد الخام حتى اختبار الضغط والفحص البُعدي النهائي لكل وحدة." : locale === "es" ? "Cada carcasa se entrega con un paquete completo de certificación. Nuestro sistema de calidad garantiza la trazabilidad desde el PMI de la materia prima hasta la prueba de presión y la inspección dimensional final." : locale === "ru" ? "Каждый корпус поставляется с полным пакетом сертификатов. Система качества обеспечивает прослеживаемость от PMI сырья до финальных испытаний давления и размеров." : "Every housing ships with complete certification packages. Our quality system ensures full traceability from raw material PMI testing through final pressure test and dimensional inspection for every unit."}
             </p>
           </ScrollReveal>
         </div>
@@ -174,7 +176,7 @@ export default function CertificationsPage() {
       </section>
 
       {/* Quality Infrastructure */}
-      <section className="border-t border-white/[0.06] py-16">
+      <section className="cv-auto border-t border-white/[0.06] py-16">
         <div className="container">
           <ScrollReveal>
             <h2 className="font-sans text-2xl font-bold tracking-tight text-zinc-100">
@@ -217,7 +219,7 @@ export default function CertificationsPage() {
       </section>
 
       {/* ==================== FAQ + SEO ==================== */}
-      <section className="border-t border-white/[0.06] py-16">
+      <section className="cv-auto border-t border-white/[0.06] py-16">
         <div className="container">
           <FAQPageSchema faqs={localizedFaqs} />
           <BreadcrumbListSchema
@@ -249,10 +251,10 @@ export default function CertificationsPage() {
               <SEOInternalLinks
                  title={copy.ui.certifiedProducts}
                 links={[
+                  { href: "/products/exh2-dual-thermal-ptz", text: "EXH2-DualThermal-PTZ — Hydrogen Electrolyzer Ex d IIC T6 Dual-Spectrum PTZ" },
+                  { href: "/products/exoffshore-dual-thermal-c5m", text: "EXOffshore-DualThermal-C5M — Offshore C5-M & Ex d IIC T6 Dual-Spectrum Pan-Tilt" },
                   { href: "/products/exptz-316l-pro", text: "EXPTZ-316L Pro — ATEX/IECEx/UL Triple-Certified PTZ Camera Housing" },
                   { href: "/products/exptz-pan-tilt-hd", text: "EXPTZ Pan-Tilt HD — SIL 2 Rated Ex d IIC T6 Pan-Tilt Unit" },
-                  { href: "/products/explight-led-100w", text: "EXLight LED-100W — ATEX/IECEx Explosion-Proof LED Floodlight" },
-                  { href: "/products/exjb-316l-6way", text: "EXJB-316L 6-Way — Ex e Certified Junction Box" },
                 ]}
               />
               <SEOInternalLinks

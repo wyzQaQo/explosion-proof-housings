@@ -1,0 +1,77 @@
+[
+  {
+    "id": "atex-2014-34-eu",
+    "description": "Die ATEX-Richtlinie 2014/34/EU ist die verbindliche europäische Vorgabe für Geräte in explosionsgefährdeten Bereichen. Unsere Ex-geschützten Kameragehäuse erfüllen die Anforderungen für Zone 1 und Zone 2 einschließlich Gasgruppe IIC (Wasserstoff und Acetylen). Bitte fordern Sie vor Projektfreigabe das modellspezifische Zertifikatspaket an.",
+    "technicalDetails": {
+      "equipmentGroup": "II — Anwendungen außerhalb des Bergbaus",
+      "category": "2G (Zone 1) / 2D (Zone 21)",
+      "protectionMethod": "Ex d — Druckfeste Kapselung (EN 60079-1:2014)",
+      "gasGroup": "IIC — geeignet für Wasserstoff und Acetylen",
+      "temperatureClass": "T6 — maximale Oberflächentemperatur ≤ 85 °C",
+      "dustProtection": "Ex tb IIIC — Staubexplosionsschutz durch Gehäuse",
+      "ambientTemp": "Ta -40 °C bis +60 °C (Standard), erweiterte Bereiche auf Anfrage",
+      "notifiedBody": "TÜV SÜD / SGS / Baseefa (modellabhängig)"
+    }
+  },
+  {
+    "id": "iecex",
+    "description": "IECEx ist das internationale Zertifizierungssystem der IEC für Ex-Betriebsmittel und wird in über 35 Ländern anerkannt — darunter Australien, Brasilien, Kanada, Singapur, Südkorea und Südafrika. Ein einheitliches CoC reduziert nationale Doppelprüfungen in internationalen EPC-Projekten.",
+    "technicalDetails": {
+      "standard": "IEC 60079-0:2017 (Allgemeine Anforderungen)",
+      "flameproofStandard": "IEC 60079-1:2014 (Druckfeste Kapselung 'd')",
+      "dustStandard": "IEC 60079-31:2013 (Staubexplosionsschutz durch Gehäuse 't')",
+      "certificateType": "IECEx CoC (Konformitätszertifikat)",
+      "qualityAssessment": "IECEx QAR (Qualitätsbewertungsbericht)",
+      "acceptedIn": "Über 35 Teilnehmerstaaten, anerkannt durch UNECE",
+      "testingLab": "IECEx-akkreditiertes Prüflabor (ExTL)"
+    }
+  },
+  {
+    "id": "ul-1203",
+    "description": "UL 1203 regelt explosionsgeschützte Betriebsmittel in Nordamerika nach NEC/CEC für Class I Division 1 & 2 sowie Class I Zone 1. Entsprechende Ausführungen werden mit NEC-/CEC-Kennzeichnung für Anlagen in den USA und Kanada geliefert.",
+    "technicalDetails": {
+      "classIDiv1": "Class I, Division 1, Groups B, C, D — Gase & Dämpfe (NEC 500)",
+      "classIDiv2": "Class I, Division 2, Groups B, C, D — Störungsbedingungen",
+      "classIIDiv1": "Class II, Division 1, Groups E, F, G — Brennbare Stäube",
+      "zoneSystem": "Class I, Zone 1, AEx d IIC T6 Gb (NEC 505 Alternativkennzeichnung)",
+      "temperatureCode": "T6 — maximal 85 °C bei 40 °C Umgebungstemperatur",
+      "standardRef": "UL 1203, 7. Ausgabe (2018) + CSA C22.2 No. 30",
+      "listingBody": "UL LLC / CSA Group"
+    }
+  },
+  {
+    "id": "ip68-ip69k",
+    "description": "IP68 schützt dauerhaft gegen Staub und Untertauchen (2 m Tiefe, 72 Stunden). IP69K ergänzt Beständigkeit gegen Heißwasser-Hochdruckstrahlen (80 °C, 80–100 bar aus vier Winkeln) für CIP-/SIP-Reinigungsprozesse und Offshore-Decks.",
+    "technicalDetails": {
+      "ip68Standard": "IEC 60529 — dauerhaftes Untertauchen über 1 m Tiefe",
+      "ip68Test": "72 Stunden bei 2 m Wassertiefe ohne Wassereintritt geprüft",
+      "ip69kStandard": "ISO 20653 — für industrielle Hochdruckreinigung übernommen",
+      "ip69kTest": "80 °C Wasser, 80–100 bar, 100–150 mm Abstand, 4 Winkel × 30 s",
+      "sealingMethod": "Doppel-Silikon-O-Ring-Dichtungssystem, jede Trennstelle einzeln geprüft",
+      "testingLab": "Eigene Druckprüfkammer + jährliche SGS-Verifizierung"
+    }
+  },
+  {
+    "id": "iso-9001",
+    "description": "Unsere Fertigung arbeitet nach einem ISO-9001:2015-Qualitätsmanagementsystem mit vollständiger Chargenrückverfolgbarkeit von der XRF-PMI-Eingangsprüfung des 316L-Rohmaterials bis zur hydrostatischen Stückprüfung und Maßdokumentation.",
+    "technicalDetails": {
+      "scope": "Entwicklung, Fertigung und Prüfung explosionsgeschützter und marinetauglicher Edelstahl-Kameragehäuse",
+      "materialTraceability": "PMI-Werkstoffprüfung an 100 % des Rohmaterials",
+      "inspectionReport": "Erstmusterprüfbericht (FAIR nach AS9102) auftragsbezogen",
+      "dimensionalReport": "KMG-Prüfung kritischer Spalt- und Bohrungsmaße",
+      "pressureTest": "Hydrostatische Stückprüfung bei 1,5-fachem Auslegungsdruck",
+      "certBody": "SGS / TÜV Rheinland"
+    }
+  },
+  {
+    "id": "iso-14001",
+    "description": "Unser Umweltmanagementsystem nach ISO 14001:2015 umfasst geschlossene Kreisläufe bei der Elektropolitur-Abwasseraufbereitung, vollständiges Edelstahl-Schrottrecycling sowie REACH- und RoHS-3-konforme Oberflächenprozesse.",
+    "technicalDetails": {
+      "scrapRecycling": "100 % Edelstahl-Fertigungsschrott zertifiziert recycelt",
+      "wastewater": "Abwasserfreier Kreislauf bei der Elektropolitur-Aufbereitung",
+      "packaging": "FSC-zertifizierte Verpackung mit 85 % Recyclinganteil",
+      "energy": "40 % des Produktionsstroms aus eigener Photovoltaik-Anlage",
+      "chemicals": "REACH-konforme Passivierung, RoHS-3-konforme Komponenten"
+    }
+  }
+]

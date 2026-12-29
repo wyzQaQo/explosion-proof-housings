@@ -2,15 +2,19 @@ import productsEn from "@/data/products.json";
 import solutionsEn from "@/data/solutions.json";
 import faqsEn from "@/data/faqs.json";
 import certificationsEn from "@/data/certifications.json";
+import faqsDe from "@/data/locales/de/faqs.json";
 import faqsAr from "@/data/locales/ar/faqs.json";
 import faqsEs from "@/data/locales/es/faqs.json";
 import faqsRu from "@/data/locales/ru/faqs.json";
+import certificationsDe from "@/data/locales/de/certifications.json";
 import certificationsAr from "@/data/locales/ar/certifications.json";
 import certificationsEs from "@/data/locales/es/certifications.json";
 import certificationsRu from "@/data/locales/ru/certifications.json";
+import solutionsDe from "@/data/locales/de/solutions.json";
 import solutionsAr from "@/data/locales/ar/solutions.json";
 import solutionsEs from "@/data/locales/es/solutions.json";
 import solutionsRu from "@/data/locales/ru/solutions.json";
+import productsDe from "@/data/locales/de/products-overrides.json";
 import productsAr from "@/data/locales/ar/products-overrides.json";
 import productsEs from "@/data/locales/es/products-overrides.json";
 import productsRu from "@/data/locales/ru/products-overrides.json";
@@ -29,12 +33,15 @@ import productsRu5 from "@/data/locales/ru/products-overrides-5.json";
 import productsAr6 from "@/data/locales/ar/products-overrides-6.json";
 import productsEs6 from "@/data/locales/es/products-overrides-6.json";
 import productsRu6 from "@/data/locales/ru/products-overrides-6.json";
+import productTechDe from "@/data/locales/de/product-tech.json";
 import productTechAr from "@/data/locales/ar/product-tech.json";
 import productTechEs from "@/data/locales/es/product-tech.json";
 import productTechRu from "@/data/locales/ru/product-tech.json";
+import certTechDe from "@/data/locales/de/certification-tech.json";
 import certTechAr from "@/data/locales/ar/certification-tech.json";
 import certTechEs from "@/data/locales/es/certification-tech.json";
 import certTechRu from "@/data/locales/ru/certification-tech.json";
+import certLabelsDe from "@/data/locales/de/certification-labels.json";
 import certLabelsAr from "@/data/locales/ar/certification-labels.json";
 import certLabelsEs from "@/data/locales/es/certification-labels.json";
 import certLabelsRu from "@/data/locales/ru/certification-labels.json";
@@ -59,26 +66,28 @@ interface CertTech {
 }
 
 const certLabels: Record<string, Record<string, string>> = {
+  de: certLabelsDe,
   ar: certLabelsAr,
   es: certLabelsEs,
   ru: certLabelsRu,
 };
+
 const productOverrides: Record<string, LocaleOverride> = {
+  de: productsDe as LocaleOverride,
   ar: { ...productsAr, ...productsAr2, ...productsAr3, ...productsAr4, ...productsAr5, ...productsAr6 },
   es: { ...productsEs, ...productsEs2, ...productsEs3, ...productsEs4, ...productsEs5, ...productsEs6 },
   ru: { ...productsRu, ...productsRu2, ...productsRu3, ...productsRu4, ...productsRu5, ...productsRu6 },
 };
 
-// Exact English-source-string -> translation. Every visible technical string
-// is translated as a whole sentence, so standard numbers, ratings, model
-// names and measured values survive untouched while the prose is natural.
 const productTech: Record<string, ProductTech> = {
+  de: productTechDe as ProductTech,
   ar: productTechAr as ProductTech,
   es: productTechEs as ProductTech,
   ru: productTechRu as ProductTech,
 };
 
 const certTech: Record<string, CertTech> = {
+  de: certTechDe as CertTech,
   ar: certTechAr as CertTech,
   es: certTechEs as CertTech,
   ru: certTechRu as CertTech,
@@ -92,6 +101,7 @@ type MergedProduct = Omit<(typeof productsEn)[number], "comparison"> & {
   };
   isAtExCertified: boolean;
 };
+
 type MergedCertification = {
   id: string;
   name: string;
@@ -108,33 +118,94 @@ type MergedCertification = {
 function mergeProducts(locale: string): MergedProduct[] {
   const overrides = productOverrides[locale] ?? {};
   const categoryNames: Record<string, Record<string, string>> = {
-    ar: { "Explosion-Proof": "مقاوم للانفجار", "Marine-Grade": "بحري", "Explosion-Proof Light": "مصباح مقاوم للانفجار", "Junction Box": "صندوق توصيل", "Cable Gland": "مُدخل كبل" },
-    es: { "Explosion-Proof": "Antideflagrante", "Marine-Grade": "Grado Marino", "Explosion-Proof Light": "Luz antideflagrante", "Junction Box": "Caja de conexiones", "Cable Gland": "Prensaestopas" },
-    ru: { "Explosion-Proof": "Взрывозащищённое исполнение", "Marine-Grade": "Морское исполнение", "Explosion-Proof Light": "Взрывозащищённый светильник", "Junction Box": "Соединительная коробка", "Cable Gland": "Кабельный ввод" },
+    de: {
+      "Dual-Spectrum Thermal": "Dual-Spektrum Wärmebild",
+      "Explosion-Proof": "Explosionsgeschützt",
+      "Marine-Grade": "Marine-Gehäuse",
+      "Camera Accessories": "Montagezubehör",
+    },
+    ar: {
+      "Dual-Spectrum Thermal": "حراري مزدوج الطيف",
+      "Explosion-Proof": "مقاوم للانفجار",
+      "Marine-Grade": "بحري",
+      "Camera Accessories": "ملحقات التثبيت",
+    },
+    es: {
+      "Dual-Spectrum Thermal": "Térmica doble espectro",
+      "Explosion-Proof": "Antideflagrante",
+      "Marine-Grade": "Grado Marino",
+      "Camera Accessories": "Accesorios de montaje",
+    },
+    ru: {
+      "Dual-Spectrum Thermal": "Двухспектральная тепловизия",
+      "Explosion-Proof": "Взрывозащищённое исполнение",
+      "Marine-Grade": "Морское исполнение",
+      "Camera Accessories": "Монтажные кронштейны",
+    },
   };
   const keywords: Record<string, Record<string, string>> = {
-    ar: { "Explosion-Proof PTZ Camera Housing": "غلاف كاميرا PTZ مقاوم للانفجار", "Marine-Grade PTZ Camera Enclosure": "غلاف كاميرا PTZ بحري", "Explosion-Proof Fixed Camera Housing": "غلاف كاميرا ثابتة مقاوم للانفجار", "Titanium Marine PTZ Camera Housing": "غلاف كاميرا PTZ بحري من التيتانيوم", "Explosion-Proof Pan-Tilt Camera Housing": "غلاف كاميرا بان/إمالة مقاوم للانفجار", "Explosion-Proof LED Floodlight": "كشاف LED مقاوم للانفجار", "Explosion-Proof LED Luminaire": "مصباح LED مقاوم للانفجار", "Explosion-Proof Junction Box": "صندوق توصيل مقاوم للانفجار", "Explosion-Proof Cable Gland": "مُدخل كبل مقاوم للانفجار" },
-    es: { "Explosion-Proof PTZ Camera Housing": "Carcasa PTZ antideflagrante", "Marine-Grade PTZ Camera Enclosure": "Carcasa PTZ marina", "Explosion-Proof Fixed Camera Housing": "Carcasa fija antideflagrante", "Titanium Marine PTZ Camera Housing": "Carcasa PTZ marina de titanio", "Explosion-Proof Pan-Tilt Camera Housing": "Carcasa de cámara pan-tilt antideflagrante", "Explosion-Proof LED Floodlight": "Proyector LED antideflagrante", "Explosion-Proof LED Luminaire": "Luminaria LED antideflagrante", "Explosion-Proof Junction Box": "Caja de conexiones antideflagrante", "Explosion-Proof Cable Gland": "Prensaestopas antideflagrante" },
-    ru: { "Explosion-Proof PTZ Camera Housing": "Взрывозащищённый корпус PTZ-камеры", "Marine-Grade PTZ Camera Enclosure": "Морской корпус PTZ-камеры", "Explosion-Proof Fixed Camera Housing": "Взрывозащищённый корпус фиксированной камеры", "Titanium Marine PTZ Camera Housing": "Титановый морской корпус PTZ-камеры", "Explosion-Proof Pan-Tilt Camera Housing": "Взрывозащищённый корпус поворотной камеры", "Explosion-Proof LED Floodlight": "Взрывозащищённый LED-прожектор", "Explosion-Proof LED Luminaire": "Взрывозащищённый LED-светильник", "Explosion-Proof Junction Box": "Взрывозащищённая соединительная коробка", "Explosion-Proof Cable Gland": "Взрывозащищённый кабельный ввод" },
+    de: {
+      "Dual-Spectrum Thermal Explosion-Proof PTZ Housing": "Dual-Spektrum Wärmebild Ex-d-PTZ-Kameragehäuse",
+      "Fixed Dual-Spectrum Thermal Explosion-Proof Housing": "Kompaktes Dual-Spektrum Wärmebild Ex-d-Gehäuse",
+      "Offshore Dual-Spectrum Thermal Explosion-Proof PTZ Housing": "Offshore Dual-Spektrum Wärmebild Ex-d-Schwenk-Neige-Gehäuse",
+      "Explosion-Proof PTZ Camera Housing": "Explosionsgeschütztes PTZ-Kameragehäuse",
+      "Marine-Grade PTZ Camera Enclosure": "Marine-PTZ-Kameragehäuse",
+      "Explosion-Proof Fixed Camera Housing": "Explosionsgeschütztes Festkameragehäuse",
+      "Titanium Marine PTZ Camera Housing": "Titan-Marine-PTZ-Kameragehäuse",
+      "Explosion-Proof Pan-Tilt Camera Housing": "Explosionsgeschütztes Schwenk-Neige-Gehäuse",
+    },
+    ar: {
+      "Dual-Spectrum Thermal Explosion-Proof PTZ Housing": "غلاف PTZ حراري مزدوج الطيف مقاوم للانفجار",
+      "Fixed Dual-Spectrum Thermal Explosion-Proof Housing": "غلاف ثابت حراري مزدوج الطيف مقاوم للانفجار",
+      "Offshore Dual-Spectrum Thermal Explosion-Proof PTZ Housing": "غلاف بان/إمالة بحري حراري مزدوج الطيف مقاوم للانفجار",
+      "Explosion-Proof PTZ Camera Housing": "غلاف كاميرا PTZ مقاوم للانفجار",
+      "Marine-Grade PTZ Camera Enclosure": "غلاف كاميرا PTZ بحري",
+      "Explosion-Proof Fixed Camera Housing": "غلاف كاميرا ثابتة مقاوم للانفجار",
+      "Titanium Marine PTZ Camera Housing": "غلاف كاميرا PTZ بحري من التيتانيوم",
+      "Explosion-Proof Pan-Tilt Camera Housing": "غلاف كاميرا بان/إمالة مقاوم للانفجار",
+    },
+    es: {
+      "Dual-Spectrum Thermal Explosion-Proof PTZ Housing": "Carcasa PTZ térmica doble espectro antideflagrante",
+      "Fixed Dual-Spectrum Thermal Explosion-Proof Housing": "Carcasa fija térmica doble espectro antideflagrante",
+      "Offshore Dual-Spectrum Thermal Explosion-Proof PTZ Housing": "Carcasa pan-tilt offshore térmica doble espectro antideflagrante",
+      "Explosion-Proof PTZ Camera Housing": "Carcasa PTZ antideflagrante",
+      "Marine-Grade PTZ Camera Enclosure": "Carcasa PTZ marina",
+      "Explosion-Proof Fixed Camera Housing": "Carcasa fija antideflagrante",
+      "Titanium Marine PTZ Camera Housing": "Carcasa PTZ marina de titanio",
+      "Explosion-Proof Pan-Tilt Camera Housing": "Carcasa de cámara pan-tilt antideflagrante",
+    },
+    ru: {
+      "Dual-Spectrum Thermal Explosion-Proof PTZ Housing": "Двухспектральный тепловизионный взрывозащищённый PTZ-корпус",
+      "Fixed Dual-Spectrum Thermal Explosion-Proof Housing": "Фиксированный двухспектральный тепловизионный взрывозащищённый корпус",
+      "Offshore Dual-Spectrum Thermal Explosion-Proof PTZ Housing": "Морской двухспектральный тепловизионный взрывозащищённый поворотный корпус",
+      "Explosion-Proof PTZ Camera Housing": "Взрывозащищённый корпус PTZ-камеры",
+      "Marine-Grade PTZ Camera Enclosure": "Морской корпус PTZ-камеры",
+      "Explosion-Proof Fixed Camera Housing": "Взрывозащищённый корпус фиксированной камеры",
+      "Titanium Marine PTZ Camera Housing": "Титановый морской корпус PTZ-камеры",
+      "Explosion-Proof Pan-Tilt Camera Housing": "Взрывозащищённый корпус поворотной камеры",
+    },
   };
+
   return productsEn.map((product) => {
     const override = overrides[product.id] ?? {};
     const merged = {
       ...product,
       ...override,
       ...(override.comparison
-        ? { comparison: { ...product.comparison, ...override.comparison } }
+        ? { comparison: { ...product.comparison, ...(override.comparison as Record<string, unknown>) } }
         : {}),
     };
-    if (locale === "en") {
-      return { ...merged, isAtExCertified: !/^N\/A/.test(merged.exProofRating) } as MergedProduct;
+    const isAtExCertified =
+      !/^N\/A/i.test(product.exProofRating) &&
+      !/pending/i.test(product.exProofRating) &&
+      !/not applicable/i.test(product.exProofRating);
+
+    if (locale === "en" || !productTech[locale]) {
+      return { ...merged, isAtExCertified } as MergedProduct;
     }
 
     const tech = productTech[locale];
-    // Whole-string lookup only. Anything not registered stays as the English
-    // source rather than being half-translated, so a missing entry is visible
-    // in review instead of shipping as a mixed-language sentence.
-    const t = (map: Record<string, string>, value: string) => map[value] ?? value;
+    const t = (map: Record<string, string> | undefined, value: string) => map?.[value] ?? value;
 
     const localized = {
       ...merged,
@@ -152,13 +223,15 @@ function mergeProducts(locale: string): MergedProduct[] {
       ),
       compatibility: merged.compatibility.map((c) => t(tech.compatibility, c)),
     };
+
     return {
       ...localized,
-      categoryName: categoryNames[locale]?.[merged.categoryName] ?? localized.categoryName,
-      category_keyword: keywords[locale]?.[merged.category_keyword] ?? localized.category_keyword,
-      // Locale-neutral flag so callers can test certification without
-      // comparing against a translated string.
-      isAtExCertified: !/^N\/A/.test(merged.exProofRating),
+      categoryName: categoryNames[locale]?.[product.categoryName] ?? localized.categoryName,
+      category_keyword:
+        (override.category_keyword as string | undefined) ??
+        keywords[locale]?.[product.category_keyword] ??
+        localized.category_keyword,
+      isAtExCertified,
     } as MergedProduct;
   });
 }
@@ -170,9 +243,17 @@ function mergeLocalizedRecords<T extends { id: string }>(source: T[], overrides:
 
 function mergeCertifications(locale: string): MergedCertification[] {
   const overrides =
-    locale === "ar" ? certificationsAr : locale === "es" ? certificationsEs : locale === "ru" ? certificationsRu : [];
+    locale === "de"
+      ? certificationsDe
+      : locale === "ar"
+        ? certificationsAr
+        : locale === "es"
+          ? certificationsEs
+          : locale === "ru"
+            ? certificationsRu
+            : [];
   const merged = mergeLocalizedRecords(certificationsEn, overrides);
-  if (locale === "en") return merged as MergedCertification[];
+  if (locale === "en" || !certTech[locale]) return merged as MergedCertification[];
   const tech = certTech[locale];
   const t = (map: Record<string, string>, value: string) => map[value] ?? value;
   return merged.map((cert) => ({
@@ -188,7 +269,6 @@ function mergeCertifications(locale: string): MergedCertification[] {
           Object.entries(cert.technicalDetails).map(([k, v]) => [k, t(tech.technicalDetails, v)])
         )
       : cert.technicalDetails,
-    // The marking itself is a regulatory string; only its label line changes.
     markingExample: cert.markingExample
       ? cert.markingExample
           .split("\n")
@@ -199,10 +279,30 @@ function mergeCertifications(locale: string): MergedCertification[] {
 }
 
 export function getLocalizedData(locale: string) {
+  const solutionOverrides =
+    locale === "de"
+      ? solutionsDe
+      : locale === "ar"
+        ? solutionsAr
+        : locale === "es"
+          ? solutionsEs
+          : locale === "ru"
+            ? solutionsRu
+            : [];
+  const faqData =
+    locale === "de"
+      ? faqsDe
+      : locale === "ar"
+        ? faqsAr
+        : locale === "es"
+          ? faqsEs
+          : locale === "ru"
+            ? faqsRu
+            : faqsEn;
   return {
     products: mergeProducts(locale),
-    solutions: mergeLocalizedRecords(solutionsEn, locale === "ar" ? solutionsAr : locale === "es" ? solutionsEs : locale === "ru" ? solutionsRu : []),
-    faqs: locale === "ar" ? faqsAr : locale === "es" ? faqsEs : locale === "ru" ? faqsRu : faqsEn,
+    solutions: mergeLocalizedRecords(solutionsEn, solutionOverrides),
+    faqs: faqData,
     certifications: mergeCertifications(locale),
   };
 }

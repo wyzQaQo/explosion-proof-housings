@@ -1,11 +1,24 @@
 import { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
+import { routing } from "@/i18n/routing";
+import { getAllArticles } from "@/lib/articles";
 import products from "@/data/products.json";
 import solutions from "@/data/solutions.json";
 
+function buildAlternates(baseUrl: string, path: string) {
+  return {
+    languages: {
+      ...Object.fromEntries(
+        routing.locales.map((lang) => [lang, `${baseUrl}/${lang}${path}`])
+      ),
+      "x-default": `${baseUrl}/en${path}`,
+    },
+  };
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.url;
-  const locales = ["en", "ar", "ru", "es"] as const;
+  const locales = routing.locales;
   const lastModified = new Date();
 
   const staticPaths = [
@@ -20,32 +33,53 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticPages = locales.flatMap((locale) =>
     staticPaths.map(({ path, changeFrequency, priority }) => ({
-      url: `${baseUrl}/${locale}${path === "" ? "" : path}`,
+      url: `${baseUrl}/${locale}${path}`,
       lastModified,
       changeFrequency,
       priority,
+      alternates: buildAlternates(baseUrl, path),
     }))
   );
 
-  // Product detail pages (pillar: /products) — one URL per locale.
   const productPages = locales.flatMap((locale) =>
-    products.map((p) => ({
-      url: `${baseUrl}/${locale}/products/${p.slug}`,
-      lastModified,
-      changeFrequency: "monthly" as const,
-      priority: p.featured ? 0.9 : 0.75,
-    }))
+    products.map((p) => {
+      const path = `/products/${p.slug}`;
+      return {
+        url: `${baseUrl}/${locale}${path}`,
+        lastModified,
+        changeFrequency: "monthly" as const,
+        priority: p.featured ? 0.9 : 0.75,
+        alternates: buildAlternates(baseUrl, path),
+      };
+    })
   );
 
-  // Solution detail pages (pillar: /solutions) — one URL per locale.
   const solutionPages = locales.flatMap((locale) =>
-    solutions.map((s) => ({
-      url: `${baseUrl}/${locale}/solutions/${s.slug}`,
-      lastModified,
-      changeFrequency: "monthly" as const,
-      priority: 0.85,
-    }))
+    solutions.map((s) => {
+      const path = `/solutions/${s.slug}`;
+      return {
+        url: `${baseUrl}/${locale}${path}`,
+        lastModified,
+        changeFrequency: "monthly" as const,
+        priority: 0.85,
+        alternates: buildAlternates(baseUrl, path),
+      };
+    })
   );
 
-  return [...staticPages, ...productPages, ...solutionPages];
+  const articles = getAllArticles();
+  const articlePages = locales.flatMap((locale) =>
+    articles.map((a) => {
+      const path = `/articles/${a.slug}`;
+      return {
+        url: `${baseUrl}/${locale}${path}`,
+        lastModified: a.publishedAt ? new Date(a.publishedAt) : lastModified,
+        changeFrequency: "monthly" as const,
+        priority: 0.8,
+        alternates: buildAlternates(baseUrl, path),
+      };
+    })
+  );
+
+  return [...staticPages, ...productPages, ...solutionPages, ...articlePages];
 }

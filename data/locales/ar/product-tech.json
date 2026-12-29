@@ -9,13 +9,17 @@
     "SS304 Investment Cast Body + Borosilicate Glass": "جسم SS304 مصبوب استثمارياً + زجاج بوروسيليكات",
     "Investment Cast 316L Stainless Steel": "فولاذ 316L الصلب مصبوب استثمارياً",
     "CNC Machined 316L Solid Bar Stock": "قضيب فولاذ 316L مصمت مشغول CNC",
-    "CNC Machined SS304 Bar Stock + Brass Locknut": "قضيب SS304 مشغول CNC + صامولة نحاسية"
+    "CNC Machined SS304 Bar Stock + Brass Locknut": "قضيب SS304 مشغول CNC + صامولة نحاسية",
+    "Electropolished SS316L (EN 1.4404)": "فولاذ SS316L مصقول كهربائياً (EN 1.4404)",
+    "Investment-Cast SS316L (EN 1.4404)": "فولاذ SS316L مصبوب استثمارياً (EN 1.4404)",
+    "Super-Passivated SS316L (EN 1.4404) + FKM/FFKM Seals": "فولاذ SS316L فائق التخميل (EN 1.4404) + موانع FKM/FFKM"
   },
   "materialGrade": {
     "316L Stainless Steel": "فولاذ 316L الصلب",
     "304 Stainless Steel": "فولاذ 304 الصلب",
     "316L Stainless Steel + Borosilicate Glass": "فولاذ 316L الصلب + زجاج بوروسيليكات",
-    "Titanium Grade 2": "تيتانيوم درجة 2"
+    "Titanium Grade 2": "تيتانيوم درجة 2",
+    "316L Marine-Grade Stainless Steel": "فولاذ 316L بحري مقاوم للصدأ"
   },
   "finish": {
     "Electropolished + Passivated": "مشطوف كهربائياً + مُخمَّل",
@@ -23,12 +27,14 @@
     "Electropolished": "مشطوف كهربائياً",
     "Mill finish + passivated": "تشطيب المطحنة + مُخمَّل",
     "Electropolished + Powder Coat RAL 9005": "مشطوف كهربائياً + طلاء مسحوق RAL 9005",
-    "Shot blasted + powder coat RAL 7035": "م霏َن رملياً + طلاء مسحوق RAL 7035",
+    "Shot blasted + powder coat RAL 7035": "مقذوف رملياً + طلاء مسحوق RAL 7035",
     "Electropolished 316L SS + RAL 7035 Powder Coat": "فولاذ 316L مشطوف كهربائياً + طلاء مسحوق RAL 7035",
     "RAL 7035 Powder Coat over SS304": "طلاء مسحوق RAL 7035 فوق SS304",
     "Electropolished 316L": "316L مشطوف كهربائياً",
     "RAL 7035 Powder Coat": "طلاء مسحوق RAL 7035",
-    "Natural SS304 Machined Finish": "تشطيب SS304 الميكانيكي الطبيعي"
+    "Natural SS304 Machined Finish": "تشطيب SS304 الميكانيكي الطبيعي",
+    "Electropolished + Passivated (C5-M marine grade)": "مصقول كهربائياً + مُخمَّل (درجة بحرية C5-M)",
+    "Electropolished 316L + Passivated Marine Finish": "فولاذ 316L مصقول كهربائياً + تشطيب بحري مُخمَّل"
   },
   "weight": {
     "28 kg net (45 kg with mounting bracket)": "28 كجم صافي (45 كجم مع حامل التركيب)",
@@ -42,7 +48,10 @@
     "8.2 kg net": "8.2 كجم صافي",
     "4.5 kg net": "4.5 كجم صافي",
     "0.35 kg net": "0.35 كجم صافي",
-    "0.22 kg net": "0.22 كجم صافي"
+    "0.22 kg net": "0.22 كجم صافي",
+    "34 kg net (48 kg with mounting bracket)": "34 كجم صافي (48 كجم مع حامل التركيب)",
+    "14.5 kg net (21 kg with bracket)": "14.5 كجم صافي (21 كجم مع الحامل)",
+    "39 kg net (56 kg with marine pedestal)": "39 كجم صافي (56 كجم مع القاعدة البحرية)"
   },
   "exProofRating": {
     "N/A — Non-hazardous area": "لا ينطبق — منطقة غير خطرة",
@@ -50,7 +59,8 @@
   },
   "ipRating": {
     "IP68 / IP69K (subsea rating available)": "IP68 / IP69K (تصنيف تحت الماء متاح)",
-    "IP66 / IP68 (with matched seal)": "IP66 / IP68 (مع مانع تسرب مطابق)"
+    "IP66 / IP68 (with matched seal)": "IP66 / IP68 (مع مانع تسرب مطابق)",
+    "IP68 / IP69K (C5-M ISO 12944)": "IP68 / IP69K (تصنيف بحري C5-M ISO 12944)"
   },
   "dimensions": {
     "12 mm tempered borosilicate": "بوروسيليكات مقسّى 12 مم",
@@ -64,12 +74,16 @@
     "N/A — Electrical enclosure": "لا ينطبق — غلاف كهربائي",
     "85 mm overall length": "الطول الكلي 85 مم",
     "65 mm overall length": "الطول الكلي 65 مم",
-    "M25 × 1.5 mm thread": "سن螺纹 M25 × 1.5 مم",
-    "M20 × 1.5 mm thread": "سن螺纹 M20 × 1.5 مم",
+    "M25 × 1.5 mm thread": "سن لولبي M25 × 1.5 مم",
+    "M20 × 1.5 mm thread": "سن لولبي M20 × 1.5 مم",
     "Cable OD range: 9.5–16.0 mm": "نطاق القطر الخارجي للكبل: 9.5–16.0 مم",
     "Cable OD: 7.0–12.0 mm": "القطر الخارجي للكبل: 7.0–12.0 مم",
     "38 mm across flats (hex)": "38 مم على الوجهين المتقابلين (سداسي)",
-    "31 mm across flats (hex)": "31 مم على الوجهين المتقابلين (سداسي)"
+    "31 mm across flats (hex)": "31 مم على الوجهين المتقابلين (سداسي)",
+    "180 mm (dual-bay optical + LWIR)": "180 مم (حجرة مزدوجة بصرية + LWIR)",
+    "10 mm DLC-coated Germanium (8–14 μm) + 12 mm borosilicate": "جرمانيوم 10 مم بطلاء DLC (8–14 μm) + بوروسيليكات 12 مم",
+    "8 mm AR/DLC-coated Germanium (7.5–14 μm) + 10 mm borosilicate": "جرمانيوم 8 مم بطلاء AR/DLC (7.5–14 μm) + بوروسيليكات 10 مم",
+    "12 mm DLC-coated Germanium (LWIR) + 12 mm heated borosilicate": "جرمانيوم 12 مم بطلاء DLC (LWIR) + بوروسيليكات مُسخّن 12 مم"
   },
   "compatibility": {
     "Axis Q60 Series": "سلسلة Axis Q60",
@@ -123,6 +137,18 @@
     "M20 × 1.5 mm pitch — fits all standard hazardous area enclosures": "خطوة M20 × 1.5 مم — يناسب جميع أغلفة المناطق الخطرة القياسية",
     "Cable OD: 7.0mm to 12.0mm": "القطر الخارجي للكبل: 7.0 مم إلى 12.0 مم",
     "Brass locknut + stainless earth tag included": "صامولة نحاسية + وسم أرضي من الفولاذ المقاوم للصدأ مُضمَّن",
-    "Optional armour clamping ring (+$18)": "حلقة كابسة درع اختيارية (+18$)"
+    "Optional armour clamping ring (+$18)": "حلقة كابسة درع اختيارية (+18$)",
+    "FLIR A-Series / FC-Series LWIR cores": "وحدات FLIR A-Series / FC-Series الحرارية LWIR",
+    "Axis Q19 / Q87 thermal-optical modules": "وحدات Axis Q19 / Q87 الحرارية البصرية",
+    "Bosch MIC IP Fusion 9000i": "Bosch MIC IP Fusion 9000i",
+    "Hanwha TNO-4041T / TNO-7180": "Hanwha TNO-4041T / TNO-7180",
+    "Custom CNC thermal-optical payload bracket": "حامل CNC مخصص للحمولة الحرارية البصرية",
+    "FLIR A50 / A70 / A400 thermal cores": "وحدات FLIR A50 / A70 / A400 الحرارية",
+    "Axis Q1951-E / Q1961-TE radiometric modules": "وحدات Axis Q1951-E / Q1961-TE الإشعاعية",
+    "Hanwha TNO-3030T / TNO-4030T": "Hanwha TNO-3030T / TNO-4030T",
+    "Hikvision DS-2TD bi-spectrum bullet modules": "وحدات Hikvision DS-2TD ثنائية الطيف",
+    "FLIR PT-Series HD / Ranger thermal-optical payloads": "حمولات FLIR PT-Series HD / Ranger الحرارية البصرية",
+    "Axis Q8752-E / Q8750 bispectral positioning cores": "وحدات Axis Q8752-E / Q8750 ثنائية الطيف",
+    "Custom offshore thermal + long-range zoom optics": "بصريات بحرية مخصصة حرارية وزوم بعيد المدى"
   }
 }
