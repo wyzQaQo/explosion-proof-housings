@@ -632,7 +632,7 @@ export default function HomePage() {
                             ${product.price.toLocaleString()}
                           </span>
                         </div>
-                        <div className="mb-4 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-lg border border-white/[0.06] bg-white p-2">
+                        <div className="mb-4 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-lg border border-white/[0.06] bg-white">
                           {/* eslint-disable-next-line @next/next/no-img-element */}
                           <img
                             src={product.image}
@@ -642,7 +642,7 @@ export default function HomePage() {
                             decoding="async"
                             width={640}
                             height={480}
-                            className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
+                            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                           />
                         </div>
                         <h3 className="line-clamp-1 font-mono text-xs font-bold tracking-wider text-zinc-100 transition-colors group-hover:text-amber-500">

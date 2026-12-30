@@ -183,7 +183,7 @@ function ProductsCatalog() {
                         </div>
 
                         {product.image ? (
-                          <div className="mb-4 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-lg border border-white/[0.06] bg-white p-2">
+                          <div className="mb-4 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-lg border border-white/[0.06] bg-white">
                             {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img
                               src={product.image}
@@ -193,7 +193,7 @@ function ProductsCatalog() {
                               decoding="async"
                               width={800}
                               height={600}
-                              className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
+                              className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                             />
                           </div>
                         ) : (

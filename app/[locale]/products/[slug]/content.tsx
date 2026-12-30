@@ -120,7 +120,7 @@ export function ProductDetailContent({ slug, locale = "en" }: { slug: string; lo
             {/* Product Image */}
             <ScrollReveal>
               {product.image ? (
-                <div className="flex h-80 items-center justify-center overflow-hidden rounded-xl border border-white/[0.08] bg-white p-4 lg:h-[480px]">
+                <div className="flex h-80 items-center justify-center overflow-hidden rounded-xl border border-white/[0.08] bg-white lg:h-[480px]">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={product.image}
@@ -128,7 +128,7 @@ export function ProductDetailContent({ slug, locale = "en" }: { slug: string; lo
                     title={product.imageTitle || product.name}
                     width={800}
                     height={800}
-                    className="h-full w-full object-contain"
+                    className="h-full w-full object-cover"
                   />
                 </div>
               ) : (
