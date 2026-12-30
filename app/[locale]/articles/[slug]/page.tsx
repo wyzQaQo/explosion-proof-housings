@@ -23,8 +23,6 @@ const UI: Record<
 // pre-rendered into static assets at build time (see lib/articles.ts). This
 // forces static rendering and keeps any runtime fs access impossible.
 export const dynamic = "force-static";
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) =>
     getAllArticles().map((a) => ({ locale, slug: a.slug }))
