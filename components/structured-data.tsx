@@ -21,10 +21,8 @@ export function OrganizationSchema({ locale = "en" }: { locale?: string }) {
     },
     address: {
       "@type": "PostalAddress",
-      streetAddress: companyInfo.address.split(",")[0],
       addressLocality: "Shenzhen",
       addressRegion: "Guangdong",
-      postalCode: "518103",
       addressCountry: "CN",
     },
     sameAs: [

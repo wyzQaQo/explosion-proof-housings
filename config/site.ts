@@ -23,8 +23,7 @@ export const navItems = [
 
 export const companyInfo = {
   name: "ExProof Engineering Center",
-  address:
-    "Hazardous-Area Enclosure Engineering & Export Division, Building 8, Fuyong Industrial Park, Baoan District, Shenzhen 518103",
+  address: "Shenzhen, Guangdong, China — Hazardous-Area Enclosure Engineering & Export Division",
   founded: 2012,
   email: "sales@100excam.com",
   phone: "+1 (786) 408-2951",
