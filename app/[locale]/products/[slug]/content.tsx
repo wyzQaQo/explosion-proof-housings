@@ -18,6 +18,8 @@ import {
   Scale,
 } from "lucide-react";
 import { ScrollReveal } from "@/components/animations/scroll-animations";
+import { InlineProductLink } from "@/components/inline-product-link";
+import { inlineLink, siblingTargets } from "@/lib/inline-links";
 import { SpotlightCard } from "@/components/animations/spotlight-card";
 import { CADUploadDrawer } from "@/components/cad-upload-drawer";
 import { Badge } from "@/components/ui/badge";
@@ -70,6 +72,13 @@ export function ProductDetailContent({ slug, locale = "en" }: { slug: string; lo
       (p) => p.id !== product.id && p.category !== product.category
     ),
   ].slice(0, 3);
+
+  // First-two-paragraph product links: real (priced) products only.
+  // Supplier-data-pending placeholders (price 0) stay out of internal linking.
+  const linkTargets =
+    product.price > 0 ? siblingTargets(localizedData.products, product.id, locale, 2) : [];
+  const leadLink = linkTargets[0] ? inlineLink(locale, linkTargets[0]) : null;
+  const descLink = linkTargets[1] ? inlineLink(locale, linkTargets[1]) : null;
 
   const categoryHref = `/products?cat=${product.category}`;
   const dimensionLabels =
@@ -158,7 +167,15 @@ export function ProductDetailContent({ slug, locale = "en" }: { slug: string; lo
                 </h1>
 
                 <div className="mt-5">
-                  <GeoAnswerLead>{product.answer_lead}</GeoAnswerLead>
+                  <GeoAnswerLead>
+                    {product.answer_lead}
+                    {leadLink ? (
+                      <>
+                        {" "}
+                        <InlineProductLink href={leadLink.href} anchor={leadLink.anchor} />
+                      </>
+                    ) : null}
+                  </GeoAnswerLead>
                 </div>
 
                 <div className="mt-6 font-mono text-3xl font-bold text-amber-500">
@@ -176,6 +193,12 @@ export function ProductDetailContent({ slug, locale = "en" }: { slug: string; lo
 
                 <p className="mt-4 font-mono text-xs leading-relaxed text-zinc-400">
                   {product.description}
+                  {descLink ? (
+                    <>
+                      {" "}
+                      <InlineProductLink href={descLink.href} anchor={descLink.anchor} />
+                    </>
+                  ) : null}
                 </p>
 
                 <div className="mt-6 grid grid-cols-2 gap-3">

@@ -3,6 +3,9 @@ import { setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { routing, type Locale } from "@/i18n/routing";
 import { pageMetadata } from "@/lib/page-metadata";
+import { InlineProductLink } from "@/components/inline-product-link";
+import { inlineLink, siblingTargets } from "@/lib/inline-links";
+import { getLocalizedData } from "@/lib/localized-data";
 
 const content: Record<
   Locale,
@@ -132,6 +135,11 @@ export default async function AtexGuidePage({
   const { locale } = await params;
   setRequestLocale(locale);
   const copy = content[locale as Locale] ?? content.en;
+  // First-two-paragraph product links: real (priced) Zone 1/Zone 2 housings only.
+  const localizedProducts = getLocalizedData(locale).products;
+  const guideTargets = siblingTargets(localizedProducts, null, locale, 2);
+  const introLink = guideTargets[0] ? inlineLink(locale, guideTargets[0]) : null;
+  const zoneLink = guideTargets[1] ? inlineLink(locale, guideTargets[1]) : null;
 
   return (
     <article className="min-h-screen bg-zinc-950 px-6 pb-24 pt-32 text-zinc-300">
@@ -142,11 +150,27 @@ export default async function AtexGuidePage({
         <h1 className="mt-4 font-sans text-4xl font-bold tracking-tight text-zinc-100 sm:text-5xl">
           {copy.h1}
         </h1>
-        <p className="mt-6 max-w-3xl text-base leading-8 text-zinc-400">{copy.intro}</p>
+        <p className="mt-6 max-w-3xl text-base leading-8 text-zinc-400">
+          {copy.intro}
+          {introLink ? (
+            <>
+              {" "}
+              <InlineProductLink href={introLink.href} anchor={introLink.anchor} />
+            </>
+          ) : null}
+        </p>
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           <section className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-6">
             <h2 className="font-sans text-2xl font-bold text-zinc-100">Zone 1</h2>
-            <p className="mt-4 leading-7 text-zinc-400">{copy.zone1}</p>
+            <p className="mt-4 leading-7 text-zinc-400">
+              {copy.zone1}
+              {zoneLink ? (
+                <>
+                  {" "}
+                  <InlineProductLink href={zoneLink.href} anchor={zoneLink.anchor} />
+                </>
+              ) : null}
+            </p>
           </section>
           <section className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-6">
             <h2 className="font-sans text-2xl font-bold text-zinc-100">Zone 2</h2>
