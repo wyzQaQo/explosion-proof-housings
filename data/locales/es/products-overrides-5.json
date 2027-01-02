@@ -1,1 +1,338 @@
-{}
+{
+ "explight-led-100w": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa antideflagrante para cámara PTZ",
+  "shortDescription": "Carcasa domo IR antideflagrante para cámara con certificación ATEX/IECEx y ventana de observación sellada para Zona 1/2.",
+  "answer_lead": "La EXDome-IR100 es una carcasa domo IR antideflagrante para cámara con certificación ATEX e IECEx, protección Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, sellado IP68/IP69K y un rango de temperatura de -40°C a +60°C para vigilancia infrarroja en Zona 1 y Zona 2.",
+  "description": "Carcasa domo infrarroja antideflagrante para cámara con certificación ATEX e IECEx, diseñada para áreas peligrosas de Zona 1 y Zona 2. Su envolvente domo de acero inoxidable 316L admite una ventana de observación sellada de borosilicato para cámara IR día/noche, con entradas de cable Ex d y calefactor interno antivaho. Concebida para vigilancia continua en refinerías, plantas de GNL y áreas de proceso offshore.",
+  "features": [
+   "Cuerpo domo de acero inoxidable 316L con juntas antideflagrantes CNC-finished",
+   "Ventana de borosilicato sellada para cámaras IR día/noche",
+   "Certificación Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+   "Sellado IP68/IP69K mediante junta tórica de silicona",
+   "Calefactor interno antivaho PTC",
+   "2 × entradas de prensaestopas Ex d M25",
+   "Bornes de puesta a tierra internos y externos",
+   "Hardware de marca blanca, sin logotipos externos"
+  ],
+  "applications": [
+   "Refinerías de petróleo y gas (Zona 1 / Zona 2)",
+   "Instalaciones de almacenamiento de GNL",
+   "Plataformas de perforación offshore",
+   "Plantas de procesamiento químico",
+   "Parques de tanques petroquímicos"
+  ],
+  "use_cases": [
+   {
+    "scenario": "Refinerías de petróleo y gas (Zona 1 / Zona 2)",
+    "detail": "La EXDome-IR100 es una carcasa domo IR antideflagrante para cámara con certificación ATEX e IECEx, protección Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, sellado IP68/IP69K y un rango de temperatura de -40°C a +60°C para vigilancia infrarroja en Zona 1 y Zona 2."
+   },
+   {
+    "scenario": "Instalaciones de almacenamiento de GNL",
+    "detail": "Carcasa domo IR antideflagrante para cámara con certificación ATEX/IECEx y ventana de observación sellada para Zona 1/2."
+   }
+  ],
+  "comparison": {
+   "ours_label": "EXDome-IR100",
+   "alternative_label": "Carcasa de acero inoxidable sin certificación Ex",
+   "rows": [
+    {
+     "dimension": "Aprobación para áreas peligrosas",
+     "ours": "ATEX + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+     "alternative": "Ninguna"
+    },
+    {
+     "dimension": "Grado de protección",
+     "ours": "IP68 / IP69K",
+     "alternative": "IP65-IP66"
+    },
+    {
+     "dimension": "Material del cuerpo",
+     "ours": "Acero inoxidable de grado marino SS316L (EN 1.4404)",
+     "alternative": "Acero al carbono con recubrimiento en polvo"
+    }
+   ]
+  },
+  "imageAlt": "Carcasa domo IR antideflagrante para cámara diseñada para áreas peligrosas"
+ },
+ "explight-led-50w": {
+  "categoryName": "Antideflagrante",
+  "category_keyword": "Carcasa antideflagrante para cámara PTZ",
+  "shortDescription": "Carcasa antideflagrante para cámara en acero inoxidable SS304 con visera parasol integrada para vigilancia exterior en Zone 1/2.",
+  "answer_lead": "La EXShield-SS304 es una carcasa antideflagrante para cámara fabricada en SS304 con visera parasol integrada, certificada Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, con sellado IP68/IP69K y rango de -40°C a +60°C, diseñada para despliegues de vigilancia exterior en Zone 1 y Zone 2.",
+  "description": "Carcasa antideflagrante para cámara con certificación ATEX y visera parasol integrada de acero inoxidable, fabricada en SS304 por microfusión para vigilancia exterior en áreas clasificadas. La visera parasol reduce la ganancia de calor solar sobre el cuerpo sellado de la cámara, mientras que la envolvente antideflagrante y las entradas de cable Ex d mantienen contenidas las fuentes de ignición en instalaciones de Zone 1 y Zone 2.",
+  "features": [
+   "Cuerpo de SS304 fundido por microfusión con paso de llama CNC-finished",
+   "Visera parasol integrada de acero inoxidable que reduce la ganancia de calor solar",
+   "Certificación Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+   "Sellado IP68/IP69K con junta tórica de silicona",
+   "Ventana de visualización de la cámara en vidrio de borosilicato",
+   "2 × entradas para prensaestopas M20 Ex d",
+   "Calefactor PTC y limpiaparabrisas opcionales",
+   "Puntos de puesta a tierra internos y externos"
+  ],
+  "applications": [
+   "Vigilancia perimetral en yacimientos petrolíferos desérticos",
+   "Áreas exteriores en plantas químicas",
+   "Posiciones de cámara en parques de tanques",
+   "Supervisión de tuberías costeras",
+   "Vigilancia en instalaciones de almacenamiento de GLP"
+  ],
+  "use_cases": [
+   {
+    "scenario": "Vigilancia perimetral en yacimientos petrolíferos desérticos",
+    "detail": "La EXShield-SS304 es una carcasa antideflagrante para cámara fabricada en SS304 con visera parasol integrada, certificada Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, con sellado IP68/IP69K y rango de -40°C a +60°C, diseñada para despliegues de vigilancia exterior en Zone 1 y Zone 2."
+   },
+   {
+    "scenario": "Áreas exteriores en plantas químicas",
+    "detail": "Carcasa antideflagrante para cámara en acero inoxidable SS304 con visera parasol integrada para vigilancia exterior en Zone 1/2."
+   }
+  ],
+  "comparison": {
+   "ours_label": "EXShield-SS304",
+   "alternative_label": "Carcasa de acero inoxidable sin certificación Ex",
+   "rows": [
+    {
+     "dimension": "Aprobación para áreas peligrosas",
+     "ours": "ATEX + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+     "alternative": "Ninguna"
+    },
+    {
+     "dimension": "Grado de protección",
+     "ours": "IP68 / IP69K",
+     "alternative": "IP65-IP66"
+    },
+    {
+     "dimension": "Material del cuerpo",
+     "ours": "SS304 fundido por microfusión (EN 1.4301)",
+     "alternative": "Acero al carbono con recubrimiento en polvo"
+    }
+   ]
+  },
+  "imageAlt": "Carcasa antideflagrante para cámara de acero inoxidable con visera parasol"
+ },
+ "exjb-316l-6way": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa para cámara fija a prueba de explosiones",
+  "shortDescription": "Carcasa para cámara fija a prueba de explosiones en acero 316L con ventana de vidrio de borosilicato y 6 entradas M25 Ex d.",
+  "answer_lead": "La EXFixed-316L-GW es una carcasa para cámara fija a prueba de explosiones fabricada en acero inoxidable 316L con ventana de vidrio de borosilicato, seis entradas de cable M25 Ex d, certificación ATEX/IECEx Ex d IIC T6 Gb, sellado IP68/IP69K y un rango de temperatura de operación de -40°C a +60°C.",
+  "description": "Carcasa para cámara fija a prueba de explosiones mecanizada en acero inoxidable 316L macizo, equipada con una amplia ventana de observación de vidrio de borosilicato y seis entradas de cable M25 Ex d. Certificada según ATEX e IECEx como Ex d IIC T6 Gb / Ex tb IIIC T80°C Db y con sellado IP68/IP69K, aloja una cámara industrial fija en áreas de proceso Zone 1 y Zone 2, plataformas offshore y terminales de GNL.",
+  "features": [
+   "Cuerpo macizo de acero 316L, fundición a la cera perdida y CNC finished",
+   "Ventana de cámara de vidrio de borosilicato de 12 mm",
+   "6 × entradas M25 certificadas Ex d para prensaestopas",
+   "Certificación Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+   "Sellado IP68/IP69K mediante junta tórica",
+   "Calefactor interno antivaho y limpiaparabrisas opcional",
+   "Pernos cautivos de acero inoxidable en la tapa",
+   "Bornes internos y externos de puesta a tierra"
+  ],
+  "applications": [
+   "Refinerías de petróleo y gas (Zone 1 / Zone 2)",
+   "Terminales de licuefacción de GNL",
+   "Plantas de procesamiento químico",
+   "Plataformas offshore",
+   "Parques de tanques de almacenamiento"
+  ],
+  "use_cases": [
+   {
+    "scenario": "Refinerías de petróleo y gas (Zone 1 / Zone 2)",
+    "detail": "La EXFixed-316L-GW es una carcasa para cámara fija a prueba de explosiones fabricada en acero inoxidable 316L con ventana de vidrio de borosilicato, seis entradas de cable M25 Ex d, certificación ATEX/IECEx Ex d IIC T6 Gb, sellado IP68/IP69K y un rango de temperatura de operación de -40°C a +60°C."
+   },
+   {
+    "scenario": "Terminales de licuefacción de GNL",
+    "detail": "Carcasa para cámara fija a prueba de explosiones en acero 316L con ventana de vidrio de borosilicato y 6 entradas M25 Ex d."
+   }
+  ],
+  "comparison": {
+   "ours_label": "EXFixed-316L-GW",
+   "alternative_label": "Carcasa de acero inoxidable sin certificación Ex",
+   "rows": [
+    {
+     "dimension": "Certificación para áreas peligrosas",
+     "ours": "ATEX + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+     "alternative": "Ninguna"
+    },
+    {
+     "dimension": "Grado de protección",
+     "ours": "IP68 / IP69K",
+     "alternative": "IP65-IP66"
+    },
+    {
+     "dimension": "Material del cuerpo",
+     "ours": "Acero inoxidable grado marino SS316L (EN 1.4404)",
+     "alternative": "Acero al carbono con recubrimiento en polvo"
+    }
+   ]
+  },
+  "imageAlt": "Carcasa para cámara fija a prueba de explosiones en acero inoxidable 316L con ventana de vidrio de borosilicato"
+ },
+ "exjb-ss304-4way": {
+  "categoryName": "Antideflagrante",
+  "category_keyword": "Carcasa antideflagrante para cámara fija",
+  "shortDescription": "Carcasa antideflagrante para cámara fija de coste optimizado en SS304 con ventana de visualización sellada y 4 entradas M20.",
+  "answer_lead": "La EXFixed-SS304-W es una carcasa antideflagrante para cámara fija fabricada en SS304 con ventana de visualización sellada y cuatro entradas de cable M20 Ex d, certificada según ATEX 2014/34/EU e IECEx para Ex d IIC T6 Gb, con sellado IP67 y rango térmico de -20°C a +60°C para instalaciones de cámaras en Zone 2.",
+  "description": "Carcasa antideflagrante para cámara fija de coste optimizado fabricada en SS304 mediante fundición a la cera perdida, con ventana de visualización sellada y cuatro entradas de cable M20 Ex d. Con certificación ATEX e IECEx para Ex d IIC T6 Gb y protección IP67, resulta adecuada para despliegues de cámaras en Zone 2 en yacimientos petrolíferos desérticos, estaciones de medición de gas e instalaciones de GLP donde el acero inoxidable 304 es suficiente.",
+  "features": [
+   "Cuerpo antideflagrante en SS304 fabricado por fundición a la cera perdida",
+   "Ventana de visualización de borosilicato sellada para cámara",
+   "4 × entradas para prensaestopas M20 Ex d",
+   "Certificación Ex d IIC T6 Gb",
+   "Sellado IP67 mediante junta tórica de silicona",
+   "Visera parasol y calefactor opcionales",
+   "Acabado con pintura en polvo RAL 7035",
+   "Tornillos imperdibles en la tapa"
+  ],
+  "applications": [
+   "Videovigilancia en áreas de detección de gas",
+   "Yacimientos petrolíferos desérticos en Zone 2",
+   "Instalaciones de almacenamiento de GLP",
+   "Estaciones de compresión",
+   "Supervisión de derechos de paso de tuberías"
+  ],
+  "use_cases": [
+   {
+    "scenario": "Videovigilancia en áreas de detección de gas",
+    "detail": "La EXFixed-SS304-W es una carcasa antideflagrante para cámara fija fabricada en SS304 con ventana de visualización sellada y cuatro entradas de cable M20 Ex d, certificada según ATEX 2014/34/EU e IECEx para Ex d IIC T6 Gb, con sellado IP67 y rango térmico de -20°C a +60°C para instalaciones de cámaras en Zone 2."
+   },
+   {
+    "scenario": "Yacimientos petrolíferos desérticos en Zone 2",
+    "detail": "Carcasa antideflagrante para cámara fija de coste optimizado en SS304 con ventana de visualización sellada y 4 entradas M20."
+   }
+  ],
+  "comparison": {
+   "ours_label": "EXFixed-SS304-W",
+   "alternative_label": "Carcasa de acero inoxidable sin certificación Ex",
+   "rows": [
+    {
+     "dimension": "Homologación para áreas peligrosas",
+     "ours": "ATEX + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+     "alternative": "Ninguna"
+    },
+    {
+     "dimension": "Grado de protección",
+     "ours": "IP67",
+     "alternative": "IP65-IP66"
+    },
+    {
+     "dimension": "Material del cuerpo",
+     "ours": "SS304 por fundición a la cera perdida (EN 1.4301)",
+     "alternative": "Acero al carbono con pintura en polvo"
+    }
+   ]
+  },
+  "imageAlt": "Carcasa antideflagrante para cámara fija en SS304 con ventana de visualización sellada"
+ },
+ "excg-ss316l-m25": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa a prueba de explosiones para cámara fija",
+  "shortDescription": "Envolvente antideflagrante Ex d de uso intensivo en 316L para cámara, con entradas de cable laterales M25 y ventana sellada.",
+  "answer_lead": "La EXEnclosure-316L-M25 es una envolvente antideflagrante Ex d en 316L para cámara, con entradas de cable laterales M25 Ex d y ventana de visualización sellada, certificada ATEX/IECEx para Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, IP68/IP69K y apta de -40°C a +60°C para protección de cámaras en Zone 1 y Zone 2.",
+  "description": "Envolvente antideflagrante Ex d de uso intensivo para cámara, mecanizada en acero inoxidable 316L, con entradas de cable laterales M25 y ventana óptica sellada. Certificada según ATEX e IECEx como Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, contiene una explosión interna y enfría los gases de escape mediante juntas antideflagrantes de precisión, protegiendo la cámara en instalaciones de GNL, offshore y químicas en Zone 1 y Zone 2.",
+  "features": [
+   "Envolvente Ex d de acero inoxidable 316L con juntas antideflagrantes de precisión",
+   "Ventana óptica de borosilicato sellada de 12 mm",
+   "Entradas laterales M25 para prensaestopas con barreras certificadas",
+   "Certificación Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+   "Sellado mediante junta tórica IP68/IP69K",
+   "Calefactor PTC interno y desempañador",
+   "Pernos de puesta a tierra internos y externos",
+   "Trazabilidad de materiales e informe de prueba hidrostática"
+  ],
+  "applications": [
+   "Terminales criogénicas de GNL",
+   "Plataformas de perforación offshore",
+   "Plantas de procesamiento químico",
+   "Refinerías de petróleo y gas",
+   "Vigilancia perimetral en áreas clasificadas"
+  ],
+  "use_cases": [
+   {
+    "scenario": "Terminales criogénicas de GNL",
+    "detail": "La EXEnclosure-316L-M25 es una envolvente antideflagrante Ex d en 316L para cámara, con entradas de cable laterales M25 Ex d y ventana de visualización sellada, certificada ATEX/IECEx para Ex d IIC T6 Gb / Ex tb IIIC T80°C Db, IP68/IP69K y apta de -40°C a +60°C para protección de cámaras en Zone 1 y Zone 2."
+   },
+   {
+    "scenario": "Plataformas de perforación offshore",
+    "detail": "Envolvente antideflagrante Ex d de uso intensivo en 316L para cámara, con entradas de cable laterales M25 y ventana sellada."
+   }
+  ],
+  "comparison": {
+   "ours_label": "EXEnclosure-316L-M25",
+   "alternative_label": "Carcasa de acero inoxidable sin certificación Ex",
+   "rows": [
+    {
+     "dimension": "Aprobación para áreas clasificadas",
+     "ours": "ATEX + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+     "alternative": "Ninguna"
+    },
+    {
+     "dimension": "Grado de protección",
+     "ours": "IP68 / IP69K",
+     "alternative": "IP65-IP66"
+    },
+    {
+     "dimension": "Material del cuerpo",
+     "ours": "Acero inoxidable de grado marino SS316L (EN 1.4404)",
+     "alternative": "Acero al carbono con recubrimiento en polvo"
+    }
+   ]
+  },
+  "imageAlt": "Envolvente antideflagrante Ex d de acero inoxidable para cámara con entradas de cable laterales M25"
+ },
+ "excg-ss304-m20": {
+  "categoryName": "Antideflagrante",
+  "category_keyword": "Carcasa antideflagrante para cámara fija",
+  "shortDescription": "Carcasa antideflagrante para cámara bullet en SS304 con entrada M20 Ex d para vigilancia en Zone 2.",
+  "answer_lead": "La EXBullet-SS304-M20 es una carcasa antideflagrante para cámara bullet en SS304 con entrada de cable M20 Ex d, certificación ATEX 2014/34/EU e IECEx como Ex d IIC T6 Gb, sellado IP66/IP68 y rango de -40°C a +60°C para instalaciones de cámaras bullet en Zone 2.",
+  "description": "Carcasa antideflagrante para cámara bullet en SS304 con una entrada de cable M20 Ex d y ventana de visualización frontal sellada. Con certificación ATEX e IECEx según Ex d IIC T6 Gb y sellado IP66/IP68, es una envolvente compacta y optimizada en costes para cámaras de campo en Zone 2 en oleoductos, parques de tanques y perímetros de instalaciones de servicios públicos.",
+  "features": [
+   "Cuerpo de cámara bullet en SS304 fundido a la cera perdida",
+   "Ventana de visualización frontal de borosilicato",
+   "1 × entrada para prensaestopas M20 Ex d",
+   "Certificación Ex d IIC T6 Gb",
+   "Sellado IP66/IP68",
+   "Diseño compacto para espacios de montaje reducidos",
+   "Soportes opcionales para pared y poste",
+   "Hardware de marca blanca, sin marca externa"
+  ],
+  "applications": [
+   "Vigilancia de corredores de oleoductos y gasoductos",
+   "Cámaras perimetrales en parques de tanques",
+   "Perímetros de subestaciones de servicios públicos",
+   "Instalaciones en zonas desérticas Zone 2",
+   "Paquetes de cámaras EPC por volumen"
+  ],
+  "use_cases": [
+   {
+    "scenario": "Vigilancia de corredores de oleoductos y gasoductos",
+    "detail": "La EXBullet-SS304-M20 es una carcasa antideflagrante para cámara bullet en SS304 con entrada de cable M20 Ex d, certificación ATEX 2014/34/EU e IECEx como Ex d IIC T6 Gb, sellado IP66/IP68 y rango de -40°C a +60°C para instalaciones de cámaras bullet en Zone 2."
+   },
+   {
+    "scenario": "Cámaras perimetrales en parques de tanques",
+    "detail": "Carcasa antideflagrante para cámara bullet en SS304 con entrada M20 Ex d para vigilancia en Zone 2."
+   }
+  ],
+  "comparison": {
+   "ours_label": "EXBullet-SS304-M20",
+   "alternative_label": "Carcasa de acero inoxidable sin certificación Ex",
+   "rows": [
+    {
+     "dimension": "Aprobación para áreas peligrosas",
+     "ours": "ATEX + IECEx, Ex d IIC T6 Gb / Ex tb IIIC T80°C Db",
+     "alternative": "Ninguna"
+    },
+    {
+     "dimension": "Grado de protección",
+     "ours": "IP66 / IP68",
+     "alternative": "IP65-IP66"
+    },
+    {
+     "dimension": "Material del cuerpo",
+     "ours": "SS304 fundido a la cera perdida (EN 1.4301)",
+     "alternative": "Acero al carbono con recubrimiento en polvo"
+    }
+   ]
+  },
+  "imageAlt": "Carcasa antideflagrante para cámara bullet en SS304 con entrada de cable M20"
+ }
+}

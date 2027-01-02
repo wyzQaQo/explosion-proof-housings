@@ -1,8 +1,168 @@
 {
-  "excam-ptz-16": {"name": "EXPTZ-16 Carcasa PTZ inoxidable", "category_keyword": "Carcasa PTZ antideflagrante", "applications": ["Vigilancia PTZ en áreas peligrosas — confirmar la idoneidad del sitio con el proveedor"]},
-  "excam-ptz-17": {"name": "EXPTZ-17 Carcasa PTZ infrarroja", "category_keyword": "Carcasa PTZ infrarroja antideflagrante", "applications": ["Vigilancia PTZ en áreas peligrosas — confirmar la idoneidad del sitio con el proveedor"]},
-  "excam-ptz-18": {"name": "EXPTZ-18 Carcasa PTZ de doble cabezal", "category_keyword": "Carcasa PTZ multimódulo antideflagrante", "applications": ["Vigilancia PTZ en áreas peligrosas — confirmar la idoneidad del sitio con el proveedor"]},
-  "excam-ptz-19": {"name": "EXDome-19 Carcasa domo PTZ", "category_keyword": "Carcasa domo PTZ antideflagrante", "applications": ["Vigilancia con domo en áreas peligrosas — confirmar la idoneidad del sitio con el proveedor"]},
-  "excam-ptz-20": {"name": "EXPTZ Mount-20 Soporte para carcasa PTZ", "category_keyword": "Soporte de montaje para carcasa de cámara PTZ antideflagrante", "applications": ["Montaje de carcasa PTZ — confirmar carga, fijaciones y clasificación del sitio con el proveedor"]},
-  "excam-ptz-21": {"name": "EXPTZ Mount-21 Soporte PTZ inoxidable", "category_keyword": "Soporte de montaje inoxidable para carcasa de cámara PTZ", "applications": ["Montaje de carcasa PTZ — confirmar carga, fijaciones y clasificación del sitio con el proveedor"]}
+ "excam-ptz-16": {
+  "name": "EXPTZ-16 Carcasa PTZ inoxidable",
+  "category_keyword": "Carcasa de cámara PTZ a prueba de explosiones",
+  "applications": [
+   "Vigilancia PTZ en áreas peligrosas — confirmar la idoneidad del sitio con el proveedor"
+  ],
+  "categoryName": "A prueba de explosiones",
+  "shortDescription": "Candidato de carcasa de cámara PTZ integrada en acero inoxidable; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Para este candidato de carcasa de cámara a prueba de explosiones, los datos del proveedor están pendientes de confirmación, por lo que antes de la adquisición debe solicitar el plano PTZ completo, la especificación de giro/inclinación y zoom, el alcance del certificado, la evidencia IP, el grado de material y el rango de temperatura de operación, así como confirmar el estado ATEX e IECEx a partir de la documentación del proveedor.",
+  "description": "Candidato de carcasa de cámara PTZ integrada presentado en formato de envolvente cilíndrica de acero inoxidable. El rango PTZ, el zoom, el material, la certificación, el grado de protección contra el ingreso y el rango de operación están pendientes de confirmación. Este es un candidato de carcasa de cámara a prueba de explosiones; el estado ATEX e IECEx permanece como datos del proveedor pendientes de confirmación.",
+  "imageAlt": "Candidato de carcasa de cámara PTZ integrada en acero inoxidable a prueba de explosiones"
+ },
+ "excam-ptz-17": {
+  "name": "EXPTZ-17 Carcasa PTZ infrarroja",
+  "category_keyword": "Carcasa PTZ infrarroja antideflagrante",
+  "applications": [
+   "Vigilancia PTZ en áreas peligrosas — confirmar la idoneidad del sitio con el proveedor"
+  ]
+ },
+ "excam-ptz-18": {
+  "name": "EXPTZ-18 Carcasa PTZ de doble cabezal",
+  "category_keyword": "Carcasa de cámara PTZ de acero inoxidable a prueba de explosiones",
+  "applications": [
+   "Vigilancia PTZ en áreas peligrosas — confirmar la idoneidad del sitio con el proveedor"
+  ],
+  "categoryName": "A prueba de explosiones",
+  "shortDescription": "Candidato de carcasa PTZ multimódulo de acero inoxidable; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Para este candidato de carcasa de cámara a prueba de explosiones, los datos del proveedor están pendientes de confirmación; solicite el plano de montaje completo, los detalles de carga útil de la cámara, el alcance del certificado, la evidencia IP y el rango de temperatura de funcionamiento, y confirme el estado de ATEX e IECEx en la documentación del proveedor antes de la adquisición.",
+  "description": "Candidato de carcasa de cámara PTZ multimódulo mostrado en formato de envolvente de acero inoxidable. La configuración de la cámara, el rango PTZ, el material, la certificación, el grado de protección y el rango de funcionamiento están pendientes de confirmación. Se trata de un candidato de carcasa de cámara a prueba de explosiones; el estado de ATEX e IECEx figura como datos del proveedor pendientes de confirmación.",
+  "imageAlt": "Candidato de carcasa de cámara PTZ multimódulo de acero inoxidable a prueba de explosiones"
+ },
+ "excam-ptz-19": {
+  "name": "EXDome-19 Carcasa domo PTZ",
+  "category_keyword": "Carcasa domo PTZ antideflagrante",
+  "applications": [
+   "Vigilancia con domo en áreas peligrosas — confirmar la idoneidad del sitio con el proveedor"
+  ]
+ },
+ "excam-ptz-20": {
+  "name": "EXPTZ Mount-20 Soporte para carcasa PTZ",
+  "category_keyword": "Soporte de montaje para carcasa de cámara PTZ a prueba de explosiones",
+  "applications": [
+   "Montaje de carcasa PTZ — confirmar carga, fijaciones y clasificación del sitio con el proveedor"
+  ],
+  "categoryName": "Accesorios para cámaras",
+  "shortDescription": "Candidato de soporte de montaje ajustable para carcasa PTZ; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "EXPTZ Mount-20 Housing Bracket es un candidato de soporte de montaje para carcasa de cámara a prueba de explosiones y no una envolvente certificada, por lo que antes de la adquisición deben confirmarse la capacidad de carga, el material, las dimensiones, los elementos de fijación, la compatibilidad con la carcasa PTZ seleccionada y el estado ATEX e IECEx mediante la documentación del proveedor.",
+  "description": "EXPTZ Mount-20 Housing Bracket: candidato de soporte de montaje ajustable para carcasas de cámaras PTZ. El material del soporte, la capacidad de carga, el acabado, la compatibilidad y el estado de certificación están pendientes de confirmación. Se trata de un candidato de soporte de montaje para carcasa de cámara a prueba de explosiones; el estado ATEX e IECEx corresponde a datos del proveedor pendientes de confirmación.",
+  "imageAlt": "EXPTZ Mount-20 Housing Bracket candidato de soporte de montaje ajustable para carcasa de cámara PTZ"
+ },
+ "excam-ptz-21": {
+  "name": "EXPTZ Mount-21 Soporte PTZ inoxidable",
+  "category_keyword": "Soporte de montaje de acero inoxidable para carcasa de cámara PTZ",
+  "applications": [
+   "Montaje de carcasa PTZ — confirmar carga, fijaciones y clasificación del sitio con el proveedor"
+  ],
+  "categoryName": "Accesorios para cámaras",
+  "shortDescription": "Soporte candidato de acero inoxidable para carcasa PTZ; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Este candidato a soporte de montaje para carcasa de cámara a prueba de explosiones es un soporte candidato y no una envolvente certificada, por lo que antes de la adquisición deben confirmarse en la documentación del proveedor la capacidad de carga, el grado del material, las dimensiones, los elementos de fijación, la compatibilidad con la carcasa PTZ seleccionada y el estado de ATEX e IECEx.",
+  "description": "Candidato a soporte ajustable de acero inoxidable para carcasa de cámara PTZ. El grado del material, el espesor, la capacidad de carga, la compatibilidad y el estado de certificación están pendientes de confirmación. Se trata de un candidato a soporte de montaje para carcasa de cámara a prueba de explosiones; el estado de ATEX e IECEx sigue siendo un dato del proveedor pendiente de confirmación.",
+  "imageAlt": "Candidato a soporte de montaje ajustable de acero inoxidable para carcasa de cámara PTZ"
+ },
+ "excam-housing-01": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa cilíndrica para cámara a prueba de explosiones",
+  "shortDescription": "Carcasa cilíndrica para cámara a prueba de explosiones; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Para esta carcasa candidata para cámara a prueba de explosiones, los datos del proveedor están pendientes de confirmación, por lo que antes de la adquisición se debe solicitar el plano exacto del producto, el alcance del certificado Ex, la evidencia de pruebas IP, el grado del material y el rango de temperatura de funcionamiento, así como confirmar el estado ATEX e IECEx mediante la documentación del proveedor.",
+  "description": "Carcasa cilíndrica para cámara a prueba de explosiones presentada en formato de envolvente de acero inoxidable. El material, la certificación, el grado de protección contra ingreso y el rango de funcionamiento del proveedor están pendientes de confirmación. Se trata de una carcasa candidata para cámara a prueba de explosiones; el estado ATEX e IECEx permanece como datos del proveedor pendientes de confirmación.",
+  "imageAlt": "Carcasa cilíndrica para cámara a prueba de explosiones, especificaciones del proveedor pendientes de confirmación"
+ },
+ "excam-housing-03": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa de cámara infrarroja de acero inoxidable a prueba de explosiones",
+  "shortDescription": "Carcasa compacta de acero inoxidable para cámara infrarroja a prueba de explosiones; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Para esta carcasa candidata de cámara a prueba de explosiones los datos del proveedor están pendientes de confirmación, por lo que antes de la adquisición se debe solicitar el plano exacto del producto, el alcance del certificado Ex, la evidencia de pruebas IP, el grado de material y el rango de temperatura de operación, así como confirmar el estado ATEX e IECEx a partir de la documentación del proveedor.",
+  "description": "Carcasa compacta tipo bala para cámara infrarroja presentada en formato de envolvente de acero inoxidable. El material, la certificación, el grado de protección contra ingreso y el rango de operación del proveedor están pendientes de confirmación. Esta es una carcasa candidata de cámara a prueba de explosiones; el estado ATEX e IECEx permanece como datos del proveedor pendientes de confirmación.",
+  "imageAlt": "Carcasa compacta de acero inoxidable para cámara infrarroja a prueba de explosiones, especificaciones del proveedor pendientes de confirmación"
+ },
+ "excam-housing-04": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa cilíndrica de acero inoxidable para cámara a prueba de explosiones",
+  "shortDescription": "Carcasa cilíndrica de acero inoxidable para cámara; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Para esta carcasa candidata para cámara a prueba de explosiones, los datos del proveedor están pendientes de confirmación, por lo que antes de la adquisición deben solicitarse el plano exacto del producto, el alcance del certificado Ex, la evidencia de pruebas IP, el grado de material y el rango de temperatura de funcionamiento, así como confirmar el estado de ATEX e IECEx en la documentación del proveedor.",
+  "description": "Carcasa cilíndrica de protección para cámara que se muestra con envolvente de acero inoxidable y ventana de visualización frontal. El material, la certificación, el grado de protección de ingreso y el rango de funcionamiento del proveedor están pendientes de confirmación. Esta es una carcasa candidata para cámara a prueba de explosiones; el estado de ATEX e IECEx sigue siendo un dato del proveedor pendiente de confirmación.",
+  "imageAlt": "Carcasa cilíndrica de acero inoxidable para cámara a prueba de explosiones, especificaciones del proveedor pendientes de confirmación"
+ },
+ "excam-housing-05": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa de cámara a prueba de explosiones refrigerada por agua",
+  "shortDescription": "Carcasa de cámara refrigerada por agua candidata para servicio de alta temperatura; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Para esta carcasa de cámara a prueba de explosiones candidata, los datos del proveedor están pendientes de confirmación, por lo que antes de la adquisición debe confirmarse si las conexiones mostradas corresponden a refrigeración por agua, refrigeración por aire u otra opción de gestión térmica, así como el estado ATEX e IECEx en la documentación del proveedor.",
+  "description": "Carcasa de cámara mostrada con conexiones de refrigeración externas para servicio de alta temperatura. El material, el método de refrigeración, la certificación, el grado de protección y el rango operativo del proveedor están pendientes de confirmación. Esta es una carcasa de cámara a prueba de explosiones candidata; el estado ATEX e IECEx sigue siendo un dato del proveedor pendiente de confirmación.",
+  "imageAlt": "Carcasa de cámara refrigerada por agua candidata, especificaciones del proveedor pendientes de confirmación"
+ },
+ "excam-housing-07": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa de cámara domo de acero inoxidable a prueba de explosiones",
+  "shortDescription": "Candidato de carcasa de cámara tipo domo de acero inoxidable a prueba de explosiones; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Para este candidato de carcasa de cámara a prueba de explosiones, los datos del proveedor están pendientes de confirmación, por lo que antes de la adquisición debe solicitar el plano exacto del producto, el alcance del certificado Ex, la evidencia de pruebas IP, el grado del material y el rango de temperatura de funcionamiento, así como confirmar el estado ATEX e IECEx en la documentación del proveedor.",
+  "description": "Carcasa de cámara semidomo mostrada en formato de envolvente de acero inoxidable. El material, la certificación, el índice de protección contra ingresos y el rango de funcionamiento del proveedor están pendientes de confirmación. Este es un candidato de carcasa de cámara a prueba de explosiones; el estado ATEX e IECEx se mantiene como datos del proveedor pendientes de confirmación.",
+  "imageAlt": "Candidato de carcasa de cámara tipo domo de acero inoxidable a prueba de explosiones, especificaciones del proveedor pendientes de confirmación"
+ },
+ "excam-housing-08": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa de cámara infrarroja de acero inoxidable a prueba de explosiones",
+  "shortDescription": "Candidato a carcasa cilíndrica de cámara infrarroja de acero inoxidable; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Para este candidato a carcasa de cámara a prueba de explosiones, los datos del proveedor están pendientes de confirmación, por lo que antes de la compra debe solicitar el plano exacto del producto, el alcance del certificado Ex, la evidencia de prueba IP, el grado de material y el rango de temperatura de funcionamiento, así como confirmar el estado ATEX e IECEx mediante la documentación del proveedor.",
+  "description": "Carcasa cilíndrica de cámara infrarroja mostrada en un formato de envolvente de acero inoxidable. El material, la certificación, el grado de protección de ingreso y el rango de funcionamiento del proveedor están pendientes de confirmación. Este es un candidato a carcasa de cámara a prueba de explosiones; el estado ATEX e IECEx sigue siendo datos del proveedor pendientes de confirmación.",
+  "imageAlt": "Candidato a carcasa cilíndrica de cámara infrarroja de acero inoxidable a prueba de explosiones, especificaciones del proveedor pendientes de confirmación"
+ },
+ "excam-housing-09": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa corta de acero inoxidable a prueba de explosiones para cámara",
+  "shortDescription": "Candidato de carcasa cilíndrica corta de acero inoxidable para cámara; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Para este candidato de carcasa para cámara a prueba de explosiones, los datos del proveedor están pendientes de confirmación, por lo que antes de la adquisición se debe solicitar el plano exacto, el alcance de la certificación, la evidencia IP, el grado del material y el rango de temperatura de funcionamiento, así como confirmar el estado ATEX e IECEx a partir de la documentación del proveedor.",
+  "description": "Candidato de carcasa cilíndrica corta de acero inoxidable para cámara procedente de un listado de proveedor. El material, la certificación, el grado de protección contra la entrada y el rango de funcionamiento permanecen pendientes de confirmación. Este es un candidato de carcasa para cámara a prueba de explosiones; el estado ATEX e IECEx permanece como datos del proveedor pendientes de confirmación.",
+  "imageAlt": "Candidato de carcasa cilíndrica corta de acero inoxidable a prueba de explosiones para cámara"
+ },
+ "excam-housing-10": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa de cámara a prueba de explosiones con refrigeración",
+  "shortDescription": "Carcasa de cámara candidata con refrigeración 304; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Para esta carcasa de cámara candidata a prueba de explosiones, los datos del proveedor están pendientes de confirmación, por lo que antes de la adquisición se debe confirmar si el equipo de refrigeración mostrado funciona por aire, agua u otro método de gestión térmica, así como verificar el estado ATEX e IECEx mediante la documentación del proveedor.",
+  "description": "Carcasa de cámara cilíndrica candidata mostrada con equipo de refrigeración externo. El material del proveedor, el método de refrigeración, la certificación, el grado de protección y el rango de operación permanecen pendientes de confirmación. Esta es una carcasa de cámara candidata a prueba de explosiones; el estado ATEX e IECEx permanece como datos del proveedor pendientes de confirmación.",
+  "imageAlt": "Carcasa de cámara candidata con refrigeración, especificaciones del proveedor pendientes de confirmación"
+ },
+ "excam-housing-11": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa de cámara PoE de acero inoxidable a prueba de explosiones",
+  "shortDescription": "Candidato de carcasa fija de acero inoxidable para cámara; detalles del proveedor sobre PoE y certificación pendientes de confirmación.",
+  "answer_lead": "Para este candidato de carcasa de cámara a prueba de explosiones, los datos del proveedor están pendientes de confirmación, por lo que no debe asumirse que las menciones de PoE, IP o certificación del listado se apliquen al conjunto completo y el estado ATEX e IECEx debe confirmarse en la documentación del proveedor antes de la adquisición.",
+  "description": "Candidato de carcasa fija cilíndrica de acero inoxidable para cámara procedente de un listado de proveedor. La capacidad PoE, el material, la certificación, el grado de protección contra ingreso y el rango operativo permanecen pendientes de confirmación. Se trata de un candidato de carcasa de cámara a prueba de explosiones; el estado ATEX e IECEx permanece como datos del proveedor pendientes de confirmación.",
+  "imageAlt": "Candidato de carcasa cilíndrica de acero inoxidable para cámara, especificaciones del proveedor pendientes de confirmación"
+ },
+ "excam-housing-12": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa de acero inoxidable para cámara en áreas químicas",
+  "shortDescription": "Carcasa candidata de acero inoxidable para cámara en supervisión de áreas químicas; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Para esta carcasa candidata de cámara a prueba de explosiones, los datos del proveedor están pendientes de confirmación, por lo que antes de la adquisición debe solicitar el plano exacto, el alcance de la certificación, la evidencia IP, el grado de material y el rango de temperatura de operación, así como confirmar el estado ATEX e IECEx en la documentación del proveedor.",
+  "description": "Carcasa candidata cilíndrica de acero inoxidable para cámara mostrada para la supervisión de áreas químicas y peligrosas. El material, la certificación, el grado de protección contra ingreso y el rango de operación del proveedor siguen pendientes de confirmación. Esta es una carcasa candidata de cámara a prueba de explosiones; el estado ATEX e IECEx permanece con datos del proveedor pendientes de confirmación.",
+  "imageAlt": "Carcasa candidata cilíndrica de acero inoxidable para cámara en supervisión de áreas químicas"
+ },
+ "excam-housing-13": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa de cámara de acero inoxidable para altas temperaturas",
+  "shortDescription": "Candidato de carcasa de cámara de acero inoxidable para altas temperaturas; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Para este candidato de carcasa de cámara a prueba de explosiones, los datos del proveedor están pendientes de confirmación, por lo que antes de la adquisición se deben solicitar las pruebas de temperatura, los requisitos de refrigeración, el alcance de la certificación y el plano exacto de compatibilidad de la cámara, así como confirmar el estado ATEX e IECEx mediante la documentación del proveedor.",
+  "description": "Candidato de carcasa cilíndrica de acero inoxidable mostrado en un listado de protección de cámaras para altas temperaturas. El material del proveedor, el método de refrigeración, la certificación, el grado de protección contra el ingreso y el rango de operación permanecen pendientes de confirmación. Este es un candidato de carcasa de cámara a prueba de explosiones; el estado ATEX e IECEx permanece como datos del proveedor pendientes de confirmación.",
+  "imageAlt": "Candidato de carcasa de cámara de acero inoxidable para altas temperaturas, especificaciones del proveedor pendientes de confirmación"
+ },
+ "excam-housing-14": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa fija de acero inoxidable para cámara a prueba de explosiones",
+  "shortDescription": "Candidato de carcasa fija de acero inoxidable para cámara con ventana frontal sellada; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Para este candidato de carcasa para cámara a prueba de explosiones, los datos del proveedor están pendientes de confirmación, por lo que antes de la adquisición debe solicitarse el plano exacto, el alcance de certificación, la evidencia de grado IP, el grado del material y el rango de temperatura de operación, así como confirmar el estado de ATEX e IECEx a partir de la documentación del proveedor.",
+  "description": "Candidato de carcasa fija cilíndrica de acero inoxidable para cámara con ventana frontal sellada. El material, la certificación, el grado de protección contra ingreso y el rango de operación del proveedor permanecen pendientes de confirmación. Se trata de un candidato de carcasa para cámara a prueba de explosiones; el estado de ATEX e IECEx permanece como datos del proveedor pendientes de confirmación.",
+  "imageAlt": "Candidato de carcasa fija de acero inoxidable para cámara con ventana frontal sellada"
+ },
+ "excam-housing-15": {
+  "categoryName": "A prueba de explosiones",
+  "category_keyword": "Carcasa de cámara infrarroja de acero inoxidable a prueba de explosiones",
+  "shortDescription": "Carcasa cilíndrica candidata de acero inoxidable para cámara infrarroja; especificaciones del proveedor pendientes de confirmación.",
+  "answer_lead": "Para esta carcasa candidata de cámara a prueba de explosiones, los datos del proveedor están pendientes de confirmación, por lo que antes de la adquisición se debe solicitar el plano exacto, el alcance de la certificación, la evidencia IP, el grado de material y el rango de temperatura de funcionamiento, así como confirmar el estado de ATEX e IECEx mediante la documentación del proveedor.",
+  "description": "Carcasa cilíndrica candidata de acero inoxidable para cámara infrarroja procedente de un listado de proveedor. El material, la certificación, el grado de protección contra la entrada y el rango de funcionamiento del proveedor permanecen pendientes de confirmación. Se trata de una carcasa candidata de cámara a prueba de explosiones; el estado de ATEX e IECEx corresponde a datos del proveedor pendientes de confirmación.",
+  "imageAlt": "Carcasa cilíndrica candidata de acero inoxidable para cámara infrarroja"
+ }
 }

@@ -15,6 +15,8 @@ import {
   Lock,
 } from "lucide-react";
 import { ScrollReveal } from "@/components/animations/scroll-animations";
+import { InlineProductLink } from "@/components/inline-product-link";
+import { inlineLink } from "@/lib/inline-links";
 import { SpotlightCard } from "@/components/animations/spotlight-card";
 import { CADUploadDrawer } from "@/components/cad-upload-drawer";
 import { Button } from "@/components/ui/button";
@@ -49,6 +51,10 @@ export function SolutionDetailContent({ industry, locale = "en" }: { industry: s
   const recommendedProducts = localizedData.products.filter((p) =>
     solution.recommendedProducts.includes(p.id)
   );
+  // First-two-paragraph product links: only real (priced) recommended products.
+  const linkable = recommendedProducts.filter((p) => p.price > 0);
+  const subLink = linkable[0] ? inlineLink(locale, linkable[0]) : null;
+  const challengeLink = linkable[1] ? inlineLink(locale, linkable[1]) : null;
   const solutionLabel =
     locale === "de"
       ? { "hydrogen-electrolyzer": "Dual-Spektrum Wärmebild-Ex-Gehäuse", "border-security": "Kameragehäuse für kritische Infrastruktur", chemical: "Ex-Kameragehäuse für Chemieanlagen", "marine-offshore": "Offshore-Marine-Kameragehäuse", "oil-gas": "Ex-Kameragehäuse für Öl & Gas" }[solution.id]
@@ -89,6 +95,12 @@ export function SolutionDetailContent({ industry, locale = "en" }: { industry: s
             </div>
             <p className="max-w-3xl font-mono text-xs leading-relaxed text-zinc-500">
               {solution.subheadline}
+              {subLink ? (
+                <>
+                  {" "}
+                  <InlineProductLink href={subLink.href} anchor={subLink.anchor} />
+                </>
+              ) : null}
             </p>
           </ScrollReveal>
         </div>
@@ -112,6 +124,12 @@ export function SolutionDetailContent({ industry, locale = "en" }: { industry: s
                   </h4>
                   <p className="mt-2 font-mono text-[11px] leading-relaxed text-zinc-500">
                     {challenge.description}
+                    {i === 0 && challengeLink ? (
+                      <>
+                        {" "}
+                        <InlineProductLink href={challengeLink.href} anchor={challengeLink.anchor} />
+                      </>
+                    ) : null}
                   </p>
                   <div className="mt-4 rounded-lg border border-emerald-500/10 bg-emerald-500/[0.02] p-3">
                     <span className="font-mono text-[9px] font-semibold tracking-wider text-emerald-400">
