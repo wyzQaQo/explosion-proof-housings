@@ -1,8 +1,19 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "explosion-proof-housings",
-  "main": ".open-next/worker.js",
+  "main": "cf-edge-worker.mjs",
   "compatibility_date": "2024-09-23",
-  "compatibility_flags": ["nodejs_compat"],
-  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" }
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "EDGE_CACHE_KV",
+      "id": "5d3d6f843e3e4a93b35ad4bec59dbcd6"
+    }
+  ]
 }
